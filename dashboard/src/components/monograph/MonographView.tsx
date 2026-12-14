@@ -1042,8 +1042,8 @@ export function MonographView({
                     </div>
                     <h3 className="font-editorial mt-2 text-2xl font-semibold">
                       {lang === 'id'
-                        ? 'Uji Seluruh 334 Malam, Kurva Kalibrasi, & 28 Audit Kriptografis'
-                        : 'Inspect All 334 Nights, Calibration Curves & 28 Cryptographic Audits'}
+                        ? 'Uji Seluruh 334 Malam, Kurva Kalibrasi, & 28 Pemeriksaan Integritas'
+                        : 'Inspect All 334 Nights, Calibration Curves & 28 Integrity Checks'}
                     </h3>
                     <p className="mt-2 text-xs leading-relaxed" style={{ color: '#CBD5E1' }}>
                       {lang === 'id'

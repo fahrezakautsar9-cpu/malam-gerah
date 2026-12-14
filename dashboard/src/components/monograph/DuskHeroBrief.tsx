@@ -247,8 +247,8 @@ export function DuskHeroBrief({
         }}
       />
 
-      <div className="relative mx-auto max-w-7xl px-4 pt-10 pb-10 sm:px-6 sm:pt-14 sm:pb-12 lg:px-8 lg:pt-16 lg:pb-14">
-        <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
+      <div className="relative mx-auto max-w-7xl px-4 pt-5 pb-8 sm:px-6 sm:pt-14 sm:pb-12 lg:px-8 lg:pt-16 lg:pb-14">
+        <div className="grid items-center gap-5 sm:gap-8 lg:grid-cols-12 lg:gap-12">
           {/* Left Column: Editorial Display Lockup & Thesis */}
           <div className="lg:col-span-6">
             <p
@@ -258,7 +258,7 @@ export function DuskHeroBrief({
               THE ARICH RESEARCH · Soekarno–Hatta · IDU096749-1
             </p>
 
-            <h1 className="mt-4 text-4xl tracking-tight sm:text-6xl lg:text-[64px] lg:leading-[1.02]">
+            <h1 className="mt-2.5 text-[34px] leading-[1.04] tracking-tight sm:mt-4 sm:text-6xl lg:text-[64px] lg:leading-[1.02]">
               <span className="font-sans font-light text-[#F4F1EA]">Malam</span>{' '}
               <span
                 className="font-editorial italic font-semibold bg-clip-text text-transparent"
@@ -272,26 +272,26 @@ export function DuskHeroBrief({
             </h1>
 
             <p
-              className="font-editorial mt-3 text-lg italic leading-snug sm:text-xl"
+              className="font-editorial mt-1.5 text-base italic leading-snug sm:mt-3 sm:text-xl"
               style={{ color: '#E2E8F0' }}
             >
               Can We Predict the First Uncomfortably Hot Night?
             </p>
 
             <p
-              className="mt-5 max-w-xl text-base leading-relaxed sm:text-[17px]"
+              className="mt-3 max-w-xl text-sm leading-relaxed sm:mt-5 sm:text-[17px]"
               style={{ color: '#CBD5E1' }}
             >
               {t.monograph.heroQuestion}
             </p>
 
-            <p className="mt-4 text-xs leading-relaxed" style={{ color: '#94A3B8' }}>
+            <p className="mt-2.5 text-[11px] leading-relaxed sm:mt-4 sm:text-xs" style={{ color: '#94A3B8' }}>
               {lang === 'id'
                 ? 'Evaluasi historis observasi 16.00 WIB · Mengukur indeks THI luar ruang stasiun · Bukan prakiraan operasional atau pengukuran tidur.'
                 : 'Retrospective 16:00 WIB archive evaluation · Measures outdoor station THI only · Not a live forecast or indoor sleep measure.'}
             </p>
 
-            <div className="mt-7 flex flex-wrap items-center gap-3">
+            <div className="mt-4 flex flex-wrap items-center gap-2.5 sm:mt-7 sm:gap-3">
               <motion.button
                 type="button"
                 whileTap={shouldReduceMotion ? undefined : { scale: 0.97 }}
@@ -727,17 +727,35 @@ export function DuskHeroBrief({
             />
 
             <div>
-              <div
-                className="tabular-nums text-4xl font-semibold tracking-tight sm:text-5xl"
-                style={{ color: ridgeColor }}
-              >
-                {formatSignedDelta(brierRelChangePct, lang, 1, '%')}
-              </div>
-              <p className="mt-1 text-xs sm:text-sm" style={{ color: '#CBD5E1' }}>
-                {lang === 'id'
-                  ? `Penurunan galat Brier ${ridgeShort}`
-                  : `${ridgeShort} Brier error change`}
-              </p>
+              {scope === 'strict' ? (
+                <>
+                  <div
+                    className="tabular-nums text-4xl font-semibold tracking-tight sm:text-5xl"
+                    style={{ color: '#FBBF24' }}
+                  >
+                    {formatInt(summary.daily.V2.tp, lang)} / {formatInt(summary.onsets, lang)}
+                  </div>
+                  <p className="mt-1 text-xs sm:text-sm" style={{ color: '#CBD5E1' }}>
+                    {lang === 'id'
+                      ? `Sinyal harian tepat · Terlewat keduanya (Brier ${formatSignedDelta(brierRelChangePct, lang, 1, '%')} hanya dari 1 kejadian)`
+                      : `Caught by daily signal · Missed by both (Brier ${formatSignedDelta(brierRelChangePct, lang, 1, '%')} rests on 1 event)`}
+                  </p>
+                </>
+              ) : (
+                <>
+                  <div
+                    className="tabular-nums text-4xl font-semibold tracking-tight sm:text-5xl"
+                    style={{ color: ridgeColor }}
+                  >
+                    {formatSignedDelta(brierRelChangePct, lang, 1, '%')}
+                  </div>
+                  <p className="mt-1 text-xs sm:text-sm" style={{ color: '#CBD5E1' }}>
+                    {lang === 'id'
+                      ? `Penurunan galat Brier ${ridgeShort}`
+                      : `${ridgeShort} Brier error change`}
+                  </p>
+                </>
+              )}
             </div>
           </div>
         </div>

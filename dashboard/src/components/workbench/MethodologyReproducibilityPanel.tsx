@@ -260,8 +260,8 @@ export function MethodologyReproducibilityPanel({
           : 'Copy integrity verification command',
       desc:
         lang === 'id'
-          ? 'Validasi ke-28 pemeriksaan integritas kriptografis, tanggal bebas bocor masa depan, dan batas cakupan.'
-          : 'Verify all 28 cryptographic integrity checks, temporal causality guards, and scope isolation.',
+          ? 'Validasi ke-28 pemeriksaan integritas, batas waktu prediksi, rekonstruksi THI, dan isolasi cakupan.'
+          : 'Verify all 28 integrity checks, temporal causality guards, THI reconstruction, and scope isolation.',
     },
     {
       id: 'sync',
@@ -283,8 +283,8 @@ export function MethodologyReproducibilityPanel({
 
   const title =
     lang === 'id'
-      ? 'Protokol, Integritas Kriptografis (28/28 & 11/11), Batasan & Reproduksibilitas'
-      : 'Protocol, Cryptographic Integrity (28/28 & 11/11), Limitations & Reproducibility';
+      ? 'Protokol, Pemeriksaan Integritas (28/28 & 11/11), Batasan & Reproduksibilitas'
+      : 'Protocol, Integrity Checks (28/28 & 11/11), Limitations & Reproducibility';
 
   const subtitle =
     lang === 'id'

@@ -350,7 +350,7 @@ export const COPY: Record<Lang, I18nCopy> = {
         audit: {
           label: 'Audit Sumber & Verifikasi',
           description:
-            'Transisi sumber NOAA GHCNh (223 ke 413), kelengkapan bulanan, perbandingan April–November, serta 28 pemeriksaan integritas kriptografis.',
+            'Transisi sumber NOAA GHCNh (223 ke 413), kelengkapan bulanan, perbandingan April–November, serta 28 pemeriksaan integritas.',
         },
       },
       filters: {
@@ -887,7 +887,7 @@ export const COPY: Record<Lang, I18nCopy> = {
         audit: {
           label: 'Source Audit & Verification',
           description:
-            'NOAA GHCNh source transition (223 to 413), monthly completeness, April–November post-change diagnostic, and 28 cryptographic integrity checks.',
+            'NOAA GHCNh source transition (223 to 413), monthly completeness, April–November post-change diagnostic, and 28 integrity checks.',
         },
       },
       filters: {
