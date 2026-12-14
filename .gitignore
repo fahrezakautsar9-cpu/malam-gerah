@@ -7,6 +7,8 @@ dist/
 
 # Local environment, caches, toolchains, Vercel link metadata
 .tools/
+.mg-slides/
+.vercel
 .vercel/
 .venv/
 __pycache__/
@@ -22,3 +24,5 @@ Thumbs.db
 data/
 ghcnh-station-list.txt
 isd-history.csv
+
+.vercel
