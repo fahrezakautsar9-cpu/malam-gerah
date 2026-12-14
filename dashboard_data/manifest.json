@@ -1,0 +1,88 @@
+{
+  "version": "1.1-exploratory",
+  "created_date": "2026-12-13",
+  "status": "PARTIALLY READY",
+  "core_ready": true,
+  "station": {
+    "id": "IDU096749-1",
+    "label": "Soekarno–Hatta, Tangerang",
+    "latitude": -6.12,
+    "longitude": 106.65,
+    "elevation_m": 8
+  },
+  "timezone": "Asia/Jakarta",
+  "train": [
+    2019,
+    2022
+  ],
+  "validation": [
+    2023
+  ],
+  "test": [
+    2024,
+    2025
+  ],
+  "budgets": [
+    5,
+    10,
+    20
+  ],
+  "default_budget": 10,
+  "target": "mean 8 hourly THI values 22–05 > training month P90",
+  "replication_status": "Juanda not eligible",
+  "data_doi": "https://doi.org/10.25921/jp3d-3v19",
+  "files": {
+    "calibration.json": {
+      "bytes": 2360,
+      "sha256": "e4356fba9c03873e462826056bf96159ac98d8bc76daf40dc08592c088d9f959"
+    },
+    "checks.json": {
+      "bytes": 110338,
+      "sha256": "2527016fc38f06b5f59239b3d3b02dc9dd0809e528473ab2255afe3046766ccf"
+    },
+    "coverage.csv": {
+      "bytes": 19892,
+      "sha256": "f80bc0e83ef10e127cc0ea9e74e7410bf71beb36d3c49fce3eaa623660c62ba0"
+    },
+    "feature_importance.json": {
+      "bytes": 1568,
+      "sha256": "283a7a9cb22b512dcb5e4e14b0f38c2c532f86405397cfbcd01f02a606f4c062"
+    },
+    "hourly/IDU096749-1/2024.csv": {
+      "bytes": 428399,
+      "sha256": "e51154a9c3c9f7b0c9f694e1300dbe4c507ddf6d83decb56891fdd1dba340ec6"
+    },
+    "hourly/IDU096749-1/2025.csv": {
+      "bytes": 424976,
+      "sha256": "8068365f31d48e7ce92edf630c3e016a21f6368e196e7f9caa93f7b7f101f63f"
+    },
+    "methods.md": {
+      "bytes": 5728,
+      "sha256": "982d941402bd1e966418bf3a77ad40c8aa025568752fed241938d6efe4dd7006"
+    },
+    "model_metrics.json": {
+      "bytes": 465,
+      "sha256": "ebe2d3e61fd2a33680f2415e04089fced02bd655f901471186dc71c452cb2614"
+    },
+    "nights.csv": {
+      "bytes": 419593,
+      "sha256": "924016fd4aca2e590c624ebedb51be1c46757f7133e1f668d573257cafcd77fe"
+    },
+    "pairs.json": {
+      "bytes": 19242,
+      "sha256": "dcb3e9a5efafeceaa60a811ab1390208c1387284c3a97c686db4f5608d598ab3"
+    },
+    "research_findings.json": {
+      "bytes": 1416,
+      "sha256": "2dae5799d1d864fb4aee4efd030bc7d553e51a3ff5c57cf9ae17f0cd2aeb1769"
+    },
+    "summary.json": {
+      "bytes": 13730,
+      "sha256": "9d321b6dd0eebc2e7270d349078212f03433e390fbc081f41640e832b74a3193"
+    },
+    "yearly_performance.json": {
+      "bytes": 1230,
+      "sha256": "48045eb8f1b2938900d2a2920bfa20e1c14f6d991ee69bbd29d22e343abce2f6"
+    }
+  }
+}

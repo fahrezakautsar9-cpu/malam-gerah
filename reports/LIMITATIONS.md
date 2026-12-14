@@ -1,0 +1,5 @@
+# Keterbatasan
+
+Studi eksploratif satu stasiun bandara dengan tujuh tahun data dan dua tahun uji. Kondisi di dalam rumah, kualitas tidur dan dampak kesehatan tidak diukur. Waktu penerimaan laporan, riwayat instrumen lengkap dan homogenitas lingkungan belum terverifikasi. Data hilang dapat menimbulkan bias seleksi. Hasil Surabaya belum dapat direplikasi karena kelengkapan tidak memenuhi protokol. Model menggunakan observasi yang telah melalui pengolahan retrospektif NOAA.
+
+Kelompok kejadian ditentukan secara relatif per bulan. P90 tidak berarti selalu 10% kejadian pada periode uji. Bootstrap bersyarat pada model yang sudah dilatih. Dua tahun uji membatasi cakupan perubahan iklim dan pola musiman. Pelatihan tidak menyediakan cukup tahun untuk expanding-window dengan minimal 100 malam per bulan. Penelusuran literatur belum membuktikan prioritas dunia. Kandidat sumber NOAA yang ditolak tidak menyatakan seluruh sumber Indonesia tidak tersedia. ERA5 tambahan belum dijalankan karena bukan syarat analisis inti.

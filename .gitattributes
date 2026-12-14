@@ -1,0 +1,4 @@
+# Preserve exact byte-for-byte CRLF checksums verified by dashboard/scripts/sync-research-data.mjs
+v2/dashboard_data/** -text
+v2/results/** -text
+dashboard_data/** -text

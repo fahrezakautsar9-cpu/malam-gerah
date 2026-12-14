@@ -1,0 +1,62 @@
+{
+  "version": "2.0",
+  "evidence": "limited",
+  "station": "IDU096749-1",
+  "label": "Soekarno–Hatta, Tangerang",
+  "timezone": "Asia/Jakarta",
+  "target": "First night above training month P90 after a verified night at or below its own month P90",
+  "decision_time": "16:00 WIB",
+  "test": "2026-01-01/2026-11-30",
+  "primary": "summary.json",
+  "secondary": "sensitivity_413/summary.json",
+  "status": "research_only",
+  "winner": "weather_ridge75",
+  "model_sha256": "a94961a02df44b81807b2a7c07b0d5cd35675e33da393ec6eb58941048185307",
+  "source": "https://doi.org/10.25921/jp3d-3v19",
+  "files": {
+    "allocation.csv": {
+      "sha256": "bed1f38a42c86ff2a625189dd4154eb55f97bb93baab2568f3aee5ae09f0a875",
+      "bytes": 194
+    },
+    "coverage.csv": {
+      "sha256": "f16765899e606d582570dd8044610576dd60c8f544a55eb0bd35637debbfecfb",
+      "bytes": 346
+    },
+    "development.csv": {
+      "sha256": "77991931e41676a290017849f0aed96358163e226a7ae353ace7a46feb1bb3b4",
+      "bytes": 2737
+    },
+    "hourly.csv": {
+      "sha256": "b640c6fa72c5e468591b65e38f2a14770efbb919ad490239a199e9bc310c4ddf",
+      "bytes": 64737
+    },
+    "methods.md": {
+      "sha256": "86417e1ba7a2604b43f77be94cbdf5ad8d85539a3c2091a9f87b08fd5c3dd5b5",
+      "bytes": 9789
+    },
+    "nights.csv": {
+      "sha256": "d2c60bb68e242a9bf996245cefa132037d95910e2bbd0640710eeea154b1714a",
+      "bytes": 72256
+    },
+    "sensitivity_413/coverage.csv": {
+      "sha256": "6f73dc508847bb27b80d3525405f8d8092ca420b9e947fa74634a6c0d63e8b47",
+      "bytes": 369
+    },
+    "sensitivity_413/hourly.csv": {
+      "sha256": "aac2e92e29b2f5cd3164d9d07c63c0dd029a01014cd1e4ee0f551f2058099a9f",
+      "bytes": 253681
+    },
+    "sensitivity_413/nights.csv": {
+      "sha256": "c967de11d862d8fe98ead245d00e3f332f2d64b4d6cc5061886d1250c215049f",
+      "bytes": 125250
+    },
+    "sensitivity_413/summary.json": {
+      "sha256": "9548b76ffab141958e9e7be6c1c80e9b994629a2b376b2b1c2c71fc9330522e6",
+      "bytes": 21548
+    },
+    "summary.json": {
+      "sha256": "7753b6a3306440d1a266218249144423901fc64f42d41887f3b729303386efbb",
+      "bytes": 19354
+    }
+  }
+}

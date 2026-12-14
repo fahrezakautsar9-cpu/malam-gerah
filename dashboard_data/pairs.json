@@ -1,0 +1,660 @@
+{
+  "candidate_count": 156,
+  "unique_pairs": 54,
+  "pairs": [
+    {
+      "pair_id": "pair-001",
+      "left": "IDU096749-1_2025-06-08",
+      "right": "IDU096749-1_2025-06-25",
+      "temperature_difference": 0.0,
+      "previous_thi_difference": 0.14403764794677798,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-002",
+      "left": "IDU096749-1_2024-08-08",
+      "right": "IDU096749-1_2024-08-31",
+      "temperature_difference": 0.0,
+      "previous_thi_difference": 0.18795388259991697,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-003",
+      "left": "IDU096749-1_2024-07-03",
+      "right": "IDU096749-1_2024-07-29",
+      "temperature_difference": 0.0,
+      "previous_thi_difference": 0.2484353687464136,
+      "scores": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-004",
+      "left": "IDU096749-1_2024-09-03",
+      "right": "IDU096749-1_2024-09-20",
+      "temperature_difference": 0.0,
+      "previous_thi_difference": 0.28320945980718903,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-005",
+      "left": "IDU096749-1_2025-07-04",
+      "right": "IDU096749-1_2025-07-22",
+      "temperature_difference": 0.0,
+      "previous_thi_difference": 0.4505023980661065,
+      "scores": {
+        "A": 0.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-006",
+      "left": "IDU096749-1_2024-08-15",
+      "right": "IDU096749-1_2024-08-25",
+      "temperature_difference": 0.0,
+      "previous_thi_difference": 0.46497329916307706,
+      "scores": {
+        "A": 0.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-007",
+      "left": "IDU096749-1_2024-02-18",
+      "right": "IDU096749-1_2024-02-27",
+      "temperature_difference": 0.0,
+      "previous_thi_difference": 0.4813068228755988,
+      "scores": {
+        "A": 0.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-008",
+      "left": "IDU096749-1_2024-04-04",
+      "right": "IDU096749-1_2024-04-17",
+      "temperature_difference": 0.0,
+      "previous_thi_difference": 0.4825674773053912,
+      "scores": {
+        "A": 0.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-009",
+      "left": "IDU096749-1_2024-06-08",
+      "right": "IDU096749-1_2024-06-23",
+      "temperature_difference": 0.0,
+      "previous_thi_difference": 0.7474477321615005,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-010",
+      "left": "IDU096749-1_2025-01-04",
+      "right": "IDU096749-1_2025-01-19",
+      "temperature_difference": 0.0,
+      "previous_thi_difference": 0.8806509249550061,
+      "scores": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-011",
+      "left": "IDU096749-1_2025-07-13",
+      "right": "IDU096749-1_2025-07-21",
+      "temperature_difference": 0.0,
+      "previous_thi_difference": 0.9068181177938008,
+      "scores": {
+        "A": 0.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-012",
+      "left": "IDU096749-1_2024-10-16",
+      "right": "IDU096749-1_2024-10-31",
+      "temperature_difference": 0.09999999999999787,
+      "previous_thi_difference": 0.021541939402940358,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-013",
+      "left": "IDU096749-1_2025-07-03",
+      "right": "IDU096749-1_2025-07-11",
+      "temperature_difference": 0.09999999999999787,
+      "previous_thi_difference": 0.18921457119411755,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-014",
+      "left": "IDU096749-1_2024-09-17",
+      "right": "IDU096749-1_2024-09-27",
+      "temperature_difference": 0.09999999999999787,
+      "previous_thi_difference": 0.4188402884982345,
+      "scores": {
+        "A": 0.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-015",
+      "left": "IDU096749-1_2025-10-04",
+      "right": "IDU096749-1_2025-10-11",
+      "temperature_difference": 0.09999999999999787,
+      "previous_thi_difference": 0.43844736623123026,
+      "scores": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-016",
+      "left": "IDU096749-1_2024-05-19",
+      "right": "IDU096749-1_2024-05-30",
+      "temperature_difference": 0.09999999999999787,
+      "previous_thi_difference": 0.8220781628617893,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-017",
+      "left": "IDU096749-1_2024-08-13",
+      "right": "IDU096749-1_2024-08-21",
+      "temperature_difference": 0.09999999999999787,
+      "previous_thi_difference": 0.8511475468808243,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-018",
+      "left": "IDU096749-1_2025-11-04",
+      "right": "IDU096749-1_2025-11-25",
+      "temperature_difference": 0.10000000000000142,
+      "previous_thi_difference": 0.034680864088443286,
+      "scores": {
+        "A": 0.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-019",
+      "left": "IDU096749-1_2024-11-07",
+      "right": "IDU096749-1_2024-11-24",
+      "temperature_difference": 0.10000000000000142,
+      "previous_thi_difference": 0.06554075729332354,
+      "scores": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-020",
+      "left": "IDU096749-1_2024-12-08",
+      "right": "IDU096749-1_2024-12-27",
+      "temperature_difference": 0.10000000000000142,
+      "previous_thi_difference": 0.07187259474480001,
+      "scores": {
+        "A": 0.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-021",
+      "left": "IDU096749-1_2024-01-16",
+      "right": "IDU096749-1_2024-01-24",
+      "temperature_difference": 0.10000000000000142,
+      "previous_thi_difference": 0.21072544802994742,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-022",
+      "left": "IDU096749-1_2024-10-01",
+      "right": "IDU096749-1_2024-10-29",
+      "temperature_difference": 0.10000000000000142,
+      "previous_thi_difference": 0.3270134566873715,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-023",
+      "left": "IDU096749-1_2025-03-05",
+      "right": "IDU096749-1_2025-03-16",
+      "temperature_difference": 0.10000000000000142,
+      "previous_thi_difference": 0.37148819741377537,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-024",
+      "left": "IDU096749-1_2025-07-01",
+      "right": "IDU096749-1_2025-07-20",
+      "temperature_difference": 0.10000000000000142,
+      "previous_thi_difference": 0.4026570866106063,
+      "scores": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-025",
+      "left": "IDU096749-1_2024-05-24",
+      "right": "IDU096749-1_2024-05-31",
+      "temperature_difference": 0.10000000000000142,
+      "previous_thi_difference": 0.4704132460449024,
+      "scores": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-026",
+      "left": "IDU096749-1_2024-10-06",
+      "right": "IDU096749-1_2024-10-18",
+      "temperature_difference": 0.10000000000000142,
+      "previous_thi_difference": 0.5658970029262811,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-027",
+      "left": "IDU096749-1_2024-11-12",
+      "right": "IDU096749-1_2024-11-29",
+      "temperature_difference": 0.10000000000000142,
+      "previous_thi_difference": 0.5826488401022019,
+      "scores": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-028",
+      "left": "IDU096749-1_2024-05-06",
+      "right": "IDU096749-1_2024-05-13",
+      "temperature_difference": 0.10000000000000142,
+      "previous_thi_difference": 0.5957836005077723,
+      "scores": {
+        "A": 0.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-029",
+      "left": "IDU096749-1_2024-09-15",
+      "right": "IDU096749-1_2024-09-26",
+      "temperature_difference": 0.10000000000000142,
+      "previous_thi_difference": 0.6518821419382874,
+      "scores": {
+        "A": 0.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-030",
+      "left": "IDU096749-1_2025-11-10",
+      "right": "IDU096749-1_2025-11-17",
+      "temperature_difference": 0.1999999999999993,
+      "previous_thi_difference": 0.18011420739353667,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-031",
+      "left": "IDU096749-1_2024-06-02",
+      "right": "IDU096749-1_2024-06-20",
+      "temperature_difference": 0.1999999999999993,
+      "previous_thi_difference": 0.19522833009787632,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-032",
+      "left": "IDU096749-1_2024-06-07",
+      "right": "IDU096749-1_2024-06-15",
+      "temperature_difference": 0.1999999999999993,
+      "previous_thi_difference": 0.21187272705694582,
+      "scores": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-033",
+      "left": "IDU096749-1_2024-01-13",
+      "right": "IDU096749-1_2024-01-21",
+      "temperature_difference": 0.1999999999999993,
+      "previous_thi_difference": 0.22118766480791408,
+      "scores": {
+        "A": 0.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-034",
+      "left": "IDU096749-1_2025-08-05",
+      "right": "IDU096749-1_2025-08-15",
+      "temperature_difference": 0.1999999999999993,
+      "previous_thi_difference": 0.32573765514363373,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-035",
+      "left": "IDU096749-1_2025-09-07",
+      "right": "IDU096749-1_2025-09-22",
+      "temperature_difference": 0.1999999999999993,
+      "previous_thi_difference": 0.4101930336179933,
+      "scores": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-036",
+      "left": "IDU096749-1_2025-11-01",
+      "right": "IDU096749-1_2025-11-23",
+      "temperature_difference": 0.1999999999999993,
+      "previous_thi_difference": 0.5167720023468689,
+      "scores": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-037",
+      "left": "IDU096749-1_2024-11-03",
+      "right": "IDU096749-1_2024-11-11",
+      "temperature_difference": 0.1999999999999993,
+      "previous_thi_difference": 0.9446934332377559,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-038",
+      "left": "IDU096749-1_2024-09-04",
+      "right": "IDU096749-1_2024-09-21",
+      "temperature_difference": 0.20000000000000284,
+      "previous_thi_difference": 0.6312911117350701,
+      "scores": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-039",
+      "left": "IDU096749-1_2024-10-07",
+      "right": "IDU096749-1_2024-10-28",
+      "temperature_difference": 0.20000000000000284,
+      "previous_thi_difference": 0.7716801557651642,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-040",
+      "left": "IDU096749-1_2024-05-02",
+      "right": "IDU096749-1_2024-05-18",
+      "temperature_difference": 0.20000000000000284,
+      "previous_thi_difference": 0.9386478721348404,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-041",
+      "left": "IDU096749-1_2025-12-16",
+      "right": "IDU096749-1_2025-12-30",
+      "temperature_difference": 0.29999999999999716,
+      "previous_thi_difference": 0.20211954637467855,
+      "scores": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-042",
+      "left": "IDU096749-1_2025-01-12",
+      "right": "IDU096749-1_2025-01-25",
+      "temperature_difference": 0.3000000000000007,
+      "previous_thi_difference": 0.02740086438334899,
+      "scores": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-043",
+      "left": "IDU096749-1_2025-11-02",
+      "right": "IDU096749-1_2025-11-21",
+      "temperature_difference": 0.3000000000000007,
+      "previous_thi_difference": 0.052693945101399464,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-044",
+      "left": "IDU096749-1_2024-08-05",
+      "right": "IDU096749-1_2024-08-24",
+      "temperature_difference": 0.3000000000000007,
+      "previous_thi_difference": 0.40246055636757205,
+      "scores": {
+        "A": 0.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-045",
+      "left": "IDU096749-1_2025-07-15",
+      "right": "IDU096749-1_2025-07-24",
+      "temperature_difference": 0.3000000000000007,
+      "previous_thi_difference": 0.6941313259058539,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-046",
+      "left": "IDU096749-1_2024-10-03",
+      "right": "IDU096749-1_2024-10-24",
+      "temperature_difference": 0.3000000000000007,
+      "previous_thi_difference": 0.9099836570317308,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-047",
+      "left": "IDU096749-1_2024-07-08",
+      "right": "IDU096749-1_2024-07-21",
+      "temperature_difference": 0.3999999999999986,
+      "previous_thi_difference": 0.01651514712894908,
+      "scores": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-048",
+      "left": "IDU096749-1_2025-04-06",
+      "right": "IDU096749-1_2025-04-15",
+      "temperature_difference": 0.3999999999999986,
+      "previous_thi_difference": 0.19476098927658825,
+      "scores": {
+        "A": 0.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-049",
+      "left": "IDU096749-1_2024-07-02",
+      "right": "IDU096749-1_2024-07-28",
+      "temperature_difference": 0.3999999999999986,
+      "previous_thi_difference": 0.4122025403621734,
+      "scores": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-050",
+      "left": "IDU096749-1_2024-07-16",
+      "right": "IDU096749-1_2024-07-26",
+      "temperature_difference": 0.3999999999999986,
+      "previous_thi_difference": 0.7003759605997324,
+      "scores": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-051",
+      "left": "IDU096749-1_2024-06-01",
+      "right": "IDU096749-1_2024-06-22",
+      "temperature_difference": 0.40000000000000213,
+      "previous_thi_difference": 0.03178214786574429,
+      "scores": {
+        "A": 0.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-052",
+      "left": "IDU096749-1_2025-01-15",
+      "right": "IDU096749-1_2025-01-26",
+      "temperature_difference": 0.40000000000000213,
+      "previous_thi_difference": 0.33378656706476306,
+      "scores": {
+        "A": 0.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-053",
+      "left": "IDU096749-1_2024-12-14",
+      "right": "IDU096749-1_2024-12-23",
+      "temperature_difference": 0.5,
+      "previous_thi_difference": 0.3572471207980392,
+      "scores": {
+        "A": 1.0,
+        "B": 0.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    },
+    {
+      "pair_id": "pair-054",
+      "left": "IDU096749-1_2024-12-22",
+      "right": "IDU096749-1_2024-12-30",
+      "temperature_difference": 0.5,
+      "previous_thi_difference": 0.38775978002877665,
+      "scores": {
+        "A": 0.0,
+        "B": 1.0
+      },
+      "selection": "predictors_only_disjoint_greedy"
+    }
+  ],
+  "accuracy": {
+    "A": 0.7037037037037037,
+    "B": 0.6666666666666666
+  },
+  "effective_pairs": 54,
+  "represented_test_dates": 108
+}

@@ -1,0 +1,33 @@
+{
+  "passed": 28,
+  "checks": [
+    "Frozen inputs and model verified by SHA-256",
+    "V1 package checksums",
+    "V2 package checksums",
+    "No holdout in fitting or calibration data",
+    "Imputation solely on 2019-2025 eligible training subset",
+    "Forecast inputs exclude target availability and outcomes",
+    "Full training size",
+    "All signal thresholds originate in prior forward predictions",
+    "strict full calendar",
+    "strict valid hourly observations",
+    "strict THI reconstructed from T and dew point",
+    "strict exact D-1 with calendar gaps",
+    "strict month boundary, risk and first night",
+    "strict no score outside at-risk group",
+    "strict all paired decisions and event counts at 5/10/20%",
+    "strict daily rates and Brier scores",
+    "strict decision reproduced without observations after 16:00 on 2026-02-21",
+    "strict decision reproduced without observations after 16:00 on 2026-10-01",
+    "sensitivity_413 full calendar",
+    "sensitivity_413 valid hourly observations",
+    "sensitivity_413 THI reconstructed from T and dew point",
+    "sensitivity_413 exact D-1 with calendar gaps",
+    "sensitivity_413 month boundary, risk and first night",
+    "sensitivity_413 no score outside at-risk group",
+    "sensitivity_413 all paired decisions and event counts at 5/10/20%",
+    "sensitivity_413 daily rates and Brier scores",
+    "sensitivity_413 decision reproduced without observations after 16:00 on 2026-05-15",
+    "sensitivity_413 decision reproduced without observations after 16:00 on 2026-10-01"
+  ]
+}

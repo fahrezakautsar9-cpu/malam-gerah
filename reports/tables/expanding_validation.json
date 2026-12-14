@@ -1,0 +1,4 @@
+{
+  "status": "not_available",
+  "reason": "Four training years are needed for 100 complete nights per calendar month. No earlier expanding-window split satisfies the reference requirement. Use the held-out 2023 validation year."
+}

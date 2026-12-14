@@ -1,0 +1,4709 @@
+{
+  "query": "afternoon dew point nighttime humid heat prediction Jakarta",
+  "date": "2026-12-13",
+  "crossref": {
+    "status": 200,
+    "response": {
+      "status": "ok",
+      "message-type": "work-list",
+      "message-version": "1.0.0",
+      "message": {
+        "facets": {},
+        "total-results": 1976496,
+        "items": [
+          {
+            "indexed": {
+              "date-parts": [
+                [
+                  2026,
+                  2,
+                  19
+                ]
+              ],
+              "date-time": "2026-02-19T06:40:12Z",
+              "timestamp": 1771483212872,
+              "version": "3.50.1"
+            },
+            "reference-count": 22,
+            "publisher": "Elsevier BV",
+            "license": [
+              {
+                "start": {
+                  "date-parts": [
+                    [
+                      2016,
+                      5,
+                      1
+                    ]
+                  ],
+                  "date-time": "2016-05-01T00:00:00Z",
+                  "timestamp": 1462060800000
+                },
+                "content-version": "tdm",
+                "delay-in-days": 0,
+                "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+              }
+            ],
+            "funder": [
+              {
+                "name": "Genuenese Atheneum",
+                "award": [
+                  "D34G13000170005"
+                ],
+                "award-info": [
+                  {
+                    "award-number": [
+                      "D34G13000170005"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "content-domain": {
+              "domain": [
+                "elsevier.com",
+                "sciencedirect.com"
+              ],
+              "crossmark-restriction": true
+            },
+            "short-container-title": [
+              "Applied Thermal Engineering"
+            ],
+            "published-print": {
+              "date-parts": [
+                [
+                  2016,
+                  5
+                ]
+              ]
+            },
+            "DOI": "10.1016/j.applthermaleng.2015.12.077",
+            "type": "journal-article",
+            "created": {
+              "date-parts": [
+                [
+                  2016,
+                  3,
+                  2
+                ]
+              ],
+              "date-time": "2016-03-02T17:05:38Z",
+              "timestamp": 1456938338000
+            },
+            "page": "820-828",
+            "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+            "source": "Crossref",
+            "is-referenced-by-count": 25,
+            "special_numbering": "C",
+            "title": [
+              "Exploitation of humid air latent heat by means of solar assisted heat pumps operating below the dew point"
+            ],
+            "prefix": "10.1016",
+            "volume": "100",
+            "author": [
+              {
+                "ORCID": "https://orcid.org/0000-0002-4340-8474",
+                "authenticated-orcid": false,
+                "given": "Federico",
+                "family": "Scarpa",
+                "sequence": "first",
+                "affiliation": [],
+                "role": [
+                  {
+                    "role": "author",
+                    "vocabulary": "crossref"
+                  }
+                ]
+              },
+              {
+                "given": "Luca A.",
+                "family": "Tagliafico",
+                "sequence": "additional",
+                "affiliation": [],
+                "role": [
+                  {
+                    "role": "author",
+                    "vocabulary": "crossref"
+                  }
+                ]
+              }
+            ],
+            "member": "78",
+            "reference": [
+              {
+                "issue": "1",
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0010",
+                "doi-asserted-by": "crossref",
+                "first-page": "59",
+                "DOI": "10.1016/j.applthermaleng.2010.08.012",
+                "article-title": "Integrated solar-assisted heat pumps for water heating coupled to gas burners; control criteria for dynamic operation",
+                "volume": "31",
+                "author": "Scarpa",
+                "year": "2011",
+                "journal-title": "Appl. Therm. Eng"
+              },
+              {
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0015",
+                "first-page": "1",
+                "article-title": "An experimental approach for the dynamic investigation on solar assisted direct expansion heat pumps",
+                "volume": "43",
+                "author": "Scarpa",
+                "year": "2015",
+                "journal-title": "Chem. Eng. Trans"
+              },
+              {
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0020",
+                "doi-asserted-by": "crossref",
+                "first-page": "79",
+                "DOI": "10.1016/S0960-1481(00)00003-3",
+                "article-title": "Experimental and theoretical investigation of a solar heating system with heat pump",
+                "volume": "21",
+                "author": "Kaygusuz",
+                "year": "2000",
+                "journal-title": "Renew. Energy"
+              },
+              {
+                "issue": "4",
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0025",
+                "doi-asserted-by": "crossref",
+                "first-page": "337",
+                "DOI": "10.1016/S0360-5442(97)00079-0",
+                "article-title": "Exergy analysis and optimization of a solar-assisted heat pump",
+                "volume": "23",
+                "author": "Reyes",
+                "year": "1998",
+                "journal-title": "Energy"
+              },
+              {
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0030",
+                "doi-asserted-by": "crossref",
+                "first-page": "1089",
+                "DOI": "10.1016/S0196-8904(02)00110-3",
+                "article-title": "Experimental study on solar assisted heat pump system for heat supply",
+                "volume": "44",
+                "author": "Kuang",
+                "year": "2003",
+                "journal-title": "Energy Conv. Manag"
+              },
+              {
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0035",
+                "first-page": "633",
+                "article-title": "Long-term performance of solar-assisted heat pumps water heater, Renew",
+                "volume": "29",
+                "author": "Huang",
+                "year": "2003",
+                "journal-title": "Energy"
+              },
+              {
+                "issue": "1",
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0040",
+                "doi-asserted-by": "crossref",
+                "first-page": "33",
+                "DOI": "10.1016/S0038-092X(03)00110-5",
+                "article-title": "Performance analysis of a solar-assisted heat pump water heater",
+                "volume": "74",
+                "author": "Chyng",
+                "year": "2003",
+                "journal-title": "Sol. Energy"
+              },
+              {
+                "issue": "1–2",
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0045",
+                "doi-asserted-by": "crossref",
+                "first-page": "216",
+                "DOI": "10.1016/j.applthermaleng.2014.02.016",
+                "article-title": "Direct expansion solar assisted heat pumps – a clean steady state approach for overall performance analysis",
+                "volume": "66",
+                "author": "Tagliafico",
+                "year": "2014",
+                "journal-title": "Appl. Therm. Eng"
+              },
+              {
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0050",
+                "doi-asserted-by": "crossref",
+                "first-page": "1049",
+                "DOI": "10.1016/S1359-4311(00)00105-8",
+                "article-title": "The performance of a solar assisted heat pump water heating system",
+                "volume": "21",
+                "author": "Hawlader",
+                "year": "2000",
+                "journal-title": "Appl. Therm. Eng"
+              },
+              {
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0055",
+                "doi-asserted-by": "crossref",
+                "first-page": "2187",
+                "DOI": "10.1016/j.enconman.2009.04.037",
+                "article-title": "A review of heat-pump drying (HPD): part 2 – applications and performance assessments",
+                "volume": "50",
+                "author": "Colak",
+                "year": "2009",
+                "journal-title": "Energy Conv. Manag"
+              },
+              {
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0060",
+                "first-page": "494",
+                "article-title": "Fresh air moisture control with a water-source heat pump and enthalpy recovery system",
+                "volume": "107",
+                "author": "Domitrovic",
+                "year": "2001",
+                "journal-title": "ASHRAE Trans"
+              },
+              {
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0065",
+                "doi-asserted-by": "crossref",
+                "first-page": "340",
+                "DOI": "10.1016/j.enbuild.2013.06.018",
+                "article-title": "Experimental evaluation of using various renewable energy sources for heating a greenhouse",
+                "volume": "65",
+                "author": "Esen",
+                "year": "2013",
+                "journal-title": "Energy Build"
+              },
+              {
+                "issue": "1",
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0070",
+                "doi-asserted-by": "crossref",
+                "first-page": "15",
+                "DOI": "10.1016/S0038-092X(00)00015-3",
+                "article-title": "Thermal performance of a solar-aided latent heat store used for space heating by heat pump",
+                "volume": "69",
+                "author": "Esen",
+                "year": "2000",
+                "journal-title": "Sol. Energy"
+              },
+              {
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0075",
+                "series-title": "Two-Phase Flow, Boiling, and Condensation: In Conventional and Miniature Systems",
+                "author": "Ghiaasiaan",
+                "year": "2008"
+              },
+              {
+                "issue": "3",
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0080",
+                "doi-asserted-by": "crossref",
+                "first-page": "473",
+                "DOI": "10.1002/aic.690070326",
+                "article-title": "Effects of superheated vapor and noncondensable gases on laminar film condensation",
+                "volume": "7",
+                "author": "Sparrow",
+                "year": "1961",
+                "journal-title": "AIChE J."
+              },
+              {
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0085",
+                "doi-asserted-by": "crossref",
+                "first-page": "1125",
+                "DOI": "10.1016/0017-9310(66)90035-4",
+                "article-title": "Condensation heat transfer in the presence on noncondensable, interfacial resistance superheating variable properties and diffusion",
+                "volume": "9",
+                "author": "Minkowycz",
+                "year": "1966",
+                "journal-title": "Int. J Heat Mass Transf"
+              },
+              {
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0090",
+                "series-title": "Principles of Heat Transfer",
+                "author": "Kreith",
+                "year": "1973"
+              },
+              {
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0095",
+                "series-title": "Experimental study on free-convection condensation heat transfer from moist air",
+                "author": "Nagai",
+                "year": "2005"
+              },
+              {
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0100",
+                "series-title": "Compressor, collection of datasheets, refrigeration and air conditioning",
+                "first-page": "62",
+                "author": "Danfoss",
+                "year": "2002"
+              },
+              {
+                "issue": "1",
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0105",
+                "doi-asserted-by": "crossref",
+                "first-page": "1",
+                "DOI": "10.1016/j.applthermaleng.2011.08.005",
+                "article-title": "A compact dynamic model for household vapor compression refrigerated systems",
+                "volume": "35",
+                "author": "Tagliafico",
+                "year": "2012",
+                "journal-title": "Appl. Therm. Eng"
+              },
+              {
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0110",
+                "series-title": "Building components and building elements – thermal resistance and thermal transmittance – calculation method",
+                "author": "ISO 6946",
+                "year": "2007"
+              },
+              {
+                "key": "10.1016/j.applthermaleng.2015.12.077_bib0115",
+                "series-title": "EES – engineering equation solver",
+                "author": "Klein",
+                "year": "2015"
+              }
+            ],
+            "container-title": [
+              "Applied Thermal Engineering"
+            ],
+            "language": "en",
+            "link": [
+              {
+                "URL": "https://api.elsevier.com/content/article/PII:S1359431115014805?httpAccept=text/xml",
+                "content-type": "text/xml",
+                "content-version": "vor",
+                "intended-application": "text-mining"
+              },
+              {
+                "URL": "https://api.elsevier.com/content/article/PII:S1359431115014805?httpAccept=text/plain",
+                "content-type": "text/plain",
+                "content-version": "vor",
+                "intended-application": "text-mining"
+              }
+            ],
+            "deposited": {
+              "date-parts": [
+                [
+                  2018,
+                  9,
+                  14
+                ]
+              ],
+              "date-time": "2018-09-14T13:29:51Z",
+              "timestamp": 1536931791000
+            },
+            "score": 31.842615,
+            "resource": {
+              "primary": {
+                "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1359431115014805"
+              }
+            },
+            "issued": {
+              "date-parts": [
+                [
+                  2016,
+                  5
+                ]
+              ]
+            },
+            "references-count": 22,
+            "alternative-id": [
+              "S1359431115014805"
+            ],
+            "URL": "https://doi.org/10.1016/j.applthermaleng.2015.12.077",
+            "ISSN": [
+              "1359-4311"
+            ],
+            "issn-type": [
+              {
+                "value": "1359-4311",
+                "type": "print"
+              }
+            ],
+            "published": {
+              "date-parts": [
+                [
+                  2016,
+                  5
+                ]
+              ]
+            },
+            "assertion": [
+              {
+                "value": "Elsevier",
+                "name": "publisher",
+                "label": "This article is maintained by"
+              },
+              {
+                "value": "Exploitation of humid air latent heat by means of solar assisted heat pumps operating below the dew point",
+                "name": "articletitle",
+                "label": "Article Title"
+              },
+              {
+                "value": "Applied Thermal Engineering",
+                "name": "journaltitle",
+                "label": "Journal Title"
+              },
+              {
+                "value": "https://doi.org/10.1016/j.applthermaleng.2015.12.077",
+                "name": "articlelink",
+                "label": "CrossRef DOI link to publisher maintained version"
+              },
+              {
+                "value": "article",
+                "name": "content_type",
+                "label": "Content Type"
+              },
+              {
+                "value": "Copyright © 2016 Elsevier Ltd. All rights reserved.",
+                "name": "copyright",
+                "label": "Copyright"
+              }
+            ]
+          },
+          {
+            "indexed": {
+              "date-parts": [
+                [
+                  2026,
+                  2,
+                  26
+                ]
+              ],
+              "date-time": "2026-02-26T16:15:45Z",
+              "timestamp": 1772122545015,
+              "version": "3.50.1"
+            },
+            "description": "Supplemental Information for 10.1021/acsaem.3c02976",
+            "reference-count": 0,
+            "publisher": "American Chemical Society (ACS)",
+            "content-domain": {
+              "domain": [],
+              "crossmark-restriction": false
+            },
+            "DOI": "10.1021/acsaem.3c02976.s001",
+            "type": "component",
+            "created": {
+              "date-parts": [
+                [
+                  2024,
+                  2,
+                  23
+                ]
+              ],
+              "date-time": "2024-02-23T11:30:15Z",
+              "timestamp": 1708687815000
+            },
+            "source": "Crossref",
+            "is-referenced-by-count": 0,
+            "title": [
+              "Increased Water Uptake of Li[Ni0.6Co0.2Mn0.2]O2 for Lithium-Ion Batteries in Humid Nitrogen above a Critical Gas Dew Point"
+            ],
+            "prefix": "10.1021",
+            "member": "316",
+            "deposited": {
+              "date-parts": [
+                [
+                  2024,
+                  3,
+                  11
+                ]
+              ],
+              "date-time": "2024-03-11T03:34:32Z",
+              "timestamp": 1710128072000
+            },
+            "score": 30.422554,
+            "resource": {
+              "primary": {
+                "URL": "https://pubs.acs.org/doi/suppl/10.1021/acsaem.3c02976/suppl_file/ae3c02976_si_001.pdf"
+              }
+            },
+            "issued": {
+              "date-parts": [
+                [
+                  null
+                ]
+              ]
+            },
+            "references-count": 0,
+            "URL": "https://doi.org/10.1021/acsaem.3c02976.s001",
+            "relation": {
+              "is-component-of": [
+                {
+                  "id-type": "doi",
+                  "id": "10.1021/acsaem.3c02976",
+                  "asserted-by": "object"
+                }
+              ]
+            }
+          },
+          {
+            "indexed": {
+              "date-parts": [
+                [
+                  2022,
+                  10,
+                  25
+                ]
+              ],
+              "date-time": "2022-10-25T04:22:39Z",
+              "timestamp": 1666671759529
+            },
+            "reference-count": 0,
+            "publisher": "American Society of Agricultural and Biological Engineers (ASABE)",
+            "issue": "6",
+            "content-domain": {
+              "domain": [],
+              "crossmark-restriction": false
+            },
+            "DOI": "10.13031/2013.30638",
+            "type": "journal-article",
+            "created": {
+              "date-parts": [
+                [
+                  2013,
+                  10,
+                  22
+                ]
+              ],
+              "date-time": "2013-10-22T15:59:10Z",
+              "timestamp": 1382457550000
+            },
+            "page": "1786-1790",
+            "source": "Crossref",
+            "is-referenced-by-count": 0,
+            "title": [
+              "Daily Mean Dew Point Temperature Prediction for Ventilation Control in Humid Climates"
+            ],
+            "prefix": "10.13031",
+            "volume": "30",
+            "author": [
+              {
+                "family": "J. L. Koon",
+                "sequence": "first",
+                "affiliation": [],
+                "role": [
+                  {
+                    "role": "author",
+                    "vocabulary": "crossref"
+                  }
+                ]
+              },
+              {
+                "family": "C. A. Flood",
+                "sequence": "additional",
+                "affiliation": [],
+                "role": [
+                  {
+                    "role": "author",
+                    "vocabulary": "crossref"
+                  }
+                ]
+              },
+              {
+                "family": "Jr.",
+                "sequence": "additional",
+                "affiliation": [],
+                "role": [
+                  {
+                    "role": "author",
+                    "vocabulary": "crossref"
+                  }
+                ]
+              },
+              {
+                "family": "R. D. Trumbull",
+                "sequence": "additional",
+                "affiliation": [],
+                "role": [
+                  {
+                    "role": "author",
+                    "vocabulary": "crossref"
+                  }
+                ]
+              },
+              {
+                "family": "R. N. Brewer",
+                "sequence": "additional",
+                "affiliation": [],
+                "role": [
+                  {
+                    "role": "author",
+                    "vocabulary": "crossref"
+                  }
+                ]
+              }
+            ],
+            "member": "5183",
+            "published-online": {
+              "date-parts": [
+                [
+                  1987
+                ]
+              ]
+            },
+            "container-title": [
+              "Transactions of the ASAE"
+            ],
+            "language": "en",
+            "link": [
+              {
+                "URL": "http://elibrary.asabe.org/azdez.asp?JID=3&AID=30638&t=2&v=30&i=6&CID=t1987&redir=aid=30638&redir=%5Bconfid=t1987%5D&redirType=&downPDF=Y&directPDF=Y",
+                "content-type": "unspecified",
+                "content-version": "vor",
+                "intended-application": "similarity-checking"
+              }
+            ],
+            "deposited": {
+              "date-parts": [
+                [
+                  2022,
+                  10,
+                  24
+                ]
+              ],
+              "date-time": "2022-10-24T18:40:00Z",
+              "timestamp": 1666636800000
+            },
+            "score": 29.851677,
+            "resource": {
+              "primary": {
+                "URL": "http://elibrary.asabe.org/abstract.asp??JID=3&AID=30638&CID=t1987&v=30&i=6&T=1"
+              }
+            },
+            "issued": {
+              "date-parts": [
+                [
+                  1987
+                ]
+              ]
+            },
+            "references-count": 0,
+            "journal-issue": {
+              "issue": "6",
+              "published-online": {
+                "date-parts": [
+                  [
+                    1987
+                  ]
+                ]
+              }
+            },
+            "URL": "https://doi.org/10.13031/2013.30638",
+            "ISSN": [
+              "2151-0059"
+            ],
+            "issn-type": [
+              {
+                "value": "2151-0059",
+                "type": "electronic"
+              }
+            ],
+            "published": {
+              "date-parts": [
+                [
+                  1987
+                ]
+              ]
+            }
+          }
+        ],
+        "items-per-page": 3,
+        "query": {
+          "start-index": 0,
+          "search-terms": null
+        }
+      }
+    }
+  },
+  "openalex": {
+    "status": 200,
+    "response": {
+      "meta": {
+        "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+        "count": 3,
+        "db_response_time_ms": 173,
+        "page": 1,
+        "per_page": 3,
+        "groups_count": null,
+        "x_query": {
+          "oql": "get works with (afternoon dew point nighttime humid heat prediction Jakarta) in the title, abstract, or full text",
+          "x_new_oql": "get works with (afternoon dew point nighttime humid heat prediction Jakarta) in the title, abstract, or full text",
+          "oqo": {
+            "get_rows": "works",
+            "filter_rows": [
+              {
+                "column_id": "fulltext.search",
+                "value": "afternoon dew point nighttime humid heat prediction Jakarta",
+                "operator": "has"
+              }
+            ]
+          },
+          "url": "/works?filter=fulltext.search:afternoon dew point nighttime humid heat prediction Jakarta&per_page=3",
+          "order": "best matches first",
+          "order_default": true
+        },
+        "cost_usd": 0.001
+      },
+      "results": [
+        {
+          "id": "https://openalex.org/W2883256013",
+          "doi": "https://doi.org/10.3390/buildings8080095",
+          "title": "Potential of Thermal Energy Storage Using Coconut Oil for Air Temperature Control",
+          "display_name": "Potential of Thermal Energy Storage Using Coconut Oil for Air Temperature Control",
+          "alternate_titles": [],
+          "relevance_score": 11.234024,
+          "publication_year": 2018,
+          "publication_date": "2018-07-24",
+          "publication_date_precision": "day",
+          "ids": {
+            "openalex": "https://openalex.org/W2883256013",
+            "doi": "https://doi.org/10.3390/buildings8080095",
+            "mag": "2883256013"
+          },
+          "language": "en",
+          "primary_location": {
+            "id": "doi:10.3390/buildings8080095",
+            "doi": "https://doi.org/10.3390/buildings8080095",
+            "is_oa": true,
+            "landing_page_url": "http://dx.doi.org/10.3390/buildings8080095",
+            "pdf_url": "https://www.mdpi.com/2075-5309/8/8/95/pdf?version=1532428149",
+            "source": {
+              "id": "https://openalex.org/S4210191137",
+              "display_name": "Buildings",
+              "issn_l": "2075-5309",
+              "issn": [
+                "2075-5309"
+              ],
+              "is_oa": true,
+              "is_in_doaj": true,
+              "is_core": true,
+              "is_suspected_hijacked": false,
+              "listed_in": [
+                "anvur-class-a",
+                "anvur-scientific",
+                "cwts-core",
+                "doaj",
+                "norway-1",
+                "poland-70",
+                "russia-white-list-1"
+              ],
+              "host_organization": "https://openalex.org/P4310310987",
+              "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310310987"
+              ],
+              "host_organization_lineage_names": [
+                "Multidisciplinary Digital Publishing Institute"
+              ],
+              "type": "journal"
+            },
+            "license": "cc-by",
+            "license_id": "https://openalex.org/licenses/cc-by",
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Buildings",
+            "raw_type": "journal-article"
+          },
+          "parent_works": [],
+          "lineage": [
+            "https://openalex.org/W2883256013"
+          ],
+          "child_works_count": 0,
+          "pull_notice_works": [],
+          "type": "article",
+          "is_traditional": true,
+          "indexed_in": [
+            "crossref",
+            "doaj"
+          ],
+          "open_access": {
+            "is_oa": true,
+            "oa_status": "gold",
+            "oa_url": "https://www.mdpi.com/2075-5309/8/8/95/pdf?version=1532428149",
+            "any_repository_has_fulltext": true
+          },
+          "authorships": [
+            {
+              "author_position": "first",
+              "author": {
+                "id": "https://openalex.org/A5026980431",
+                "display_name": "Surjamanto Wonorahardjo",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0001-9719-2579",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0001-9719-2579"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I134635517",
+                  "display_name": "Bandung Institute of Technology",
+                  "ror": "https://ror.org/00apj8t60",
+                  "country_code": "ID",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I134635517"
+                  ]
+                }
+              ],
+              "countries": [
+                "ID"
+              ],
+              "is_corresponding": true,
+              "contributor_roles": [],
+              "raw_author_name": "Surjamanto Wonorahardjo",
+              "raw_affiliation_strings": [
+                "Building Technology Research Group, SAPPK, Institut Teknologi Bandung, Jl. Ganesha No. 10, Bandung 40132, Indonesia"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Building Technology Research Group, SAPPK, Institut Teknologi Bandung, Jl. Ganesha No. 10, Bandung 40132, Indonesia",
+                  "institution_ids": [
+                    "https://openalex.org/I134635517"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "middle",
+              "author": {
+                "id": "https://openalex.org/A5002062118",
+                "display_name": "Inge Magdalena Sutjahja",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0001-8342-5992",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0001-8342-5992"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I134635517",
+                  "display_name": "Bandung Institute of Technology",
+                  "ror": "https://ror.org/00apj8t60",
+                  "country_code": "ID",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I134635517"
+                  ]
+                }
+              ],
+              "countries": [
+                "ID"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "Inge Magdalena Sutjahja",
+              "raw_affiliation_strings": [
+                "Physics Department, FMIPA, Institut Teknologi Bandung, Jl. Ganesha No. 10, Bandung 40132, Indonesia"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Physics Department, FMIPA, Institut Teknologi Bandung, Jl. Ganesha No. 10, Bandung 40132, Indonesia",
+                  "institution_ids": [
+                    "https://openalex.org/I134635517"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "middle",
+              "author": {
+                "id": "https://openalex.org/A5110801942",
+                "display_name": "Daniel Kurnia",
+                "type": null,
+                "orcid": null,
+                "observed_orcids": []
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I134635517",
+                  "display_name": "Bandung Institute of Technology",
+                  "ror": "https://ror.org/00apj8t60",
+                  "country_code": "ID",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I134635517"
+                  ]
+                }
+              ],
+              "countries": [
+                "ID"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "Daniel Kurnia",
+              "raw_affiliation_strings": [
+                "Physics Department, FMIPA, Institut Teknologi Bandung, Jl. Ganesha No. 10, Bandung 40132, Indonesia"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Physics Department, FMIPA, Institut Teknologi Bandung, Jl. Ganesha No. 10, Bandung 40132, Indonesia",
+                  "institution_ids": [
+                    "https://openalex.org/I134635517"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "middle",
+              "author": {
+                "id": "https://openalex.org/A5112215890",
+                "display_name": "Zulfikar Fahmi",
+                "type": null,
+                "orcid": null,
+                "observed_orcids": []
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I134635517",
+                  "display_name": "Bandung Institute of Technology",
+                  "ror": "https://ror.org/00apj8t60",
+                  "country_code": "ID",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I134635517"
+                  ]
+                }
+              ],
+              "countries": [
+                "ID"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "Zulfikar Fahmi",
+              "raw_affiliation_strings": [
+                "Physics Department, FMIPA, Institut Teknologi Bandung, Jl. Ganesha No. 10, Bandung 40132, Indonesia"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Physics Department, FMIPA, Institut Teknologi Bandung, Jl. Ganesha No. 10, Bandung 40132, Indonesia",
+                  "institution_ids": [
+                    "https://openalex.org/I134635517"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "last",
+              "author": {
+                "id": "https://openalex.org/A5075720231",
+                "display_name": "Widya A Putri",
+                "type": null,
+                "orcid": null,
+                "observed_orcids": []
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I134635517",
+                  "display_name": "Bandung Institute of Technology",
+                  "ror": "https://ror.org/00apj8t60",
+                  "country_code": "ID",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I134635517"
+                  ]
+                }
+              ],
+              "countries": [
+                "ID"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "Widya Arisya Putri",
+              "raw_affiliation_strings": [
+                "Physics Department, FMIPA, Institut Teknologi Bandung, Jl. Ganesha No. 10, Bandung 40132, Indonesia"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Physics Department, FMIPA, Institut Teknologi Bandung, Jl. Ganesha No. 10, Bandung 40132, Indonesia",
+                  "institution_ids": [
+                    "https://openalex.org/I134635517"
+                  ]
+                }
+              ]
+            }
+          ],
+          "institutions": [],
+          "countries_distinct_count": 1,
+          "institutions_distinct_count": 1,
+          "corresponding_author_ids": [
+            "https://openalex.org/A5026980431"
+          ],
+          "corresponding_institution_ids": [
+            "https://openalex.org/I134635517"
+          ],
+          "apc_list": {
+            "value": 2600,
+            "currency": "CHF",
+            "value_usd": 3136
+          },
+          "apc_paid": {
+            "value": 2600,
+            "currency": "CHF",
+            "value_usd": 3136
+          },
+          "fwci": 4.7056,
+          "is_authors_truncated": false,
+          "has_fulltext": true,
+          "cited_by_count": 73,
+          "reviewed_by_count": 0,
+          "citation_normalized_percentile": {
+            "value": 0.95439831,
+            "is_in_top_1_percent": false,
+            "is_in_top_10_percent": true
+          },
+          "cited_by_percentile_year": {
+            "min": 96,
+            "max": 97
+          },
+          "biblio": {
+            "volume": "8",
+            "issue": "8",
+            "first_page": "95",
+            "last_page": null
+          },
+          "is_retracted": false,
+          "is_pulled": false,
+          "has_ai_disclosure": false,
+          "ai_disclosure": null,
+          "is_paratext": false,
+          "is_xpac": false,
+          "primary_topic": {
+            "id": "https://openalex.org/T10938",
+            "display_name": "Phase Change Materials Research",
+            "score": 0.9961000084877014,
+            "subfield": {
+              "id": "https://openalex.org/subfields/2210",
+              "display_name": "Mechanical Engineering"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/22",
+              "display_name": "Engineering"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          "topics": [
+            {
+              "id": "https://openalex.org/T10938",
+              "display_name": "Phase Change Materials Research",
+              "score": 0.9961000084877014,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2210",
+                "display_name": "Mechanical Engineering"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/22",
+                "display_name": "Engineering"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T10121",
+              "display_name": "Building Energy and Comfort Optimization",
+              "score": 0.0017999999690800905,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2215",
+                "display_name": "Building and Construction"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/22",
+                "display_name": "Engineering"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T11774",
+              "display_name": "Adsorption and Cooling Systems",
+              "score": 0.0012000000569969416,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2210",
+                "display_name": "Mechanical Engineering"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/22",
+                "display_name": "Engineering"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            }
+          ],
+          "keywords": [
+            {
+              "id": "https://openalex.org/keywords/thermal-energy-storage",
+              "display_name": "thermal energy storage",
+              "score": 0.9959999918937683
+            },
+            {
+              "id": "https://openalex.org/keywords/coconut-oil",
+              "display_name": "coconut oil",
+              "score": 0.9980000257492065
+            },
+            {
+              "id": "https://openalex.org/keywords/thermal-mass",
+              "display_name": "thermal mass",
+              "score": 0.609000027179718
+            },
+            {
+              "id": "https://openalex.org/keywords/indoor-temperature-control",
+              "display_name": "indoor temperature control",
+              "score": 0.8330000042915344
+            },
+            {
+              "id": "https://openalex.org/keywords/air-conditioning",
+              "display_name": "air conditioning",
+              "score": 0.6060000061988831
+            },
+            {
+              "id": "https://openalex.org/keywords/heat-absorption-and-release",
+              "display_name": "heat absorption and release",
+              "score": 0.6629999876022339
+            },
+            {
+              "id": "https://openalex.org/keywords/melting-point",
+              "display_name": "melting point",
+              "score": 0.6000000238418579
+            },
+            {
+              "id": "https://openalex.org/keywords/tropical-climate",
+              "display_name": "tropical climate",
+              "score": 0.5149999856948853
+            },
+            {
+              "id": "https://openalex.org/keywords/building-energy-efficiency",
+              "display_name": "building energy efficiency",
+              "score": 0.5479999780654907
+            }
+          ],
+          "concepts": [
+            {
+              "id": "https://openalex.org/C183287310",
+              "wikidata": "https://www.wikidata.org/wiki/Q2142963",
+              "display_name": "Thermal energy storage",
+              "level": 2,
+              "score": 0.6290006637573242
+            },
+            {
+              "id": "https://openalex.org/C103742991",
+              "wikidata": "https://www.wikidata.org/wiki/Q173725",
+              "display_name": "Air conditioning",
+              "level": 2,
+              "score": 0.606644332408905
+            },
+            {
+              "id": "https://openalex.org/C39432304",
+              "wikidata": "https://www.wikidata.org/wiki/Q188847",
+              "display_name": "Environmental science",
+              "level": 0,
+              "score": 0.577966034412384
+            },
+            {
+              "id": "https://openalex.org/C204530211",
+              "wikidata": "https://www.wikidata.org/wiki/Q752823",
+              "display_name": "Thermal",
+              "level": 2,
+              "score": 0.5074250102043152
+            },
+            {
+              "id": "https://openalex.org/C128014804",
+              "wikidata": "https://www.wikidata.org/wiki/Q3150682",
+              "display_name": "Thermal mass",
+              "level": 3,
+              "score": 0.505193293094635
+            },
+            {
+              "id": "https://openalex.org/C107706546",
+              "wikidata": "https://www.wikidata.org/wiki/Q189124",
+              "display_name": "Heat exchanger",
+              "level": 2,
+              "score": 0.49543941020965576
+            },
+            {
+              "id": "https://openalex.org/C133913538",
+              "wikidata": "https://www.wikidata.org/wiki/Q774514",
+              "display_name": "Thermal comfort",
+              "level": 2,
+              "score": 0.4727816581726074
+            },
+            {
+              "id": "https://openalex.org/C548081761",
+              "wikidata": "https://www.wikidata.org/wiki/Q180388",
+              "display_name": "Waste management",
+              "level": 1,
+              "score": 0.4347047805786133
+            },
+            {
+              "id": "https://openalex.org/C107861326",
+              "wikidata": "https://www.wikidata.org/wiki/Q209233",
+              "display_name": "Thermal energy",
+              "level": 2,
+              "score": 0.4220463037490845
+            },
+            {
+              "id": "https://openalex.org/C204861789",
+              "wikidata": "https://www.wikidata.org/wiki/Q4698340",
+              "display_name": "Air mass (solar energy)",
+              "level": 3,
+              "score": 0.4207281172275543
+            },
+            {
+              "id": "https://openalex.org/C78762247",
+              "wikidata": "https://www.wikidata.org/wiki/Q1273174",
+              "display_name": "Petroleum engineering",
+              "level": 1,
+              "score": 0.4103868007659912
+            },
+            {
+              "id": "https://openalex.org/C192562407",
+              "wikidata": "https://www.wikidata.org/wiki/Q228736",
+              "display_name": "Materials science",
+              "level": 0,
+              "score": 0.383220374584198
+            },
+            {
+              "id": "https://openalex.org/C87717796",
+              "wikidata": "https://www.wikidata.org/wiki/Q146326",
+              "display_name": "Environmental engineering",
+              "level": 1,
+              "score": 0.3453734517097473
+            },
+            {
+              "id": "https://openalex.org/C153294291",
+              "wikidata": "https://www.wikidata.org/wiki/Q25261",
+              "display_name": "Meteorology",
+              "level": 1,
+              "score": 0.2743189334869385
+            },
+            {
+              "id": "https://openalex.org/C127413603",
+              "wikidata": "https://www.wikidata.org/wiki/Q11023",
+              "display_name": "Engineering",
+              "level": 0,
+              "score": 0.19836002588272095
+            },
+            {
+              "id": "https://openalex.org/C97355855",
+              "wikidata": "https://www.wikidata.org/wiki/Q11473",
+              "display_name": "Thermodynamics",
+              "level": 1,
+              "score": 0.18901652097702026
+            },
+            {
+              "id": "https://openalex.org/C78519656",
+              "wikidata": "https://www.wikidata.org/wiki/Q101333",
+              "display_name": "Mechanical engineering",
+              "level": 1,
+              "score": 0.18266817927360535
+            },
+            {
+              "id": "https://openalex.org/C205649164",
+              "wikidata": "https://www.wikidata.org/wiki/Q1071",
+              "display_name": "Geography",
+              "level": 0,
+              "score": 0.108488529920578
+            },
+            {
+              "id": "https://openalex.org/C146978453",
+              "wikidata": "https://www.wikidata.org/wiki/Q3798668",
+              "display_name": "Aerospace engineering",
+              "level": 1,
+              "score": 0.09357050061225891
+            },
+            {
+              "id": "https://openalex.org/C111603439",
+              "wikidata": "https://www.wikidata.org/wiki/Q752193",
+              "display_name": "Boundary layer",
+              "level": 2,
+              "score": 0.0
+            },
+            {
+              "id": "https://openalex.org/C121332964",
+              "wikidata": "https://www.wikidata.org/wiki/Q413",
+              "display_name": "Physics",
+              "level": 0,
+              "score": 0.0
+            }
+          ],
+          "mesh": [],
+          "locations_count": 2,
+          "locations": [
+            {
+              "id": "doi:10.3390/buildings8080095",
+              "doi": "https://doi.org/10.3390/buildings8080095",
+              "is_oa": true,
+              "landing_page_url": "http://dx.doi.org/10.3390/buildings8080095",
+              "pdf_url": "https://www.mdpi.com/2075-5309/8/8/95/pdf?version=1532428149",
+              "source": {
+                "id": "https://openalex.org/S4210191137",
+                "display_name": "Buildings",
+                "issn_l": "2075-5309",
+                "issn": [
+                  "2075-5309"
+                ],
+                "is_oa": true,
+                "is_in_doaj": true,
+                "is_core": true,
+                "is_suspected_hijacked": false,
+                "listed_in": [
+                  "anvur-class-a",
+                  "anvur-scientific",
+                  "cwts-core",
+                  "doaj",
+                  "norway-1",
+                  "poland-70",
+                  "russia-white-list-1"
+                ],
+                "host_organization": "https://openalex.org/P4310310987",
+                "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+                "host_organization_lineage": [
+                  "https://openalex.org/P4310310987"
+                ],
+                "host_organization_lineage_names": [
+                  "Multidisciplinary Digital Publishing Institute"
+                ],
+                "type": "journal"
+              },
+              "license": "cc-by",
+              "license_id": "https://openalex.org/licenses/cc-by",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Buildings",
+              "raw_type": "journal-article"
+            },
+            {
+              "id": "pmh:oai:doaj.org/article:8a41c6d25d3f41a09220a88823f03fc2",
+              "doi": null,
+              "is_oa": true,
+              "landing_page_url": "https://doaj.org/article/8a41c6d25d3f41a09220a88823f03fc2",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4306401280",
+                "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": null,
+                "host_organization_name": null,
+                "host_organization_lineage": [],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": null,
+              "license_id": null,
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Buildings, Vol 8, Iss 8, p 95 (2018)",
+              "raw_type": "article"
+            }
+          ],
+          "best_oa_location": {
+            "id": "doi:10.3390/buildings8080095",
+            "doi": "https://doi.org/10.3390/buildings8080095",
+            "is_oa": true,
+            "landing_page_url": "http://dx.doi.org/10.3390/buildings8080095",
+            "pdf_url": "https://www.mdpi.com/2075-5309/8/8/95/pdf?version=1532428149",
+            "source": {
+              "id": "https://openalex.org/S4210191137",
+              "display_name": "Buildings",
+              "issn_l": "2075-5309",
+              "issn": [
+                "2075-5309"
+              ],
+              "is_oa": true,
+              "is_in_doaj": true,
+              "is_core": true,
+              "is_suspected_hijacked": false,
+              "listed_in": [
+                "anvur-class-a",
+                "anvur-scientific",
+                "cwts-core",
+                "doaj",
+                "norway-1",
+                "poland-70",
+                "russia-white-list-1"
+              ],
+              "host_organization": "https://openalex.org/P4310310987",
+              "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310310987"
+              ],
+              "host_organization_lineage_names": [
+                "Multidisciplinary Digital Publishing Institute"
+              ],
+              "type": "journal"
+            },
+            "license": "cc-by",
+            "license_id": "https://openalex.org/licenses/cc-by",
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Buildings",
+            "raw_type": "journal-article"
+          },
+          "sustainable_development_goals": [
+            {
+              "display_name": "Affordable and clean energy",
+              "id": "https://metadata.un.org/sdg/7",
+              "score": 0.9853000044822693
+            },
+            {
+              "display_name": "Climate action",
+              "id": "https://metadata.un.org/sdg/13",
+              "score": 0.821399986743927
+            }
+          ],
+          "study_designs": [],
+          "awards": [],
+          "funders": [
+            {
+              "id": "https://openalex.org/F4320335079",
+              "display_name": "Direktorat Jenderal Pendidikan Tinggi",
+              "ror": "https://ror.org/03sxt1c89"
+            }
+          ],
+          "has_content": {
+            "grobid_xml": true,
+            "pdf": true
+          },
+          "content_urls": {
+            "pdf": "https://content.openalex.org/works/W2883256013.pdf",
+            "grobid_xml": "https://content.openalex.org/works/W2883256013.grobid-xml"
+          },
+          "referenced_works_count": 47,
+          "referenced_works": [
+            "https://openalex.org/W23167917",
+            "https://openalex.org/W186114739",
+            "https://openalex.org/W639204836",
+            "https://openalex.org/W815721920",
+            "https://openalex.org/W1558455181",
+            "https://openalex.org/W1816813026",
+            "https://openalex.org/W1850493969",
+            "https://openalex.org/W1908398709",
+            "https://openalex.org/W1965680057",
+            "https://openalex.org/W1969534916",
+            "https://openalex.org/W2004400399",
+            "https://openalex.org/W2004882910",
+            "https://openalex.org/W2019704444",
+            "https://openalex.org/W2023253015",
+            "https://openalex.org/W2047290138",
+            "https://openalex.org/W2050779718",
+            "https://openalex.org/W2058928752",
+            "https://openalex.org/W2064230393",
+            "https://openalex.org/W2068123987",
+            "https://openalex.org/W2068645089",
+            "https://openalex.org/W2075409469",
+            "https://openalex.org/W2080518646",
+            "https://openalex.org/W2082521185",
+            "https://openalex.org/W2108275961",
+            "https://openalex.org/W2137048899",
+            "https://openalex.org/W2151080396",
+            "https://openalex.org/W2156491029",
+            "https://openalex.org/W2161518779",
+            "https://openalex.org/W2168798157",
+            "https://openalex.org/W2184566476",
+            "https://openalex.org/W2187381432",
+            "https://openalex.org/W2223469638",
+            "https://openalex.org/W2259403197",
+            "https://openalex.org/W2487499215",
+            "https://openalex.org/W2520690869",
+            "https://openalex.org/W2523029378",
+            "https://openalex.org/W2536882891",
+            "https://openalex.org/W2570039711",
+            "https://openalex.org/W2605922048",
+            "https://openalex.org/W2733467646",
+            "https://openalex.org/W2786385826",
+            "https://openalex.org/W2792185012",
+            "https://openalex.org/W2793717756",
+            "https://openalex.org/W2794673234",
+            "https://openalex.org/W4214508734",
+            "https://openalex.org/W4255171622",
+            "https://openalex.org/W4390501096"
+          ],
+          "related_works": [
+            "https://openalex.org/W2918421689",
+            "https://openalex.org/W2521942422",
+            "https://openalex.org/W2743062522",
+            "https://openalex.org/W2941818013",
+            "https://openalex.org/W4403151078",
+            "https://openalex.org/W7220288090",
+            "https://openalex.org/W4405382667",
+            "https://openalex.org/W7065023447",
+            "https://openalex.org/W2733467646",
+            "https://openalex.org/W2610411831"
+          ],
+          "abstract_inverted_index": {
+            "The": [
+              0,
+              127
+            ],
+            "role": [
+              1
+            ],
+            "of": [
+              2,
+              15,
+              49,
+              76,
+              114,
+              119,
+              146
+            ],
+            "thermal": [
+              3,
+              159
+            ],
+            "mass": [
+              4,
+              118,
+              149
+            ],
+            "in": [
+              5,
+              35,
+              63
+            ],
+            "indoor": [
+              6
+            ],
+            "air-cooling": [
+              7
+            ],
+            "during": [
+              8
+            ],
+            "the": [
+              9,
+              47,
+              90,
+              104,
+              107,
+              112,
+              117,
+              144,
+              147
+            ],
+            "day": [
+              10,
+              137
+            ],
+            "is": [
+              11,
+              18
+            ],
+            "a": [
+              12,
+              54,
+              124,
+              158
+            ],
+            "common": [
+              13
+            ],
+            "area": [
+              14
+            ],
+            "study,": [
+              16
+            ],
+            "which": [
+              17
+            ],
+            "particularly": [
+              19
+            ],
+            "relevant": [
+              20
+            ],
+            "for": [
+              21,
+              33,
+              58,
+              150
+            ],
+            "an": [
+              22
+            ],
+            "era": [
+              23
+            ],
+            "characterized": [
+              24
+            ],
+            "by": [
+              25,
+              95
+            ],
+            "energy": [
+              26,
+              29
+            ],
+            "crises.": [
+              27
+            ],
+            "Thermal": [
+              28
+            ],
+            "storage": [
+              30
+            ],
+            "(TES)": [
+              31
+            ],
+            "technologies": [
+              32
+            ],
+            "application": [
+              34
+            ],
+            "rooms": [
+              36
+            ],
+            "and": [
+              37,
+              89,
+              103,
+              111,
+              116,
+              138
+            ],
+            "buildings": [
+              38
+            ],
+            "are": [
+              39
+            ],
+            "not": [
+              40
+            ],
+            "well": [
+              41
+            ],
+            "developed.": [
+              42
+            ],
+            "This": [
+              43
+            ],
+            "study": [
+              44
+            ],
+            "focuses": [
+              45
+            ],
+            "on": [
+              46
+            ],
+            "use": [
+              48
+            ],
+            "coconut": [
+              50
+            ],
+            "oil": [
+              51
+            ],
+            "(co_oil)": [
+              52
+            ],
+            "as": [
+              53,
+              67,
+              133
+            ],
+            "temperature": [
+              55,
+              141,
+              154
+            ],
+            "control": [
+              56
+            ],
+            "agent": [
+              57
+            ],
+            "room": [
+              59,
+              152
+            ],
+            "air": [
+              60,
+              91,
+              105,
+              140,
+              153
+            ],
+            "conditioning": [
+              61
+            ],
+            "systems": [
+              62
+            ],
+            "tropical": [
+              64
+            ],
+            "countries": [
+              65
+            ],
+            "such": [
+              66
+            ],
+            "Indonesia,": [
+              68
+            ],
+            "given": [
+              69
+            ],
+            "its": [
+              70,
+              81
+            ],
+            "capability": [
+              71
+            ],
+            "to": [
+              72,
+              122,
+              135
+            ],
+            "store": [
+              73
+            ],
+            "large": [
+              74
+            ],
+            "amounts": [
+              75
+            ],
+            "heat": [
+              77,
+              108
+            ],
+            "at": [
+              78
+            ],
+            "temperatures": [
+              79
+            ],
+            "around": [
+              80
+            ],
+            "melting": [
+              82
+            ],
+            "point.": [
+              83
+            ],
+            "Heat": [
+              84
+            ],
+            "exchange": [
+              85
+            ],
+            "studies": [
+              86
+            ],
+            "between": [
+              87,
+              101
+            ],
+            "co_oil": [
+              88,
+              102,
+              120,
+              128,
+              148
+            ],
+            "environment": [
+              92
+            ],
+            "were": [
+              93,
+              131
+            ],
+            "performed": [
+              94
+            ],
+            "considering": [
+              96
+            ],
+            "three": [
+              97
+            ],
+            "factors:": [
+              98
+            ],
+            "Temperature": [
+              99
+            ],
+            "difference": [
+              100
+            ],
+            "environment,": [
+              106
+            ],
+            "absorption": [
+              109
+            ],
+            "behavior": [
+              110
+            ],
+            "release": [
+              113
+            ],
+            "co_oil,": [
+              115
+            ],
+            "required": [
+              121
+            ],
+            "have": [
+              123
+            ],
+            "significant": [
+              125
+            ],
+            "effect.": [
+              126
+            ],
+            "cell": [
+              129
+            ],
+            "sizes": [
+              130
+            ],
+            "formulated": [
+              132
+            ],
+            "responses": [
+              134
+            ],
+            "natural": [
+              136
+            ],
+            "night": [
+              139
+            ],
+            "profiles,": [
+              142
+            ],
+            "while": [
+              143
+            ],
+            "performance": [
+              145
+            ],
+            "decreasing": [
+              151
+            ],
+            "was": [
+              155
+            ],
+            "predicted": [
+              156
+            ],
+            "using": [
+              157
+            ],
+            "chamber.": [
+              160
+            ]
+          },
+          "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2883256013",
+          "counts_by_year": [
+            {
+              "year": 2026,
+              "cited_by_count": 5
+            },
+            {
+              "year": 2025,
+              "cited_by_count": 9
+            },
+            {
+              "year": 2024,
+              "cited_by_count": 12
+            },
+            {
+              "year": 2023,
+              "cited_by_count": 8
+            },
+            {
+              "year": 2022,
+              "cited_by_count": 8
+            },
+            {
+              "year": 2021,
+              "cited_by_count": 13
+            },
+            {
+              "year": 2020,
+              "cited_by_count": 8
+            },
+            {
+              "year": 2019,
+              "cited_by_count": 10
+            }
+          ],
+          "updated_date": "2026-12-12T07:42:16.572039",
+          "created_date": "2018-08-03T00:00:00"
+        },
+        {
+          "id": "https://openalex.org/W4213104858",
+          "doi": "https://doi.org/10.53846/goediss-2273",
+          "title": "Atmospheric Variability in Sulawesi, Indonesia: Regional Atmospheric Model Results and Observations",
+          "display_name": "Atmospheric Variability in Sulawesi, Indonesia: Regional Atmospheric Model Results and Observations",
+          "alternate_titles": [],
+          "relevance_score": 7.4724383,
+          "publication_year": 2006,
+          "publication_date": "2006-01-01",
+          "publication_date_precision": "year",
+          "ids": {
+            "openalex": "https://openalex.org/W4213104858",
+            "doi": "https://doi.org/10.53846/goediss-2273",
+            "mag": "1534325810"
+          },
+          "language": "en",
+          "primary_location": {
+            "id": "doi:10.53846/goediss-2273",
+            "doi": "https://doi.org/10.53846/goediss-2273",
+            "is_oa": true,
+            "landing_page_url": "https://doi.org/10.53846/goediss-2273",
+            "pdf_url": "https://ediss.uni-goettingen.de/bitstream/11858/00-1735-0000-0006-B0F3-4/1/gunawan.pdf",
+            "source": {
+              "id": "https://openalex.org/S4306400625",
+              "display_name": "eDiss (Georg-August-Universität Göttingen)",
+              "issn_l": null,
+              "issn": null,
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": false,
+              "is_suspected_hijacked": false,
+              "listed_in": [],
+              "host_organization": "https://openalex.org/I4387154063",
+              "host_organization_name": "Niedersächsische Staats- und Universitätsbibliothek Göttingen",
+              "host_organization_lineage": [
+                "https://openalex.org/I4387154063"
+              ],
+              "host_organization_lineage_names": [],
+              "type": "repository"
+            },
+            "license": "cc-by-nc-nd",
+            "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Georg-August-University Göttingen",
+            "raw_type": "dissertation"
+          },
+          "parent_works": [],
+          "lineage": [
+            "https://openalex.org/W4213104858"
+          ],
+          "child_works_count": 0,
+          "pull_notice_works": [],
+          "type": "dissertation",
+          "is_traditional": true,
+          "indexed_in": [
+            "crossref"
+          ],
+          "open_access": {
+            "is_oa": true,
+            "oa_status": "green",
+            "oa_url": "https://ediss.uni-goettingen.de/bitstream/11858/00-1735-0000-0006-B0F3-4/1/gunawan.pdf",
+            "any_repository_has_fulltext": true
+          },
+          "authorships": [
+            {
+              "author_position": "first",
+              "author": {
+                "id": "https://openalex.org/A5108262386",
+                "display_name": "Dodo Gunawan",
+                "type": null,
+                "orcid": null,
+                "observed_orcids": []
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I74656192",
+                  "display_name": "University of Göttingen",
+                  "ror": "https://ror.org/01y9bpm73",
+                  "country_code": "DE",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I74656192"
+                  ]
+                }
+              ],
+              "countries": [
+                "DE"
+              ],
+              "is_corresponding": true,
+              "contributor_roles": [],
+              "raw_author_name": "Gunawan, Dodo",
+              "raw_affiliation_strings": [
+                "Fakultät für Forstwissenschaften und Waldökologie, Georg-August-Universität Göttingen"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Fakultät für Forstwissenschaften und Waldökologie, Georg-August-Universität Göttingen",
+                  "institution_ids": [
+                    "https://openalex.org/I74656192"
+                  ]
+                }
+              ]
+            }
+          ],
+          "institutions": [],
+          "countries_distinct_count": 1,
+          "institutions_distinct_count": 1,
+          "corresponding_author_ids": [
+            "https://openalex.org/A5108262386"
+          ],
+          "corresponding_institution_ids": [
+            "https://openalex.org/I74656192"
+          ],
+          "apc_list": null,
+          "apc_paid": null,
+          "fwci": null,
+          "is_authors_truncated": false,
+          "has_fulltext": true,
+          "cited_by_count": 20,
+          "reviewed_by_count": 0,
+          "citation_normalized_percentile": null,
+          "cited_by_percentile_year": {
+            "min": 84,
+            "max": 85
+          },
+          "biblio": {
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null
+          },
+          "is_retracted": false,
+          "is_pulled": false,
+          "has_ai_disclosure": false,
+          "ai_disclosure": null,
+          "is_paratext": false,
+          "is_xpac": false,
+          "primary_topic": {
+            "id": "https://openalex.org/T10029",
+            "display_name": "Climate variability and models",
+            "score": 0.9926999807357788,
+            "subfield": {
+              "id": "https://openalex.org/subfields/2306",
+              "display_name": "Global and Planetary Change"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/23",
+              "display_name": "Environmental Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          "topics": [
+            {
+              "id": "https://openalex.org/T10029",
+              "display_name": "Climate variability and models",
+              "score": 0.9926999807357788,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T10466",
+              "display_name": "Meteorological Phenomena and Simulations",
+              "score": 0.006800000090152025,
+              "subfield": {
+                "id": "https://openalex.org/subfields/1902",
+                "display_name": "Atmospheric Science"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/19",
+                "display_name": "Earth and Planetary Sciences"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T10347",
+              "display_name": "Atmospheric aerosols and clouds",
+              "score": 9.999999747378752e-05,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            }
+          ],
+          "keywords": [
+            {
+              "id": "https://openalex.org/keywords/atmospheric-variability",
+              "display_name": "atmospheric variability",
+              "score": 0.9169999957084656
+            },
+            {
+              "id": "https://openalex.org/keywords/el-nino-southern-oscillation",
+              "display_name": "ENSO",
+              "score": 0.824999988079071
+            },
+            {
+              "id": "https://openalex.org/keywords/asian-australian-monsoon",
+              "display_name": "Asian-Australian monsoon",
+              "score": 0.8899999856948853
+            },
+            {
+              "id": "https://openalex.org/keywords/sea-land-breeze",
+              "display_name": "land-sea breeze",
+              "score": 0.8740000128746033
+            },
+            {
+              "id": "https://openalex.org/keywords/orographic-precipitation",
+              "display_name": "orographic precipitation",
+              "score": 0.9629999995231628
+            },
+            {
+              "id": "https://openalex.org/keywords/rainfall-variability",
+              "display_name": "rainfall variability",
+              "score": 0.4359999895095825
+            },
+            {
+              "id": "https://openalex.org/keywords/mm5",
+              "display_name": "MM5 model",
+              "score": 0.5699999928474426
+            },
+            {
+              "id": "https://openalex.org/keywords/regional-climate-modeling",
+              "display_name": "regional climate modeling",
+              "score": 0.5559999942779541
+            },
+            {
+              "id": "https://openalex.org/keywords/central-sulawesi",
+              "display_name": "Central Sulawesi",
+              "score": 0.6610000133514404
+            },
+            {
+              "id": "https://openalex.org/keywords/numerical-weather-prediction",
+              "display_name": "numerical weather prediction",
+              "score": 0.6470000147819519
+            }
+          ],
+          "concepts": [
+            {
+              "id": "https://openalex.org/C134295995",
+              "wikidata": "https://www.wikidata.org/wiki/Q1506685",
+              "display_name": "Orographic lift",
+              "level": 3,
+              "score": 0.8661609292030334
+            },
+            {
+              "id": "https://openalex.org/C194507410",
+              "wikidata": "https://www.wikidata.org/wiki/Q901704",
+              "display_name": "Orography",
+              "level": 3,
+              "score": 0.713250458240509
+            },
+            {
+              "id": "https://openalex.org/C49204034",
+              "wikidata": "https://www.wikidata.org/wiki/Q52139",
+              "display_name": "Climatology",
+              "level": 1,
+              "score": 0.7073095440864563
+            },
+            {
+              "id": "https://openalex.org/C188052254",
+              "wikidata": "https://www.wikidata.org/wiki/Q1516983",
+              "display_name": "MM5",
+              "level": 3,
+              "score": 0.6111975312232971
+            },
+            {
+              "id": "https://openalex.org/C107054158",
+              "wikidata": "https://www.wikidata.org/wiki/Q25257",
+              "display_name": "Precipitation",
+              "level": 2,
+              "score": 0.5565276145935059
+            },
+            {
+              "id": "https://openalex.org/C136996986",
+              "wikidata": "https://www.wikidata.org/wiki/Q42967",
+              "display_name": "Monsoon",
+              "level": 2,
+              "score": 0.5483574867248535
+            },
+            {
+              "id": "https://openalex.org/C205649164",
+              "wikidata": "https://www.wikidata.org/wiki/Q1071",
+              "display_name": "Geography",
+              "level": 0,
+              "score": 0.4769236743450165
+            },
+            {
+              "id": "https://openalex.org/C39432304",
+              "wikidata": "https://www.wikidata.org/wiki/Q188847",
+              "display_name": "Environmental science",
+              "level": 0,
+              "score": 0.44118577241897583
+            },
+            {
+              "id": "https://openalex.org/C51040755",
+              "wikidata": "https://www.wikidata.org/wiki/Q642867",
+              "display_name": "La Niña",
+              "level": 3,
+              "score": 0.4231293201446533
+            },
+            {
+              "id": "https://openalex.org/C507956050",
+              "wikidata": "https://www.wikidata.org/wiki/Q14524818",
+              "display_name": "El Niño Southern Oscillation",
+              "level": 2,
+              "score": 0.40596702694892883
+            },
+            {
+              "id": "https://openalex.org/C40382383",
+              "wikidata": "https://www.wikidata.org/wiki/Q2399824",
+              "display_name": "Mesoscale meteorology",
+              "level": 2,
+              "score": 0.35055011510849
+            },
+            {
+              "id": "https://openalex.org/C127313418",
+              "wikidata": "https://www.wikidata.org/wiki/Q1069",
+              "display_name": "Geology",
+              "level": 0,
+              "score": 0.2443276047706604
+            },
+            {
+              "id": "https://openalex.org/C153294291",
+              "wikidata": "https://www.wikidata.org/wiki/Q25261",
+              "display_name": "Meteorology",
+              "level": 1,
+              "score": 0.21278280019760132
+            }
+          ],
+          "mesh": [],
+          "locations_count": 4,
+          "locations": [
+            {
+              "id": "doi:10.53846/goediss-2273",
+              "doi": "https://doi.org/10.53846/goediss-2273",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.53846/goediss-2273",
+              "pdf_url": "https://ediss.uni-goettingen.de/bitstream/11858/00-1735-0000-0006-B0F3-4/1/gunawan.pdf",
+              "source": {
+                "id": "https://openalex.org/S4306400625",
+                "display_name": "eDiss (Georg-August-Universität Göttingen)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I4387154063",
+                "host_organization_name": "Niedersächsische Staats- und Universitätsbibliothek Göttingen",
+                "host_organization_lineage": [
+                  "https://openalex.org/I4387154063"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "cc-by-nc-nd",
+              "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Georg-August-University Göttingen",
+              "raw_type": "dissertation"
+            },
+            {
+              "id": "pmh:oai:ediss.uni-goettingen.de:11858/00-1735-0000-0006-B0F3-4",
+              "doi": null,
+              "is_oa": true,
+              "landing_page_url": "http://hdl.handle.net/11858/00-1735-0000-0006-B0F3-4",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4306400625",
+                "display_name": "eDiss (Georg-August-Universität Göttingen)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I4387154063",
+                "host_organization_name": "Niedersächsische Staats- und Universitätsbibliothek Göttingen",
+                "host_organization_lineage": [
+                  "https://openalex.org/I4387154063"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": null,
+              "license_id": null,
+              "version": "submittedVersion",
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": "",
+              "raw_type": "doctoralThesis"
+            },
+            {
+              "id": "pmh:oai:publications.goettingen-research-online.de:2/166634",
+              "doi": null,
+              "is_oa": false,
+              "landing_page_url": "https://resolver.sub.uni-goettingen.de/purl?gro-2/166634",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4306401634",
+                "display_name": "GoeScholar  The Publication Server of the Georg-August-Universität Göttingen (Georg-August-Universität Göttingen)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I4387154063",
+                "host_organization_name": "Niedersächsische Staats- und Universitätsbibliothek Göttingen",
+                "host_organization_lineage": [
+                  "https://openalex.org/I4387154063"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": null,
+              "license_id": null,
+              "version": "submittedVersion",
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": null,
+              "raw_type": "info:eu-repo/semantics/doctoralThesis"
+            },
+            {
+              "id": "mag:1534325810",
+              "doi": null,
+              "is_oa": false,
+              "landing_page_url": "https://ediss.uni-goettingen.de/bitstream/11858/00-1735-0000-0006-B0F3-4/1/gunawan.pdf",
+              "pdf_url": null,
+              "source": null,
+              "license": null,
+              "license_id": null,
+              "version": null,
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": null,
+              "raw_type": null
+            }
+          ],
+          "best_oa_location": {
+            "id": "doi:10.53846/goediss-2273",
+            "doi": "https://doi.org/10.53846/goediss-2273",
+            "is_oa": true,
+            "landing_page_url": "https://doi.org/10.53846/goediss-2273",
+            "pdf_url": "https://ediss.uni-goettingen.de/bitstream/11858/00-1735-0000-0006-B0F3-4/1/gunawan.pdf",
+            "source": {
+              "id": "https://openalex.org/S4306400625",
+              "display_name": "eDiss (Georg-August-Universität Göttingen)",
+              "issn_l": null,
+              "issn": null,
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": false,
+              "is_suspected_hijacked": false,
+              "listed_in": [],
+              "host_organization": "https://openalex.org/I4387154063",
+              "host_organization_name": "Niedersächsische Staats- und Universitätsbibliothek Göttingen",
+              "host_organization_lineage": [
+                "https://openalex.org/I4387154063"
+              ],
+              "host_organization_lineage_names": [],
+              "type": "repository"
+            },
+            "license": "cc-by-nc-nd",
+            "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Georg-August-University Göttingen",
+            "raw_type": "dissertation"
+          },
+          "sustainable_development_goals": [
+            {
+              "display_name": "Climate action",
+              "id": "https://metadata.un.org/sdg/13",
+              "score": 0.9786999821662903
+            }
+          ],
+          "study_designs": [],
+          "awards": [],
+          "funders": [
+            {
+              "id": "https://openalex.org/F4320321114",
+              "display_name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+              "ror": "https://ror.org/04pz7b180"
+            }
+          ],
+          "has_content": {
+            "grobid_xml": true,
+            "pdf": true
+          },
+          "content_urls": {
+            "pdf": "https://content.openalex.org/works/W4213104858.pdf",
+            "grobid_xml": "https://content.openalex.org/works/W4213104858.grobid-xml"
+          },
+          "referenced_works_count": 94,
+          "referenced_works": [
+            "https://openalex.org/W22797297",
+            "https://openalex.org/W1032164685",
+            "https://openalex.org/W1480389659",
+            "https://openalex.org/W1551877244",
+            "https://openalex.org/W1563630392",
+            "https://openalex.org/W1573374029",
+            "https://openalex.org/W1644816209",
+            "https://openalex.org/W1964272785",
+            "https://openalex.org/W1966076774",
+            "https://openalex.org/W1968665738",
+            "https://openalex.org/W1974186455",
+            "https://openalex.org/W1983657072",
+            "https://openalex.org/W1984305819",
+            "https://openalex.org/W1993196883",
+            "https://openalex.org/W1993466487",
+            "https://openalex.org/W1997179313",
+            "https://openalex.org/W2000021905",
+            "https://openalex.org/W2000407138",
+            "https://openalex.org/W2002256637",
+            "https://openalex.org/W2006871563",
+            "https://openalex.org/W2014840824",
+            "https://openalex.org/W2018870291",
+            "https://openalex.org/W2019584005",
+            "https://openalex.org/W2029448356",
+            "https://openalex.org/W2032316436",
+            "https://openalex.org/W2032695494",
+            "https://openalex.org/W2034139177",
+            "https://openalex.org/W2034275952",
+            "https://openalex.org/W2040105231",
+            "https://openalex.org/W2044089982",
+            "https://openalex.org/W2045899928",
+            "https://openalex.org/W2045900372",
+            "https://openalex.org/W2046762519",
+            "https://openalex.org/W2051649252",
+            "https://openalex.org/W2052040810",
+            "https://openalex.org/W2056061383",
+            "https://openalex.org/W2056276745",
+            "https://openalex.org/W2057507785",
+            "https://openalex.org/W2057694741",
+            "https://openalex.org/W2058356534",
+            "https://openalex.org/W2060184976",
+            "https://openalex.org/W2064839146",
+            "https://openalex.org/W2066833685",
+            "https://openalex.org/W2069189818",
+            "https://openalex.org/W2069372458",
+            "https://openalex.org/W2073252985",
+            "https://openalex.org/W2073576839",
+            "https://openalex.org/W2074012435",
+            "https://openalex.org/W2076865436",
+            "https://openalex.org/W2078045246",
+            "https://openalex.org/W2078677208",
+            "https://openalex.org/W2079340576",
+            "https://openalex.org/W2086717549",
+            "https://openalex.org/W2089155192",
+            "https://openalex.org/W2095535824",
+            "https://openalex.org/W2096533595",
+            "https://openalex.org/W2099169349",
+            "https://openalex.org/W2106542083",
+            "https://openalex.org/W2110349751",
+            "https://openalex.org/W2110547259",
+            "https://openalex.org/W2110891458",
+            "https://openalex.org/W2115853577",
+            "https://openalex.org/W2119989935",
+            "https://openalex.org/W2127170577",
+            "https://openalex.org/W2139347645",
+            "https://openalex.org/W2140343068",
+            "https://openalex.org/W2153088507",
+            "https://openalex.org/W2154556848",
+            "https://openalex.org/W2155558849",
+            "https://openalex.org/W2155722796",
+            "https://openalex.org/W2156305546",
+            "https://openalex.org/W2158791028",
+            "https://openalex.org/W2159274353",
+            "https://openalex.org/W2160540983",
+            "https://openalex.org/W2161262643",
+            "https://openalex.org/W2166361350",
+            "https://openalex.org/W2167355014",
+            "https://openalex.org/W2168958549",
+            "https://openalex.org/W2170692539",
+            "https://openalex.org/W2173306896",
+            "https://openalex.org/W2173309901",
+            "https://openalex.org/W2173610028",
+            "https://openalex.org/W2173673487",
+            "https://openalex.org/W2173742917",
+            "https://openalex.org/W2174280381",
+            "https://openalex.org/W2175098853",
+            "https://openalex.org/W2175852203",
+            "https://openalex.org/W2177633820",
+            "https://openalex.org/W2179912439",
+            "https://openalex.org/W2579974761",
+            "https://openalex.org/W3202499599",
+            "https://openalex.org/W4240717376",
+            "https://openalex.org/W7067533888",
+            "https://openalex.org/W7096580265"
+          ],
+          "related_works": [
+            "https://openalex.org/W7096395878",
+            "https://openalex.org/W2895284898",
+            "https://openalex.org/W4391037807",
+            "https://openalex.org/W2112702912",
+            "https://openalex.org/W2346054127",
+            "https://openalex.org/W2173742917",
+            "https://openalex.org/W2995586903",
+            "https://openalex.org/W2110547259",
+            "https://openalex.org/W4382727269"
+          ],
+          "abstract_inverted_index": {
+            "This": [
+              0
+            ],
+            "dissertation": [
+              1,
+              223
+            ],
+            "discusses": [
+              2
+            ],
+            "the": [
+              3,
+              44,
+              51,
+              58,
+              62,
+              71,
+              74,
+              92,
+              96,
+              103,
+              110,
+              115,
+              122,
+              130,
+              140,
+              144,
+              147,
+              159,
+              164,
+              168,
+              171,
+              183,
+              187,
+              190,
+              199,
+              202,
+              206,
+              209,
+              217,
+              229,
+              244,
+              250,
+              257,
+              268,
+              274,
+              278
+            ],
+            "modelling": [
+              4
+            ],
+            "of": [
+              5,
+              19,
+              47,
+              54,
+              79,
+              175,
+              201,
+              219,
+              253,
+              277
+            ],
+            "atmosphere": [
+              6
+            ],
+            "parameters": [
+              7
+            ],
+            "on": [
+              8,
+              198,
+              214
+            ],
+            "Sulawesi": [
+              9,
+              23,
+              43,
+              70,
+              235
+            ],
+            "Island,": [
+              10
+            ],
+            "Indonesia": [
+              11
+            ],
+            "using": [
+              12
+            ],
+            "different": [
+              13
+            ],
+            "atmospheric": [
+              14,
+              261
+            ],
+            "models.": [
+              15
+            ],
+            "The": [
+              16,
+              77,
+              134,
+              152,
+              222,
+              260
+            ],
+            "main": [
+              17,
+              45,
+              75
+            ],
+            "character": [
+              18
+            ],
+            "climate": [
+              20,
+              48,
+              230
+            ],
+            "in": [
+              21,
+              37,
+              146,
+              234,
+              238
+            ],
+            "Central": [
+              22,
+              69,
+              176,
+              239
+            ],
+            "is": [
+              24,
+              50,
+              61,
+              73,
+              107,
+              126,
+              137,
+              179
+            ],
+            "a": [
+              25,
+              35
+            ],
+            "rather": [
+              26
+            ],
+            "dry": [
+              27
+            ],
+            "region": [
+              28
+            ],
+            "showed": [
+              29
+            ],
+            "by": [
+              30,
+              84,
+              139,
+              158
+            ],
+            "lower": [
+              31,
+              108
+            ],
+            "monthly": [
+              32
+            ],
+            "rainfall": [
+              33,
+              39,
+              82,
+              105,
+              124,
+              184,
+              195,
+              220
+            ],
+            "during": [
+              34,
+              114
+            ],
+            "year": [
+              36
+            ],
+            "most": [
+              38
+            ],
+            "patterns.": [
+              40
+            ],
+            "In": [
+              41,
+              68
+            ],
+            "South": [
+              42
+            ],
+            "cause": [
+              46
+            ],
+            "variability": [
+              49,
+              233
+            ],
+            "annual": [
+              52,
+              81,
+              104,
+              123,
+              132
+            ],
+            "cycle": [
+              53
+            ],
+            "Asia-Australia": [
+              55
+            ],
+            "Monsoon": [
+              56,
+              255
+            ],
+            "and": [
+              57,
+              86,
+              113,
+              182,
+              213,
+              231,
+              236,
+              256,
+              281
+            ],
+            "second": [
+              59
+            ],
+            "factor": [
+              60
+            ],
+            "ENSO": [
+              63,
+              72,
+              93
+            ],
+            "(El": [
+              64
+            ],
+            "Niño": [
+              65,
+              98
+            ],
+            "Southern": [
+              66
+            ],
+            "Ocsillation).": [
+              67
+            ],
+            "factor.": [
+              76
+            ],
+            "patterns": [
+              78
+            ],
+            "long-term": [
+              80,
+              111,
+              131
+            ],
+            "simulated": [
+              83
+            ],
+            "REMO": [
+              85
+            ],
+            "measured": [
+              87
+            ],
+            "at": [
+              88,
+              189,
+              205
+            ],
+            "meteorological": [
+              89
+            ],
+            "stations": [
+              90
+            ],
+            "indicate": [
+              91
+            ],
+            "influence.": [
+              94
+            ],
+            "During": [
+              95
+            ],
+            "El": [
+              97
+            ],
+            "years": [
+              99,
+              118
+            ],
+            "(e.g.1987,": [
+              100
+            ],
+            "1992,": [
+              101
+            ],
+            "1997)": [
+              102
+            ],
+            "amount": [
+              106,
+              125,
+              218
+            ],
+            "than": [
+              109,
+              129
+            ],
+            "mean": [
+              112
+            ],
+            "La": [
+              116
+            ],
+            "Niña": [
+              117
+            ],
+            "(e.g.1988,": [
+              119
+            ],
+            "1996,": [
+              120
+            ],
+            "1999)": [
+              121
+            ],
+            "correspondently": [
+              127
+            ],
+            "higher": [
+              128
+            ],
+            "mean.": [
+              133
+            ],
+            "Palu": [
+              135
+            ],
+            "Valley": [
+              136
+            ],
+            "dominated": [
+              138
+            ],
+            "sea-land": [
+              141
+            ],
+            "breeze": [
+              142
+            ],
+            "from": [
+              143,
+              167
+            ],
+            "north": [
+              145
+            ],
+            "morning": [
+              148
+            ],
+            "to": [
+              149
+            ],
+            "late": [
+              150
+            ],
+            "afternoon.": [
+              151
+            ],
+            "orographic": [
+              153
+            ],
+            "rainfalls": [
+              154
+            ],
+            "are": [
+              155,
+              243
+            ],
+            "well": [
+              156
+            ],
+            "reconstructed": [
+              157
+            ],
+            "MM5": [
+              160,
+              263
+            ],
+            "model:": [
+              161
+            ],
+            "1)": [
+              162
+            ],
+            "when": [
+              163
+            ],
+            "air": [
+              165,
+              210
+            ],
+            "coming": [
+              166
+            ],
+            "ocean": [
+              169
+            ],
+            "enters": [
+              170
+            ],
+            "mountain": [
+              172
+            ],
+            "chain": [
+              173
+            ],
+            "area": [
+              174
+            ],
+            "Sulawesi,": [
+              177,
+              240
+            ],
+            "it": [
+              178
+            ],
+            "orographically": [
+              180
+            ],
+            "lifted,": [
+              181
+            ],
+            "increase": [
+              185
+            ],
+            "with": [
+              186
+            ],
+            "elevation": [
+              188
+            ],
+            "upwind": [
+              191
+            ],
+            "side": [
+              192,
+              208
+            ],
+            "(the": [
+              193
+            ],
+            "maximum": [
+              194
+            ],
+            "falls": [
+              196
+            ],
+            "just": [
+              197
+            ],
+            "top": [
+              200
+            ],
+            "mountain);": [
+              203
+            ],
+            "2)": [
+              204
+            ],
+            "leeward": [
+              207
+            ],
+            "becomes": [
+              211
+            ],
+            "drier": [
+              212
+            ],
+            "its": [
+              215,
+              232
+            ],
+            "descent": [
+              216
+            ],
+            "decreases.": [
+              221
+            ],
+            "concludes": [
+              224
+            ],
+            "that": [
+              225
+            ],
+            "three": [
+              226
+            ],
+            "factors": [
+              227
+            ],
+            "govern": [
+              228
+            ],
+            "especially": [
+              237
+            ],
+            "Indonesia.": [
+              241
+            ],
+            "They": [
+              242
+            ],
+            "large-scaled": [
+              245
+            ],
+            "atmosphere-ocean": [
+              246
+            ],
+            "interaction": [
+              247
+            ],
+            "phenomenon": [
+              248
+            ],
+            "ENSO,": [
+              249
+            ],
+            "regional": [
+              251
+            ],
+            "circulation": [
+              252
+            ],
+            "Asian-Australian": [
+              254
+            ],
+            "land-sea": [
+              258
+            ],
+            "breeze.": [
+              259
+            ],
+            "model": [
+              262
+            ],
+            "can": [
+              264
+            ],
+            "be": [
+              265
+            ],
+            "used": [
+              266
+            ],
+            "as": [
+              267
+            ],
+            "numerical": [
+              269
+            ],
+            "weather": [
+              270
+            ],
+            "prediction": [
+              271
+            ],
+            "tool": [
+              272
+            ],
+            "for": [
+              273
+            ],
+            "daily": [
+              275
+            ],
+            "weather-forecast": [
+              276
+            ],
+            "National": [
+              279
+            ],
+            "Meteorological": [
+              280
+            ],
+            "Geophysical": [
+              282
+            ],
+            "Agency,": [
+              283
+            ],
+            "BMG.": [
+              284
+            ]
+          },
+          "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4213104858",
+          "counts_by_year": [
+            {
+              "year": 2026,
+              "cited_by_count": 2
+            },
+            {
+              "year": 2023,
+              "cited_by_count": 1
+            },
+            {
+              "year": 2022,
+              "cited_by_count": 1
+            },
+            {
+              "year": 2021,
+              "cited_by_count": 1
+            },
+            {
+              "year": 2020,
+              "cited_by_count": 1
+            },
+            {
+              "year": 2019,
+              "cited_by_count": 3
+            },
+            {
+              "year": 2015,
+              "cited_by_count": 3
+            },
+            {
+              "year": 2014,
+              "cited_by_count": 2
+            },
+            {
+              "year": 2012,
+              "cited_by_count": 1
+            }
+          ],
+          "updated_date": "2026-12-10T08:27:13.731797",
+          "created_date": "2022-02-24T00:00:00"
+        },
+        {
+          "id": "https://openalex.org/W7151464058",
+          "doi": "https://doi.org/10.70675/fea9aa0fz88c8z430fz9144zc7fed466f609",
+          "title": "Towards mitigation and adaptation to climate change : Contribution to Building Design",
+          "display_name": "Towards mitigation and adaptation to climate change : Contribution to Building Design",
+          "alternate_titles": [],
+          "relevance_score": 6.0027647,
+          "publication_year": 2021,
+          "publication_date": "2021-07-21",
+          "publication_date_precision": "day",
+          "ids": {
+            "openalex": "https://openalex.org/W7151464058",
+            "doi": "https://doi.org/10.70675/fea9aa0fz88c8z430fz9144zc7fed466f609"
+          },
+          "language": "fr",
+          "primary_location": {
+            "id": "doi:10.70675/fea9aa0fz88c8z430fz9144zc7fed466f609",
+            "doi": "https://doi.org/10.70675/fea9aa0fz88c8z430fz9144zc7fed466f609",
+            "is_oa": false,
+            "landing_page_url": "https://doi.org/10.70675/fea9aa0fz88c8z430fz9144zc7fed466f609",
+            "pdf_url": null,
+            "source": {
+              "id": "https://openalex.org/S4406923047",
+              "display_name": "theses.fr (ABES)",
+              "issn_l": null,
+              "issn": null,
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": false,
+              "is_suspected_hijacked": false,
+              "listed_in": [],
+              "host_organization": null,
+              "host_organization_name": null,
+              "host_organization_lineage": [],
+              "host_organization_lineage_names": [],
+              "type": "repository"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "La Rochelle",
+            "raw_type": "dissertation"
+          },
+          "parent_works": [],
+          "lineage": [
+            "https://openalex.org/W7151464058"
+          ],
+          "child_works_count": 0,
+          "pull_notice_works": [],
+          "type": "dissertation",
+          "is_traditional": true,
+          "indexed_in": [
+            "crossref"
+          ],
+          "open_access": {
+            "is_oa": true,
+            "oa_status": "green",
+            "oa_url": "https://theses.hal.science/tel-03675251v1/file/2021MACHARD183406.pdf",
+            "any_repository_has_fulltext": true
+          },
+          "authorships": [
+            {
+              "author_position": "first",
+              "author": {
+                "id": "https://openalex.org/A5039806664",
+                "display_name": "Anaïs Machard",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0003-0112-2002",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0003-0112-2002"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I78744979",
+                  "display_name": "La Rochelle Université",
+                  "ror": "https://ror.org/04mv1z119",
+                  "country_code": "FR",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I78744979"
+                  ]
+                }
+              ],
+              "countries": [
+                "FR"
+              ],
+              "is_corresponding": true,
+              "contributor_roles": [],
+              "raw_author_name": "Anaïs Machard",
+              "raw_affiliation_strings": [
+                "La Rochelle",
+                "Université de La Rochelle"
+              ],
+              "raw_orcid": "https://orcid.org/0000-0003-0112-2002",
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "La Rochelle",
+                  "institution_ids": []
+                },
+                {
+                  "raw_affiliation_string": "Université de La Rochelle",
+                  "institution_ids": [
+                    "https://openalex.org/I78744979"
+                  ]
+                }
+              ]
+            }
+          ],
+          "institutions": [],
+          "countries_distinct_count": 1,
+          "institutions_distinct_count": 1,
+          "corresponding_author_ids": [
+            "https://openalex.org/A5039806664"
+          ],
+          "corresponding_institution_ids": [
+            "https://openalex.org/I78744979"
+          ],
+          "apc_list": null,
+          "apc_paid": null,
+          "fwci": null,
+          "is_authors_truncated": false,
+          "has_fulltext": true,
+          "cited_by_count": 12,
+          "reviewed_by_count": 0,
+          "citation_normalized_percentile": null,
+          "cited_by_percentile_year": {
+            "min": 82,
+            "max": 83
+          },
+          "biblio": {
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null
+          },
+          "is_retracted": false,
+          "is_pulled": false,
+          "has_ai_disclosure": false,
+          "ai_disclosure": null,
+          "is_paratext": false,
+          "is_xpac": false,
+          "primary_topic": {
+            "id": "https://openalex.org/T10121",
+            "display_name": "Building Energy and Comfort Optimization",
+            "score": 0.9940999746322632,
+            "subfield": {
+              "id": "https://openalex.org/subfields/2215",
+              "display_name": "Building and Construction"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/22",
+              "display_name": "Engineering"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          "topics": [
+            {
+              "id": "https://openalex.org/T10121",
+              "display_name": "Building Energy and Comfort Optimization",
+              "score": 0.9940999746322632,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2215",
+                "display_name": "Building and Construction"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/22",
+                "display_name": "Engineering"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T10766",
+              "display_name": "Urban Heat Island Mitigation",
+              "score": 0.0020000000949949026,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2305",
+                "display_name": "Environmental Engineering"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T13298",
+              "display_name": "Solar Energy Systems and Technologies",
+              "score": 0.000699999975040555,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2215",
+                "display_name": "Building and Construction"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/22",
+                "display_name": "Engineering"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            }
+          ],
+          "keywords": [
+            {
+              "id": "https://openalex.org/keywords/climate-change-mitigation",
+              "display_name": "climate change mitigation",
+              "score": 0.8899999856948853
+            },
+            {
+              "id": "https://openalex.org/keywords/climate-change-adaptation",
+              "display_name": "climate change adaptation",
+              "score": 0.9950000047683716
+            },
+            {
+              "id": "https://openalex.org/keywords/building-design",
+              "display_name": "building design",
+              "score": 0.9750000238418579
+            },
+            {
+              "id": "https://openalex.org/keywords/heat-waves",
+              "display_name": "heat waves",
+              "score": 0.6240000128746033
+            },
+            {
+              "id": "https://openalex.org/keywords/summer-thermal-comfort",
+              "display_name": "summer thermal comfort",
+              "score": 0.7699999809265137
+            },
+            {
+              "id": "https://openalex.org/keywords/passive-cooling-strategies",
+              "display_name": "passive cooling strategies",
+              "score": 0.7310000061988831
+            },
+            {
+              "id": "https://openalex.org/keywords/building-envelope-optimization",
+              "display_name": "building envelope optimization",
+              "score": 0.6349999904632568
+            },
+            {
+              "id": "https://openalex.org/keywords/energy-demand-reduction",
+              "display_name": "energy demand reduction",
+              "score": 0.5490000247955322
+            },
+            {
+              "id": "https://openalex.org/keywords/paris",
+              "display_name": "Paris",
+              "score": 0.6930000185966492
+            },
+            {
+              "id": "https://openalex.org/keywords/la-rochelle",
+              "display_name": "La Rochelle",
+              "score": 0.9760000109672546
+            },
+            {
+              "id": "https://openalex.org/keywords/carpentras",
+              "display_name": "Carpentras",
+              "score": 0.9990000128746033
+            },
+            {
+              "id": "https://openalex.org/keywords/vulnerable-populations",
+              "display_name": "vulnerable populations",
+              "score": 0.3869999945163727
+            },
+            {
+              "id": "https://openalex.org/keywords/exergy-analysis",
+              "display_name": "exergy analysis",
+              "score": 0.38999998569488525
+            },
+            {
+              "id": "https://openalex.org/keywords/sensitivity-analysis",
+              "display_name": "sensitivity analysis",
+              "score": 0.5329999923706055
+            }
+          ],
+          "concepts": [
+            {
+              "id": "https://openalex.org/C15708023",
+              "wikidata": "https://www.wikidata.org/wiki/Q80083",
+              "display_name": "Humanities",
+              "level": 1,
+              "score": 0.574999988079071
+            },
+            {
+              "id": "https://openalex.org/C106306483",
+              "wikidata": "https://www.wikidata.org/wiki/Q183984",
+              "display_name": "Futures contract",
+              "level": 2,
+              "score": 0.48669999837875366
+            },
+            {
+              "id": "https://openalex.org/C17744445",
+              "wikidata": "https://www.wikidata.org/wiki/Q36442",
+              "display_name": "Political science",
+              "level": 0,
+              "score": 0.39969998598098755
+            },
+            {
+              "id": "https://openalex.org/C549774020",
+              "wikidata": "https://www.wikidata.org/wiki/Q851147",
+              "display_name": "Welfare economics",
+              "level": 1,
+              "score": 0.3400999903678894
+            },
+            {
+              "id": "https://openalex.org/C2779343474",
+              "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+              "display_name": "Context (archaeology)",
+              "level": 2,
+              "score": 0.29249998927116394
+            },
+            {
+              "id": "https://openalex.org/C97137747",
+              "wikidata": "https://www.wikidata.org/wiki/Q38112",
+              "display_name": "Forestry",
+              "level": 1,
+              "score": 0.26019999384880066
+            },
+            {
+              "id": "https://openalex.org/C144024400",
+              "wikidata": "https://www.wikidata.org/wiki/Q21201",
+              "display_name": "Sociology",
+              "level": 0,
+              "score": 0.2273000031709671
+            },
+            {
+              "id": "https://openalex.org/C132651083",
+              "wikidata": "https://www.wikidata.org/wiki/Q7942",
+              "display_name": "Climate change",
+              "level": 2,
+              "score": 0.2257000058889389
+            },
+            {
+              "id": "https://openalex.org/C2988425146",
+              "wikidata": "https://www.wikidata.org/wiki/Q385378",
+              "display_name": "Building industry",
+              "level": 2,
+              "score": 0.21789999306201935
+            },
+            {
+              "id": "https://openalex.org/C138885662",
+              "wikidata": "https://www.wikidata.org/wiki/Q5891",
+              "display_name": "Philosophy",
+              "level": 0,
+              "score": 0.1988999992609024
+            }
+          ],
+          "mesh": [],
+          "locations_count": 3,
+          "locations": [
+            {
+              "id": "doi:10.70675/fea9aa0fz88c8z430fz9144zc7fed466f609",
+              "doi": "https://doi.org/10.70675/fea9aa0fz88c8z430fz9144zc7fed466f609",
+              "is_oa": false,
+              "landing_page_url": "https://doi.org/10.70675/fea9aa0fz88c8z430fz9144zc7fed466f609",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4406923047",
+                "display_name": "theses.fr (ABES)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": null,
+                "host_organization_name": null,
+                "host_organization_lineage": [],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": null,
+              "license_id": null,
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "La Rochelle",
+              "raw_type": "dissertation"
+            },
+            {
+              "id": "pmh:oai:HAL:tel-03675251v1",
+              "doi": null,
+              "is_oa": true,
+              "landing_page_url": "https://theses.hal.science/tel-03675251",
+              "pdf_url": "https://theses.hal.science/tel-03675251v1/file/2021MACHARD183406.pdf",
+              "source": {
+                "id": "https://openalex.org/S4306402512",
+                "display_name": "HAL",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I4405252976",
+                "host_organization_name": "Centre pour la Communication Scientifique Directe",
+                "host_organization_lineage": [
+                  "https://openalex.org/I4405252976"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "other-oa",
+              "license_id": "https://openalex.org/licenses/other-oa",
+              "version": "submittedVersion",
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": "Civil Engineering. Université de La Rochelle, 2021. English. &#x27E8;NNT : 2021LAROS020&#x27E9;",
+              "raw_type": "info:eu-repo/semantics/doctoralThesis"
+            },
+            {
+              "id": "pmh:2021LAROS020",
+              "doi": null,
+              "is_oa": true,
+              "landing_page_url": "http://www.theses.fr/2021LAROS020/document",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4406923047",
+                "display_name": "theses.fr (ABES)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": null,
+                "host_organization_name": null,
+                "host_organization_lineage": [],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "other-oa",
+              "license_id": "https://openalex.org/licenses/other-oa",
+              "version": "submittedVersion",
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": null,
+              "raw_type": "Electronic Thesis or Dissertation"
+            }
+          ],
+          "best_oa_location": {
+            "id": "pmh:oai:HAL:tel-03675251v1",
+            "doi": null,
+            "is_oa": true,
+            "landing_page_url": "https://theses.hal.science/tel-03675251",
+            "pdf_url": "https://theses.hal.science/tel-03675251v1/file/2021MACHARD183406.pdf",
+            "source": {
+              "id": "https://openalex.org/S4306402512",
+              "display_name": "HAL",
+              "issn_l": null,
+              "issn": null,
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": false,
+              "is_suspected_hijacked": false,
+              "listed_in": [],
+              "host_organization": "https://openalex.org/I4405252976",
+              "host_organization_name": "Centre pour la Communication Scientifique Directe",
+              "host_organization_lineage": [
+                "https://openalex.org/I4405252976"
+              ],
+              "host_organization_lineage_names": [],
+              "type": "repository"
+            },
+            "license": "other-oa",
+            "license_id": "https://openalex.org/licenses/other-oa",
+            "version": "submittedVersion",
+            "is_accepted": false,
+            "is_published": false,
+            "raw_source_name": "Civil Engineering. Université de La Rochelle, 2021. English. &#x27E8;NNT : 2021LAROS020&#x27E9;",
+            "raw_type": "info:eu-repo/semantics/doctoralThesis"
+          },
+          "sustainable_development_goals": [
+            {
+              "display_name": "Climate action",
+              "id": "https://metadata.un.org/sdg/13",
+              "score": 0.9786999821662903
+            },
+            {
+              "display_name": "Sustainable cities and communities",
+              "id": "https://metadata.un.org/sdg/11",
+              "score": 0.8787999749183655
+            }
+          ],
+          "study_designs": [],
+          "awards": [],
+          "funders": [],
+          "has_content": {
+            "grobid_xml": true,
+            "pdf": true
+          },
+          "content_urls": {
+            "pdf": "https://content.openalex.org/works/W7151464058.pdf",
+            "grobid_xml": "https://content.openalex.org/works/W7151464058.grobid-xml"
+          },
+          "referenced_works_count": 217,
+          "referenced_works": [
+            "https://openalex.org/W33437351",
+            "https://openalex.org/W283499433",
+            "https://openalex.org/W944249392",
+            "https://openalex.org/W999207820",
+            "https://openalex.org/W1467764622",
+            "https://openalex.org/W1500833665",
+            "https://openalex.org/W1538377994",
+            "https://openalex.org/W1544356322",
+            "https://openalex.org/W1582179254",
+            "https://openalex.org/W1798092937",
+            "https://openalex.org/W1876599734",
+            "https://openalex.org/W1907702319",
+            "https://openalex.org/W1910012857",
+            "https://openalex.org/W1911106672",
+            "https://openalex.org/W1936713670",
+            "https://openalex.org/W1964308073",
+            "https://openalex.org/W1964652324",
+            "https://openalex.org/W1969869209",
+            "https://openalex.org/W1972055023",
+            "https://openalex.org/W1973289822",
+            "https://openalex.org/W1973829866",
+            "https://openalex.org/W1976222123",
+            "https://openalex.org/W1978201590",
+            "https://openalex.org/W1979855927",
+            "https://openalex.org/W1981087678",
+            "https://openalex.org/W1981149429",
+            "https://openalex.org/W1985899754",
+            "https://openalex.org/W1991012530",
+            "https://openalex.org/W1991723678",
+            "https://openalex.org/W1992556783",
+            "https://openalex.org/W1995735211",
+            "https://openalex.org/W1996417111",
+            "https://openalex.org/W1996653992",
+            "https://openalex.org/W1997986440",
+            "https://openalex.org/W2006041982",
+            "https://openalex.org/W2009783583",
+            "https://openalex.org/W2015010879",
+            "https://openalex.org/W2015707335",
+            "https://openalex.org/W2022593003",
+            "https://openalex.org/W2028061155",
+            "https://openalex.org/W2029663591",
+            "https://openalex.org/W2030496351",
+            "https://openalex.org/W2031311568",
+            "https://openalex.org/W2033981709",
+            "https://openalex.org/W2034856823",
+            "https://openalex.org/W2036233553",
+            "https://openalex.org/W2036460922",
+            "https://openalex.org/W2040836688",
+            "https://openalex.org/W2041825983",
+            "https://openalex.org/W2041924448",
+            "https://openalex.org/W2042411858",
+            "https://openalex.org/W2045612204",
+            "https://openalex.org/W2046758272",
+            "https://openalex.org/W2046873294",
+            "https://openalex.org/W2046954464",
+            "https://openalex.org/W2051060520",
+            "https://openalex.org/W2053693629",
+            "https://openalex.org/W2054193934",
+            "https://openalex.org/W2054653365",
+            "https://openalex.org/W2054897661",
+            "https://openalex.org/W2057559673",
+            "https://openalex.org/W2058138144",
+            "https://openalex.org/W2058885540",
+            "https://openalex.org/W2060993751",
+            "https://openalex.org/W2062667641",
+            "https://openalex.org/W2062770871",
+            "https://openalex.org/W2069417673",
+            "https://openalex.org/W2071618916",
+            "https://openalex.org/W2076699264",
+            "https://openalex.org/W2083473967",
+            "https://openalex.org/W2086825875",
+            "https://openalex.org/W2088495171",
+            "https://openalex.org/W2089440400",
+            "https://openalex.org/W2092756698",
+            "https://openalex.org/W2094863145",
+            "https://openalex.org/W2095376502",
+            "https://openalex.org/W2098476328",
+            "https://openalex.org/W2098941668",
+            "https://openalex.org/W2101589741",
+            "https://openalex.org/W2102513927",
+            "https://openalex.org/W2105983737",
+            "https://openalex.org/W2106828141",
+            "https://openalex.org/W2109400650",
+            "https://openalex.org/W2111306550",
+            "https://openalex.org/W2114715783",
+            "https://openalex.org/W2123768692",
+            "https://openalex.org/W2125028706",
+            "https://openalex.org/W2126105956",
+            "https://openalex.org/W2127001520",
+            "https://openalex.org/W2133360219",
+            "https://openalex.org/W2141666446",
+            "https://openalex.org/W2149900683",
+            "https://openalex.org/W2150930940",
+            "https://openalex.org/W2151861198",
+            "https://openalex.org/W2153440926",
+            "https://openalex.org/W2162099768",
+            "https://openalex.org/W2162775913",
+            "https://openalex.org/W2164906782",
+            "https://openalex.org/W2168515722",
+            "https://openalex.org/W2171984413",
+            "https://openalex.org/W2178791857",
+            "https://openalex.org/W2182381344",
+            "https://openalex.org/W2189339527",
+            "https://openalex.org/W2208363685",
+            "https://openalex.org/W2219296258",
+            "https://openalex.org/W2236250480",
+            "https://openalex.org/W2257297019",
+            "https://openalex.org/W2257934949",
+            "https://openalex.org/W2301256248",
+            "https://openalex.org/W2308361057",
+            "https://openalex.org/W2325714788",
+            "https://openalex.org/W2339866507",
+            "https://openalex.org/W2341416175",
+            "https://openalex.org/W2409314562",
+            "https://openalex.org/W2418443295",
+            "https://openalex.org/W2466019999",
+            "https://openalex.org/W2478576941",
+            "https://openalex.org/W2498787614",
+            "https://openalex.org/W2499244238",
+            "https://openalex.org/W2500548390",
+            "https://openalex.org/W2519315460",
+            "https://openalex.org/W2522820769",
+            "https://openalex.org/W2524430084",
+            "https://openalex.org/W2526223074",
+            "https://openalex.org/W2529365207",
+            "https://openalex.org/W2533957110",
+            "https://openalex.org/W2559175922",
+            "https://openalex.org/W2560442616",
+            "https://openalex.org/W2562552304",
+            "https://openalex.org/W2564572201",
+            "https://openalex.org/W2569457803",
+            "https://openalex.org/W2597689547",
+            "https://openalex.org/W2605416593",
+            "https://openalex.org/W2609128777",
+            "https://openalex.org/W2611853414",
+            "https://openalex.org/W2616238676",
+            "https://openalex.org/W2626538415",
+            "https://openalex.org/W2733814448",
+            "https://openalex.org/W2744938264",
+            "https://openalex.org/W2751849602",
+            "https://openalex.org/W2753483955",
+            "https://openalex.org/W2755133347",
+            "https://openalex.org/W2766897616",
+            "https://openalex.org/W2767922623",
+            "https://openalex.org/W2768065741",
+            "https://openalex.org/W2768066669",
+            "https://openalex.org/W2768096576",
+            "https://openalex.org/W2780732737",
+            "https://openalex.org/W2781558032",
+            "https://openalex.org/W2782955596",
+            "https://openalex.org/W2788376962",
+            "https://openalex.org/W2792740143",
+            "https://openalex.org/W2794400730",
+            "https://openalex.org/W2796244965",
+            "https://openalex.org/W2884048326",
+            "https://openalex.org/W2887550563",
+            "https://openalex.org/W2889290999",
+            "https://openalex.org/W2890281915",
+            "https://openalex.org/W2899554636",
+            "https://openalex.org/W2899939392",
+            "https://openalex.org/W2900018082",
+            "https://openalex.org/W2900170288",
+            "https://openalex.org/W2903034540",
+            "https://openalex.org/W2912770354",
+            "https://openalex.org/W2913569913",
+            "https://openalex.org/W2920355917",
+            "https://openalex.org/W2937889456",
+            "https://openalex.org/W2939914290",
+            "https://openalex.org/W2943444212",
+            "https://openalex.org/W2944818169",
+            "https://openalex.org/W2946975943",
+            "https://openalex.org/W2954582273",
+            "https://openalex.org/W2969901730",
+            "https://openalex.org/W2973500654",
+            "https://openalex.org/W2974798493",
+            "https://openalex.org/W2988312690",
+            "https://openalex.org/W2989840615",
+            "https://openalex.org/W2989938151",
+            "https://openalex.org/W2993286220",
+            "https://openalex.org/W2993745328",
+            "https://openalex.org/W2998565715",
+            "https://openalex.org/W2998588573",
+            "https://openalex.org/W2998961992",
+            "https://openalex.org/W2999622293",
+            "https://openalex.org/W3009350470",
+            "https://openalex.org/W3011285638",
+            "https://openalex.org/W3012125065",
+            "https://openalex.org/W3016744704",
+            "https://openalex.org/W3021560940",
+            "https://openalex.org/W3022620692",
+            "https://openalex.org/W3024568156",
+            "https://openalex.org/W3033452279",
+            "https://openalex.org/W3038364268",
+            "https://openalex.org/W3038879172",
+            "https://openalex.org/W3041625004",
+            "https://openalex.org/W3047571800",
+            "https://openalex.org/W3048660708",
+            "https://openalex.org/W3080718143",
+            "https://openalex.org/W3080996637",
+            "https://openalex.org/W3086458732",
+            "https://openalex.org/W3093477668",
+            "https://openalex.org/W3097355529",
+            "https://openalex.org/W3098619840",
+            "https://openalex.org/W3111786358",
+            "https://openalex.org/W3118657475",
+            "https://openalex.org/W3141040255",
+            "https://openalex.org/W3146756746",
+            "https://openalex.org/W3158600058",
+            "https://openalex.org/W3210266090",
+            "https://openalex.org/W4242279995",
+            "https://openalex.org/W4298687977",
+            "https://openalex.org/W6990319575",
+            "https://openalex.org/W7014508647",
+            "https://openalex.org/W7023686216",
+            "https://openalex.org/W7070586491",
+            "https://openalex.org/W7149349465",
+            "https://openalex.org/W7239164399"
+          ],
+          "related_works": [
+            "https://openalex.org/W4303575638",
+            "https://openalex.org/W7148728844",
+            "https://openalex.org/W4298336779",
+            "https://openalex.org/W7152093707",
+            "https://openalex.org/W4353041378",
+            "https://openalex.org/W2733814448",
+            "https://openalex.org/W2904341513"
+          ],
+          "abstract_inverted_index": {
+            "Contribution": [
+              0
+            ],
+            "à": [
+              1,
+              50,
+              56,
+              62,
+              95,
+              134,
+              188,
+              191,
+              195,
+              234,
+              245
+            ],
+            "la": [
+              2,
+              21,
+              57,
+              63,
+              124,
+              155,
+              235,
+              246,
+              278
+            ],
+            "conception": [
+              3,
+              58
+            ],
+            "des": [
+              4,
+              8,
+              23,
+              59,
+              69,
+              109,
+              113,
+              118,
+              126,
+              135,
+              184,
+              270,
+              295
+            ],
+            "bâtiments": [
+              5,
+              32,
+              60,
+              99,
+              287
+            ],
+            ":": [
+              6
+            ],
+            "Convergence": [
+              7
+            ],
+            "mesures": [
+              9
+            ],
+            "d’atténuation": [
+              10,
+              67
+            ],
+            "et": [
+              11,
+              34,
+              72,
+              100,
+              131,
+              190,
+              202,
+              249,
+              293
+            ],
+            "d’adaptation": [
+              12,
+              73,
+              294
+            ],
+            "au": [
+              13,
+              85
+            ],
+            "changement": [
+              14,
+              86
+            ],
+            "climatique": [
+              15
+            ],
+            "Compte": [
+              16
+            ],
+            "tenu": [
+              17
+            ],
+            "de": [
+              18,
+              20,
+              28,
+              46,
+              54,
+              83,
+              98,
+              101,
+              120,
+              129,
+              146,
+              149,
+              163,
+              166,
+              209,
+              215,
+              226,
+              238,
+              243,
+              280,
+              286,
+              289,
+              291
+            ],
+            "l’augmentation": [
+              19
+            ],
+            "fréquence": [
+              22
+            ],
+            "canicules,": [
+              24
+            ],
+            "il": [
+              25
+            ],
+            "est": [
+              26
+            ],
+            "nécessaire": [
+              27,
+              300
+            ],
+            "s’assurer": [
+              29
+            ],
+            "que": [
+              30,
+              117,
+              171,
+              229
+            ],
+            "les": [
+              31,
+              65,
+              172,
+              213,
+              224,
+              230,
+              259
+            ],
+            "conçus": [
+              33
+            ],
+            "construits": [
+              35
+            ],
+            "aujourd’hui": [
+              36
+            ],
+            "seront": [
+              37
+            ],
+            "adaptés": [
+              38
+            ],
+            "aux": [
+              39
+            ],
+            "futures": [
+              40,
+              211
+            ],
+            "températures": [
+              41
+            ],
+            "plus": [
+              42
+            ],
+            "élevées.": [
+              43
+            ],
+            "Le": [
+              44
+            ],
+            "périmètre": [
+              45
+            ],
+            "cette": [
+              47
+            ],
+            "thèse": [
+              48
+            ],
+            "consiste": [
+              49
+            ],
+            "proposer": [
+              51
+            ],
+            "une": [
+              52
+            ],
+            "méthodologie": [
+              53,
+              89
+            ],
+            "contribution": [
+              55
+            ],
+            "considérant": [
+              61
+            ],
+            "fois": [
+              64,
+              247
+            ],
+            "enjeux": [
+              66
+            ],
+            "(réduction": [
+              68
+            ],
+            "besoins": [
+              70
+            ],
+            "énergétiques)": [
+              71
+            ],
+            "(confort": [
+              74
+            ],
+            "thermique": [
+              75,
+              181
+            ],
+            "estival,": [
+              76
+            ],
+            "réduction": [
+              77
+            ],
+            "du": [
+              78,
+              139,
+              311
+            ],
+            "risque": [
+              79,
+              256,
+              304
+            ],
+            "sanitaire": [
+              80,
+              257,
+              305
+            ],
+            "en": [
+              81,
+              158,
+              169,
+              207,
+              220,
+              254,
+              268,
+              313
+            ],
+            "période": [
+              82
+            ],
+            "canicule)": [
+              84
+            ],
+            "climatique.": [
+              87
+            ],
+            "La": [
+              88,
+              192,
+              283
+            ],
+            "a": [
+              90
+            ],
+            "pour": [
+              91,
+              153,
+              177,
+              197,
+              203,
+              258,
+              308
+            ],
+            "vocation": [
+              92
+            ],
+            "d’être": [
+              93
+            ],
+            "adaptable": [
+              94
+            ],
+            "différents": [
+              96
+            ],
+            "types": [
+              97,
+              187,
+              273
+            ],
+            "climats.": [
+              102
+            ],
+            "Dans": [
+              103
+            ],
+            "ce": [
+              104,
+              251,
+              275
+            ],
+            "but,": [
+              105
+            ],
+            "nous": [
+              106
+            ],
+            "avons": [
+              107
+            ],
+            "développé": [
+              108
+            ],
+            "fichiers": [
+              110,
+              271
+            ],
+            "météorologiques": [
+              111
+            ],
+            "contenant": [
+              112
+            ],
+            "séquences": [
+              114,
+              263
+            ],
+            "typiques,": [
+              115
+            ],
+            "ainsi": [
+              116
+            ],
+            "vagues": [
+              119
+            ],
+            "chaleur": [
+              121,
+              236
+            ],
+            "futures.": [
+              122
+            ],
+            "Par": [
+              123
+            ],
+            "suite,": [
+              125
+            ],
+            "méthodes": [
+              127
+            ],
+            "d’analyse": [
+              128
+            ],
+            "sensibilité": [
+              130
+            ],
+            "d’optimisation": [
+              132
+            ],
+            "couplées": [
+              133
+            ],
+            "simulations": [
+              136
+            ],
+            "thermiques": [
+              137
+            ],
+            "dynamiques": [
+              138
+            ],
+            "bâtiment": [
+              140
+            ],
+            "ont": [
+              141
+            ],
+            "permis": [
+              142
+            ],
+            "d’évaluer": [
+              143
+            ],
+            "le": [
+              144,
+              303,
+              309
+            ],
+            "potentiel": [
+              145
+            ],
+            "différentes": [
+              147
+            ],
+            "techniques": [
+              148
+            ],
+            "rafraîchissement": [
+              150,
+              292
+            ],
+            "passif": [
+              151
+            ],
+            "utilisées": [
+              152
+            ],
+            "diminuer": [
+              154
+            ],
+            "surchauffe": [
+              156
+            ],
+            "d’été": [
+              157
+            ],
+            "climats": [
+              159
+            ],
+            "futurs.": [
+              160
+            ],
+            "Les": [
+              161
+            ],
+            "résultats": [
+              162,
+              225
+            ],
+            "ces": [
+              164,
+              204,
+              216,
+              281
+            ],
+            "travaux": [
+              165
+            ],
+            "recherche": [
+              167
+            ],
+            "mettent": [
+              168
+            ],
+            "évidence": [
+              170
+            ],
+            "stratégies": [
+              173,
+              290
+            ],
+            "évaluées": [
+              174
+            ],
+            "sont": [
+              175,
+              218,
+              232,
+              265
+            ],
+            "efficaces": [
+              176
+            ],
+            "maintenir": [
+              178
+            ],
+            "un": [
+              179,
+              198,
+              255
+            ],
+            "confort": [
+              180
+            ],
+            "estival": [
+              182
+            ],
+            "lors": [
+              183,
+              237
+            ],
+            "étés": [
+              185
+            ],
+            "futurs": [
+              186,
+              272
+            ],
+            "Paris": [
+              189
+            ],
+            "Rochelle.": [
+              193
+            ],
+            "Cependant,": [
+              194
+            ],
+            "Carpentras,": [
+              196
+            ],
+            "été": [
+              199
+            ],
+            "type": [
+              200
+            ],
+            "futur,": [
+              201
+            ],
+            "trois": [
+              205
+            ],
+            "villes": [
+              206
+            ],
+            "périodes": [
+              208
+            ],
+            "canicules": [
+              210
+            ],
+            "récurrentes,": [
+              212
+            ],
+            "limites": [
+              214
+            ],
+            "solutions": [
+              217
+            ],
+            "mises": [
+              219
+            ],
+            "exergue.": [
+              221
+            ],
+            "En": [
+              222
+            ],
+            "effet,": [
+              223
+            ],
+            "l’étude": [
+              227
+            ],
+            "montrent": [
+              228
+            ],
+            "occupants": [
+              231,
+              296
+            ],
+            "exposés": [
+              233
+            ],
+            "plusieurs": [
+              239
+            ],
+            "jours": [
+              240
+            ],
+            "consécutifs": [
+              241
+            ],
+            "au-dessus": [
+              242
+            ],
+            "seuils": [
+              244
+            ],
+            "diurnes": [
+              248
+            ],
+            "nocturnes": [
+              250
+            ],
+            "qui": [
+              252,
+              276
+            ],
+            "résulte": [
+              253
+            ],
+            "personnes": [
+              260
+            ],
+            "vulnérables.": [
+              261
+            ],
+            "Ces": [
+              262
+            ],
+            "ne": [
+              264
+            ],
+            "pas": [
+              266
+            ],
+            "détectées": [
+              267
+            ],
+            "utilisant": [
+              269
+            ],
+            "uniquement,": [
+              274
+            ],
+            "démontre": [
+              277
+            ],
+            "pertinence": [
+              279
+            ],
+            "travaux.": [
+              282
+            ],
+            "combinaison": [
+              284
+            ],
+            "d’enveloppes": [
+              285
+            ],
+            "optimisées,": [
+              288
+            ],
+            "se": [
+              297
+            ],
+            "révèle": [
+              298
+            ],
+            "être": [
+              299
+            ],
+            "afin": [
+              301
+            ],
+            "d’atténuer": [
+              302
+            ],
+            "récurrent": [
+              306
+            ],
+            "auguré": [
+              307
+            ],
+            "milieu": [
+              310
+            ],
+            "siècle": [
+              312
+            ],
+            "France.": [
+              314
+            ]
+          },
+          "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7151464058",
+          "counts_by_year": [
+            {
+              "year": 2026,
+              "cited_by_count": 1
+            },
+            {
+              "year": 2025,
+              "cited_by_count": 1
+            },
+            {
+              "year": 2024,
+              "cited_by_count": 8
+            },
+            {
+              "year": 2023,
+              "cited_by_count": 1
+            },
+            {
+              "year": 2022,
+              "cited_by_count": 1
+            }
+          ],
+          "updated_date": "2026-12-10T08:27:13.731797",
+          "created_date": "2026-04-08T00:00:00"
+        }
+      ],
+      "group_by": []
+    }
+  }
+}

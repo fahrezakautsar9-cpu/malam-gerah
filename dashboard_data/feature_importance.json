@@ -1,0 +1,59 @@
+{
+  "method": "regularized_logistic_coefficients",
+  "values": [
+    {
+      "model": "A",
+      "feature": "sin_month",
+      "coefficient": -0.043754210556154347,
+      "odds_ratio_per_training_sd": 0.9571891955623751
+    },
+    {
+      "model": "A",
+      "feature": "cos_month",
+      "coefficient": 0.15389181980737857,
+      "odds_ratio_per_training_sd": 1.1663647023950652
+    },
+    {
+      "model": "A",
+      "feature": "previous",
+      "coefficient": 0.6258656924126761,
+      "odds_ratio_per_training_sd": 1.8698639840382134
+    },
+    {
+      "model": "A",
+      "feature": "afternoon_t",
+      "coefficient": 0.7495092146979773,
+      "odds_ratio_per_training_sd": 2.1159612790395563
+    },
+    {
+      "model": "B",
+      "feature": "sin_month",
+      "coefficient": -0.21418150317112575,
+      "odds_ratio_per_training_sd": 0.8072018620281929
+    },
+    {
+      "model": "B",
+      "feature": "cos_month",
+      "coefficient": 0.20858340218377922,
+      "odds_ratio_per_training_sd": 1.2319316715681248
+    },
+    {
+      "model": "B",
+      "feature": "previous",
+      "coefficient": 0.4477940552265646,
+      "odds_ratio_per_training_sd": 1.5648563884715383
+    },
+    {
+      "model": "B",
+      "feature": "afternoon_t",
+      "coefficient": 0.9326205080955791,
+      "odds_ratio_per_training_sd": 2.541159589359293
+    },
+    {
+      "model": "B",
+      "feature": "afternoon_td",
+      "coefficient": 0.6324951549442616,
+      "odds_ratio_per_training_sd": 1.882301358261142
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Protokol analisis v1.1
+
+Spesifikasi lengkap terdapat di MASTER_PLAN.md. Nilai aktif berada di ../config/protocol.json. Keputusan ini dibuat sesudah audit kelengkapan dan sebelum membuka metrik model pada periode uji.
+
+Jalur eksploratif tujuh tahun diaktifkan. Tahun 2019–2022 untuk pelatihan, 2023 untuk validasi dan 2024–2025 untuk uji. Target P90 bulanan dihitung dari seluruh malam latih dengan delapan jam valid, tanpa mensyaratkan tersedianya prediktor. Satu observasi harus memiliki T/Td berkualitas baik dari sumber, ID sumber dan tipe laporan yang sama. THI dihitung tiap jam. Pengamatan dihitung berdasarkan waktu observasi, tanpa bukti latensi pengiriman.
+
+Titik embun harus <= suhu. Semua laporan yang bertentangan dengan syarat tersebut dikeluarkan, tanpa koreksi. Suhu tersedia pada skala derajat Celsius dalam Parquet GHCNh, tidak dibagi sepuluh. Satuan dikonfirmasi dari dokumentasi dan contoh laporan. RH dihitung konsisten dari T/Td.
+
+Regresi logistik A dan B menggunakan C=1, standardisasi latih, tanpa bobot kelas. Pasangan pembanding pohon memakai HistGradientBoosting, learning_rate=0.05, max_iter=100, max_leaf_nodes=7, l2_regularization=1, early_stopping=False. Tidak ada pencarian hyperparameter. Skor diperlakukan sebagai probabilitas mentah dengan kalibrasi dinilai dan dilaporkan.
+
+Evaluasi sekunder yang dikunci bersamaan meliputi jatah 5/20%, target P95, dini hari, suhu malam, kelengkapan 6/8, RH sebagai tambahan, waktu keputusan 12/14/16 pada tanggal bersama, serta pasangan sore. Analisis utama menggunakan dua tahun uji yang sama. Tidak ada perubahan spesifikasi setelah membaca hasil untuk mengoptimalkan klaim.
+
+Bootstrap menggunakan blok bergerak 14 hari kalender per tahun, dengan pengembalian, 2.000 replikasi dan sensitivitas 7/28 hari. Sampel blok dipotong ke panjang kalender tahunan. Kalender yang hilang tetap berada dalam sampel. Model dipertahankan tetap, keputusan peringkat dihitung ulang, keputusan ambang validasi tetap. Interval tidak mencakup ketidakpastian pelatihan ulang atau iklim di luar periode uji.
+
+Penjelasan koefisien memakai odds ratio per satu simpangan baku latih. Ini asosiasi kondisional model regularisasi. Hubungan suhu, kelembapan, dan target berarti interpretasi kausal tidak tersedia.
+
+Kriteria sampel di master plan adalah aturan pelaporan yang dipilih sebelum hasil. P95 dan analisis pasangan dengan kejadian sedikit diberi status bukti terbatas. Semua hasil akhir berstatus eksploratif karena panjang seri lebih pendek dari rencana utama.

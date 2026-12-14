@@ -1,0 +1,24 @@
+# Dependencies & build outputs
+dashboard/node_modules/
+dashboard/dist/
+dashboard/tsconfig.tsbuildinfo
+node_modules/
+dist/
+
+# Local environment, caches, toolchains, Vercel link metadata
+.tools/
+.vercel/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Raw/interim NOAA bulk data & large station dumps (reproducible via src/acquire.py)
+data/
+ghcnh-station-list.txt
+isd-history.csv

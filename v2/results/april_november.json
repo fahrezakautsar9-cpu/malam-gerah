@@ -1,0 +1,156 @@
+{
+  "budget": {
+    "budget": 0.1,
+    "k": 11,
+    "models": {
+      "persistence": {
+        "n": 117,
+        "events": 39,
+        "selections": 11,
+        "tp": 7,
+        "fp": 4,
+        "fn": 32,
+        "tn": 74,
+        "precision": 0.6363636363636364,
+        "recall": 0.1794871794871795
+      },
+      "V1_A": {
+        "n": 117,
+        "events": 39,
+        "selections": 11,
+        "tp": 7,
+        "fp": 4,
+        "fn": 32,
+        "tn": 74,
+        "precision": 0.6363636363636364,
+        "recall": 0.1794871794871795
+      },
+      "V1_B": {
+        "n": 117,
+        "events": 39,
+        "selections": 11,
+        "tp": 8,
+        "fp": 3,
+        "fn": 31,
+        "tn": 75,
+        "precision": 0.7272727272727273,
+        "recall": 0.20512820512820512
+      },
+      "V1_tree_B": {
+        "n": 117,
+        "events": 39,
+        "selections": 11,
+        "tp": 7,
+        "fp": 4,
+        "fn": 32,
+        "tn": 74,
+        "precision": 0.6363636363636364,
+        "recall": 0.1794871794871795
+      },
+      "refit_B": {
+        "n": 117,
+        "events": 39,
+        "selections": 11,
+        "tp": 7,
+        "fp": 4,
+        "fn": 32,
+        "tn": 74,
+        "precision": 0.6363636363636364,
+        "recall": 0.1794871794871795
+      },
+      "V2_raw": {
+        "n": 117,
+        "events": 39,
+        "selections": 11,
+        "tp": 9,
+        "fp": 2,
+        "fn": 30,
+        "tn": 76,
+        "precision": 0.8181818181818182,
+        "recall": 0.23076923076923078
+      },
+      "V2": {
+        "n": 117,
+        "events": 39,
+        "selections": 11,
+        "tp": 9,
+        "fp": 2,
+        "fn": 30,
+        "tn": 76,
+        "precision": 0.8181818181818182,
+        "recall": 0.23076923076923078
+      }
+    },
+    "extra": 3,
+    "lost": 2,
+    "both": 6,
+    "missed": 28,
+    "delta": 9.090909090909092
+  },
+  "comparison": {
+    "V1_B": {
+      "metrics": {
+        "n": 117,
+        "prevalence": 0.3333333333333333,
+        "brier": 0.20135249633687619,
+        "average_precision": 0.6636087716455971,
+        "pr_auc_trapezoid": 0.6574658054532374,
+        "roc_auc": 0.8044049967126891
+      },
+      "daily": {
+        "n": 117,
+        "events": 39,
+        "selections": 22,
+        "tp": 14,
+        "fp": 8,
+        "fn": 25,
+        "tn": 70,
+        "precision": 0.6363636363636364,
+        "recall": 0.358974358974359
+      }
+    },
+    "refit_B": {
+      "metrics": {
+        "n": 117,
+        "prevalence": 0.3333333333333333,
+        "brier": 0.1917262170240766,
+        "average_precision": 0.6550973923296521,
+        "pr_auc_trapezoid": 0.6487725409111141,
+        "roc_auc": 0.802432610124918
+      },
+      "daily": {
+        "n": 117,
+        "events": 39,
+        "selections": 22,
+        "tp": 12,
+        "fp": 10,
+        "fn": 27,
+        "tn": 68,
+        "precision": 0.5454545454545454,
+        "recall": 0.3076923076923077
+      }
+    },
+    "V2": {
+      "metrics": {
+        "n": 117,
+        "prevalence": 0.3333333333333333,
+        "brier": 0.16334173594588644,
+        "average_precision": 0.6993306909594847,
+        "pr_auc_trapezoid": 0.6938610596012605,
+        "roc_auc": 0.8422090729783037
+      },
+      "daily": {
+        "n": 117,
+        "events": 39,
+        "selections": 32,
+        "tp": 20,
+        "fp": 12,
+        "fn": 19,
+        "tn": 66,
+        "precision": 0.625,
+        "recall": 0.5128205128205128
+      }
+    }
+  },
+  "note": "Post-hoc full-month period after source change. No refitting."
+}

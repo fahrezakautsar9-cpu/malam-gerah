@@ -1,0 +1,17 @@
+.git/
+.github/
+.tools/
+.venv/
+__pycache__/
+data/
+models/
+notebooks/
+reports/
+docs/
+src/
+dashboard_data/
+dashboard/node_modules/
+dashboard/dist/
+dashboard/tsconfig.tsbuildinfo
+ghcnh-station-list.txt
+isd-history.csv

@@ -1,0 +1,5648 @@
+{
+  "query": "Heat Wave Trends in Southeast Asia: Comparison of Results From Observation and Reanalysis Data",
+  "date": "2026-12-13",
+  "crossref": {
+    "status": 200,
+    "response": {
+      "status": "ok",
+      "message-type": "work-list",
+      "message-version": "1.0.0",
+      "message": {
+        "facets": {},
+        "total-results": 1108512,
+        "items": [
+          {
+            "indexed": {
+              "date-parts": [
+                [
+                  2026,
+                  11,
+                  11
+                ]
+              ],
+              "date-time": "2026-11-11T03:59:19Z",
+              "timestamp": 1794369559271,
+              "version": "4.9.0"
+            },
+            "reference-count": 33,
+            "publisher": "American Geophysical Union (AGU)",
+            "issue": "4",
+            "license": [
+              {
+                "start": {
+                  "date-parts": [
+                    [
+                      2022,
+                      2,
+                      14
+                    ]
+                  ],
+                  "date-time": "2022-02-14T00:00:00Z",
+                  "timestamp": 1644796800000
+                },
+                "content-version": "vor",
+                "delay-in-days": 0,
+                "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+              }
+            ],
+            "funder": [
+              {
+                "DOI": "10.13039/501100002402",
+                "name": "Sun Yat-sen University",
+                "doi-asserted-by": "publisher",
+                "id": [
+                  {
+                    "id": "10.13039/501100002402",
+                    "id-type": "DOI",
+                    "asserted-by": "publisher"
+                  }
+                ]
+              }
+            ],
+            "content-domain": {
+              "domain": [
+                "agupubs.onlinelibrary.wiley.com"
+              ],
+              "crossmark-restriction": true
+            },
+            "short-container-title": [
+              "Geophysical Research Letters"
+            ],
+            "published-print": {
+              "date-parts": [
+                [
+                  2022,
+                  2,
+                  28
+                ]
+              ]
+            },
+            "abstract": "<jats:title>Abstract</jats:title><jats:p>Southeast Asia (SEA), a region climatologically important but limited by data availability, is suffering from serious scarceness of heat wave (HW) research. Using the observational and reanalysis data, we find that in most parts of SEA, HWs are becoming more frequent, longer‐lasting, and stronger, and affect more land areas. The increasing trends of HW characteristics defined by minimum temperatures are larger than those by maximum temperatures, alarming a situation of anomalously warm night. Magnitude of yearly hottest HW event increases faster, and duration of yearly longest HW shows significant trends in more areas than their average counterparts. ERA5 reproduces well the HW trends defined by daily minimum temperatures, but underestimate those by maximum temperature. The data set CHIRTS improves on daily maximum temperature and associated HW trends, but deteriorates on daily minimum temperature. This study highlights the importance of high‐quality data, either observational or reanalysis, on the HW study in SEA.</jats:p>",
+            "DOI": "10.1029/2021gl097151",
+            "type": "journal-article",
+            "created": {
+              "date-parts": [
+                [
+                  2022,
+                  2,
+                  4
+                ]
+              ],
+              "date-time": "2022-02-04T05:00:04Z",
+              "timestamp": 1643950804000
+            },
+            "update-policy": "https://doi.org/10.1002/crossmark_policy",
+            "source": "Crossref",
+            "is-referenced-by-count": 39,
+            "title": [
+              "Heat Wave Trends in Southeast Asia: Comparison of Results From Observation and Reanalysis Data"
+            ],
+            "prefix": "10.1029",
+            "volume": "49",
+            "author": [
+              {
+                "ORCID": "https://orcid.org/0000-0002-8688-6206",
+                "authenticated-orcid": false,
+                "given": "Xian‐Xiang",
+                "family": "Li",
+                "sequence": "first",
+                "affiliation": [
+                  {
+                    "name": "School of Atmospheric Sciences Sun Yat‐sen University  Zhuhai China"
+                  },
+                  {
+                    "name": "Key Laboratory of Tropical Atmosphere‐Ocean System Ministry of Education  Zhuhai China"
+                  },
+                  {
+                    "name": "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai)  Zhuhai China"
+                  }
+                ],
+                "role": [
+                  {
+                    "vocabulary": "crossref",
+                    "role": "author"
+                  }
+                ]
+              },
+              {
+                "given": "Chao",
+                "family": "Yuan",
+                "sequence": "additional",
+                "affiliation": [
+                  {
+                    "name": "School of Design and Environment National University of Singapore  Singapore Singapore"
+                  }
+                ],
+                "role": [
+                  {
+                    "vocabulary": "crossref",
+                    "role": "author"
+                  }
+                ]
+              },
+              {
+                "given": "Jian",
+                "family": "Hang",
+                "sequence": "additional",
+                "affiliation": [
+                  {
+                    "name": "School of Atmospheric Sciences Sun Yat‐sen University  Zhuhai China"
+                  },
+                  {
+                    "name": "Key Laboratory of Tropical Atmosphere‐Ocean System Ministry of Education  Zhuhai China"
+                  },
+                  {
+                    "name": "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai)  Zhuhai China"
+                  }
+                ],
+                "role": [
+                  {
+                    "vocabulary": "crossref",
+                    "role": "author"
+                  }
+                ]
+              }
+            ],
+            "member": "13",
+            "published-online": {
+              "date-parts": [
+                [
+                  2022,
+                  2,
+                  14
+                ]
+              ]
+            },
+            "reference": [
+              {
+                "key": "e_1_2_7_1_2_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.5194/hess-22-3515-2018"
+              },
+              {
+                "key": "e_1_2_7_1_3_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1002/joc.2118"
+              },
+              {
+                "key": "e_1_2_7_1_4_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1002/2016GL072281"
+              },
+              {
+                "key": "e_1_2_7_1_5_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1002/joc.5479"
+              },
+              {
+                "key": "e_1_2_7_1_6_1",
+                "volume-title": "ERA5: Fifth generation of ECMWF atmospheric reanalyses of the global climate",
+                "author": "Copernicus Climate Change Service",
+                "year": "2017"
+              },
+              {
+                "key": "e_1_2_7_1_7_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1029/2021EF001992"
+              },
+              {
+                "key": "e_1_2_7_1_8_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1038/ngeo866"
+              },
+              {
+                "key": "e_1_2_7_1_9_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1175/JCLI-D-18-0698.1"
+              },
+              {
+                "key": "e_1_2_7_1_10_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1097/EDE.0b013e3181fdcd99"
+              },
+              {
+                "key": "e_1_2_7_1_11_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1007/s00704-018-2457-x"
+              },
+              {
+                "key": "e_1_2_7_1_12_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1007/s00382-015-2638-6"
+              },
+              {
+                "key": "e_1_2_7_1_13_1",
+                "volume-title": "What are the changes from ERA‐Interim to ERA5?",
+                "author": "Hennermann K.",
+                "year": "2018"
+              },
+              {
+                "key": "e_1_2_7_1_14_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1007/s00484-017-1383-4"
+              },
+              {
+                "key": "e_1_2_7_1_15_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.5194/acp-19-3097-2019"
+              },
+              {
+                "key": "e_1_2_7_1_16_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1016/j.gloplacha.2018.02.014"
+              },
+              {
+                "key": "e_1_2_7_1_17_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1016/j.energy.2018.05.192"
+              },
+              {
+                "key": "e_1_2_7_1_18_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1016/j.scitotenv.2020.137664"
+              },
+              {
+                "key": "e_1_2_7_1_19_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.2307/1907187"
+              },
+              {
+                "key": "e_1_2_7_1_20_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1002/joc.610"
+              },
+              {
+                "key": "e_1_2_7_1_21_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1126/science.1098704"
+              },
+              {
+                "key": "e_1_2_7_1_22_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1175/JAMC-D-17-0035.1"
+              },
+              {
+                "key": "e_1_2_7_1_23_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1175/JCLI-D-12-00383.1"
+              },
+              {
+                "key": "e_1_2_7_1_24_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1029/2012GL053361"
+              },
+              {
+                "key": "e_1_2_7_1_25_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1038/s41598-018-23085-z"
+              },
+              {
+                "key": "e_1_2_7_1_26_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1175/JAMC-D-16-0393.1"
+              },
+              {
+                "key": "e_1_2_7_1_27_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1080/01621459.1968.10480934"
+              },
+              {
+                "key": "e_1_2_7_1_28_1",
+                "volume-title": "Climate change 2021: The physical science basis. Contribution of working group I to the sixth assessment report of the intergovernmental panel on climate change (chap. 11)",
+                "author": "Seneviratne S. I.",
+                "year": "2021"
+              },
+              {
+                "key": "e_1_2_7_1_29_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1029/2018EF001085"
+              },
+              {
+                "key": "e_1_2_7_1_30_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1007/s10584-012-0659-2"
+              },
+              {
+                "key": "e_1_2_7_1_31_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1175/JCLI-D-16-0575.1"
+              },
+              {
+                "key": "e_1_2_7_1_32_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1038/s41597-020-00643-7"
+              },
+              {
+                "key": "e_1_2_7_1_33_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1016/j.jclepro.2017.10.069"
+              },
+              {
+                "key": "e_1_2_7_2_2_1",
+                "doi-asserted-by": "publisher",
+                "DOI": "10.1038/sdata.2015.66"
+              }
+            ],
+            "container-title": [
+              "Geophysical Research Letters"
+            ],
+            "language": "en",
+            "link": [
+              {
+                "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1029/2021GL097151",
+                "content-type": "application/pdf",
+                "content-version": "vor",
+                "intended-application": "text-mining"
+              },
+              {
+                "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1029/2021GL097151",
+                "content-type": "application/xml",
+                "content-version": "vor",
+                "intended-application": "text-mining"
+              },
+              {
+                "URL": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2021GL097151",
+                "content-type": "unspecified",
+                "content-version": "vor",
+                "intended-application": "similarity-checking"
+              }
+            ],
+            "deposited": {
+              "date-parts": [
+                [
+                  2024,
+                  4,
+                  25
+                ]
+              ],
+              "date-time": "2024-04-25T05:28:57Z",
+              "timestamp": 1714022937000
+            },
+            "score": 62.898026,
+            "resource": {
+              "primary": {
+                "URL": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021GL097151"
+              }
+            },
+            "issued": {
+              "date-parts": [
+                [
+                  2022,
+                  2,
+                  14
+                ]
+              ]
+            },
+            "references-count": 33,
+            "journal-issue": {
+              "issue": "4",
+              "published-print": {
+                "date-parts": [
+                  [
+                    2022,
+                    2,
+                    28
+                  ]
+                ]
+              }
+            },
+            "alternative-id": [
+              "10.1029/2021GL097151"
+            ],
+            "URL": "https://doi.org/10.1029/2021gl097151",
+            "archive": [
+              "Portico"
+            ],
+            "ISSN": [
+              "0094-8276",
+              "1944-8007"
+            ],
+            "issn-type": [
+              {
+                "value": "0094-8276",
+                "type": "print"
+              },
+              {
+                "value": "1944-8007",
+                "type": "electronic"
+              }
+            ],
+            "published": {
+              "date-parts": [
+                [
+                  2022,
+                  2,
+                  14
+                ]
+              ]
+            },
+            "assertion": [
+              {
+                "value": "2021-11-21",
+                "order": 0,
+                "name": "received",
+                "label": "Received",
+                "group": {
+                  "name": "publication_history",
+                  "label": "Publication History"
+                }
+              },
+              {
+                "value": "2022-01-28",
+                "order": 1,
+                "name": "accepted",
+                "label": "Accepted",
+                "group": {
+                  "name": "publication_history",
+                  "label": "Publication History"
+                }
+              },
+              {
+                "value": "2022-02-14",
+                "order": 2,
+                "name": "published",
+                "label": "Published",
+                "group": {
+                  "name": "publication_history",
+                  "label": "Publication History"
+                }
+              }
+            ],
+            "article-number": "e2021GL097151"
+          },
+          {
+            "indexed": {
+              "date-parts": [
+                [
+                  2026,
+                  11,
+                  19
+                ]
+              ],
+              "date-time": "2026-11-19T21:03:07Z",
+              "timestamp": 1795122187765,
+              "version": "4.10.3"
+            },
+            "reference-count": 61,
+            "publisher": "Elsevier BV",
+            "license": [
+              {
+                "start": {
+                  "date-parts": [
+                    [
+                      2020,
+                      6,
+                      1
+                    ]
+                  ],
+                  "date-time": "2020-06-01T00:00:00Z",
+                  "timestamp": 1590969600000
+                },
+                "content-version": "tdm",
+                "delay-in-days": 0,
+                "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+              },
+              {
+                "start": {
+                  "date-parts": [
+                    [
+                      2020,
+                      6,
+                      1
+                    ]
+                  ],
+                  "date-time": "2020-06-01T00:00:00Z",
+                  "timestamp": 1590969600000
+                },
+                "content-version": "tdm",
+                "delay-in-days": 0,
+                "URL": "https://www.elsevier.com/legal/tdmrep-license"
+              }
+            ],
+            "funder": [
+              {
+                "DOI": "10.13039/501100002402",
+                "name": "Sun Yat-sen University",
+                "doi-asserted-by": "publisher",
+                "id": [
+                  {
+                    "id": "10.13039/501100002402",
+                    "id-type": "DOI",
+                    "asserted-by": "publisher"
+                  }
+                ]
+              },
+              {
+                "DOI": "10.13039/501100001381",
+                "name": "National Research Foundation Singapore",
+                "doi-asserted-by": "publisher",
+                "id": [
+                  {
+                    "id": "10.13039/501100001381",
+                    "id-type": "DOI",
+                    "asserted-by": "publisher"
+                  }
+                ]
+              }
+            ],
+            "content-domain": {
+              "domain": [
+                "elsevier.com",
+                "sciencedirect.com"
+              ],
+              "crossmark-restriction": true
+            },
+            "short-container-title": [
+              "Science of The Total Environment"
+            ],
+            "published-print": {
+              "date-parts": [
+                [
+                  2020,
+                  6
+                ]
+              ]
+            },
+            "DOI": "10.1016/j.scitotenv.2020.137664",
+            "type": "journal-article",
+            "created": {
+              "date-parts": [
+                [
+                  2020,
+                  3,
+                  8
+                ]
+              ],
+              "date-time": "2020-03-08T23:15:35Z",
+              "timestamp": 1583709335000
+            },
+            "page": "137664",
+            "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+            "source": "Crossref",
+            "is-referenced-by-count": 107,
+            "special_numbering": "C",
+            "title": [
+              "Heat wave trends in Southeast Asia during 1979–2018: The impact of humidity"
+            ],
+            "prefix": "10.1016",
+            "volume": "721",
+            "author": [
+              {
+                "ORCID": "https://orcid.org/0000-0002-8688-6206",
+                "authenticated-orcid": false,
+                "given": "Xian-Xiang",
+                "family": "Li",
+                "sequence": "first",
+                "affiliation": [],
+                "role": [
+                  {
+                    "vocabulary": "crossref",
+                    "role": "author"
+                  }
+                ]
+              }
+            ],
+            "member": "78",
+            "reference": [
+              {
+                "issue": "6",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0005",
+                "doi-asserted-by": "crossref",
+                "first-page": "3515",
+                "DOI": "10.5194/hess-22-3515-2018",
+                "article-title": "ERA-5 and ERA-Interim driven ISBA land surface model simulations: which one performs better?",
+                "volume": "22",
+                "author": "Albergel",
+                "year": "2018",
+                "journal-title": "Hydrol. Earth Syst. Sci."
+              },
+              {
+                "issue": "D5",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0010",
+                "first-page": "1110",
+                "article-title": "Global observed changes in daily climate extremes of temperature and precipitation",
+                "author": "Alexander",
+                "year": "2006",
+                "journal-title": "J. Geophys. Res.: Atmos."
+              },
+              {
+                "key": "10.1016/j.scitotenv.2020.137664_bb0015",
+                "doi-asserted-by": "crossref",
+                "first-page": "129",
+                "DOI": "10.3389/fenvs.2019.00129",
+                "article-title": "Near-surface biases in ERA5 over the Canadian prairies",
+                "volume": "7",
+                "author": "Betts",
+                "year": "2019",
+                "journal-title": "Frontiers in Environmental Science"
+              },
+              {
+                "issue": "6",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0020",
+                "doi-asserted-by": "crossref",
+                "first-page": "791",
+                "DOI": "10.1002/joc.2118",
+                "article-title": "Changes in temperature and precipitation extremes over the Indo-Pacific region from 1971 to 2005",
+                "volume": "31",
+                "author": "Caesar",
+                "year": "2011",
+                "journal-title": "Int. J. Climatol."
+              },
+              {
+                "key": "10.1016/j.scitotenv.2020.137664_bb0025",
+                "article-title": "Significant contribution of mesoscale overturning to tropical mass and energy transport revealed by the ERA5 reanalysis",
+                "author": "Chen",
+                "year": "2020",
+                "journal-title": "Geophys. Res. Lett."
+              },
+              {
+                "issue": "7",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0030",
+                "doi-asserted-by": "crossref",
+                "first-page": "3013",
+                "DOI": "10.1002/joc.5479",
+                "article-title": "Observed and modelled temperature and precipitation extremes over Southeast Asia from 1972 to 2010",
+                "volume": "38",
+                "author": "Cheong",
+                "year": "2018",
+                "journal-title": "Int. J. Climatol."
+              },
+              {
+                "key": "10.1016/j.scitotenv.2020.137664_bb0035",
+                "doi-asserted-by": "crossref",
+                "first-page": "33",
+                "DOI": "10.1016/j.envsci.2014.05.003",
+                "article-title": "Exploring 167 years of vulnerability: an examination of extreme heat events in Australia 1844–2010",
+                "volume": "42",
+                "author": "Coates",
+                "year": "2014",
+                "journal-title": "Environ. Sci. Pol."
+              },
+              {
+                "issue": "1",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0040",
+                "doi-asserted-by": "crossref",
+                "first-page": "14001",
+                "DOI": "10.1088/1748-9326/aaa00e",
+                "article-title": "Temperature and humidity based projections of a rapid rise in global heat stress exposure during the 21st century",
+                "volume": "13",
+                "author": "Coffel",
+                "year": "2017",
+                "journal-title": "Environ. Res. Lett."
+              },
+              {
+                "key": "10.1016/j.scitotenv.2020.137664_bb0045",
+                "unstructured": "Copernicus Climate Change Service. ERA5: Fifth Generation of ECMWF Atmospheric Reanalyses of the Global Climate, 2017. URL https://cds.climate.copernicus.eu/cdsapp#!/home. Accessed on 2019-01-30."
+              },
+              {
+                "issue": "5",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0050",
+                "doi-asserted-by": "crossref",
+                "first-page": "611",
+                "DOI": "10.1002/joc.1654",
+                "article-title": "El Nino and Indian Ocean influences on Indonesian drought: implications for forecasting rainfall and crop productivity",
+                "volume": "28",
+                "author": "D’Arrigo",
+                "year": "2008",
+                "journal-title": "Int. J. Climatol."
+              },
+              {
+                "issue": "7",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0055",
+                "doi-asserted-by": "crossref",
+                "first-page": "2764",
+                "DOI": "10.1175/2007MWR2224.1",
+                "article-title": "An efficient and accurate method for computing the wet-bulb temperature along pseudoadiabats",
+                "volume": "136",
+                "author": "Davies-Jones",
+                "year": "2008",
+                "journal-title": "Mon. Weather Rev."
+              },
+              {
+                "key": "10.1016/j.scitotenv.2020.137664_bb0060",
+                "doi-asserted-by": "crossref",
+                "first-page": "106",
+                "DOI": "10.1016/j.envres.2015.10.014",
+                "article-title": "Humidity: a review and primer on atmospheric moisture and human health",
+                "volume": "144",
+                "author": "Davis",
+                "year": "2016",
+                "journal-title": "Environ. Res."
+              },
+              {
+                "issue": "656",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0065",
+                "doi-asserted-by": "crossref",
+                "first-page": "553",
+                "DOI": "10.1002/qj.828",
+                "article-title": "The ERA-Interim reanalysis: configuration and performance of the data assimilation system",
+                "volume": "137",
+                "author": "Dee",
+                "year": "2011",
+                "journal-title": "Q. J. R. Meteorol. Soc."
+              },
+              {
+                "issue": "6",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0070",
+                "doi-asserted-by": "crossref",
+                "first-page": "563",
+                "DOI": "10.1038/nclimate1827",
+                "article-title": "Reductions in labour capacity from heat stress under climate warming",
+                "volume": "30",
+                "author": "Dunne",
+                "year": "2013",
+                "journal-title": "Nat. Clim. Chang."
+              },
+              {
+                "issue": "3",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0075",
+                "doi-asserted-by": "crossref",
+                "first-page": "388",
+                "DOI": "10.2486/indhealth.44.388",
+                "article-title": "Thermal comfort and the heat stress indices",
+                "volume": "44",
+                "author": "Epstein",
+                "year": "2006",
+                "journal-title": "Ind. Health"
+              },
+              {
+                "issue": "6",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0080",
+                "doi-asserted-by": "crossref",
+                "first-page": "398",
+                "DOI": "10.1038/ngeo866",
+                "article-title": "Consistent geographical patterns of changes in high-impact European heatwaves",
+                "volume": "30",
+                "author": "Fischer",
+                "year": "2010",
+                "journal-title": "Nat. Geosci."
+              },
+              {
+                "issue": "14",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0085",
+                "doi-asserted-by": "crossref",
+                "first-page": "5419",
+                "DOI": "10.1175/JCLI-D-16-0758.1",
+                "article-title": "The modern-era retrospective analysis for research and applications, version 2 (MERRA-2)",
+                "volume": "30",
+                "author": "Gelaro",
+                "year": "2017",
+                "journal-title": "J. Clim."
+              },
+              {
+                "issue": "3–4",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0090",
+                "doi-asserted-by": "crossref",
+                "first-page": "299",
+                "DOI": "10.1007/s10584-008-9441-x",
+                "article-title": "Associations between elevated atmospheric temperature and human mortality: a critical review of the literature",
+                "volume": "92",
+                "author": "Gosling",
+                "year": "2009",
+                "journal-title": "Clim. Chang."
+              },
+              {
+                "issue": "11",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0095",
+                "doi-asserted-by": "crossref",
+                "first-page": "6138",
+                "DOI": "10.1029/2019GL082781",
+                "article-title": "Improved performance of ERA5 in Arctic gateway relative to four global atmospheric reanalyses",
+                "volume": "46",
+                "author": "Graham",
+                "year": "2019",
+                "journal-title": "Geophys. Res. Lett."
+              },
+              {
+                "issue": "3–4",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0100",
+                "doi-asserted-by": "crossref",
+                "first-page": "1151",
+                "DOI": "10.1007/s00382-015-2638-6",
+                "article-title": "North American extreme temperature events and related large scale meteorological patterns: a review of statistical methods, dynamics, modeling, and trends",
+                "volume": "46",
+                "author": "Grotjahn",
+                "year": "2016",
+                "journal-title": "Clim. Dyn."
+              },
+              {
+                "issue": "2",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0105",
+                "doi-asserted-by": "crossref",
+                "first-page": "365",
+                "DOI": "10.1175/JAMC-D-18-0136.1",
+                "article-title": "Observed rainfall trends over Singapore and the Maritime Continent from the perspective of regional-scale weather regimes",
+                "volume": "58",
+                "author": "Hassim",
+                "year": "2019",
+                "journal-title": "J. Appl. Meteorol. Climatol."
+              },
+              {
+                "key": "10.1016/j.scitotenv.2020.137664_bb0110",
+                "author": "Hennermann"
+              },
+              {
+                "issue": "11",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0115",
+                "doi-asserted-by": "crossref",
+                "first-page": "1935",
+                "DOI": "10.1007/s00484-017-1383-4",
+                "article-title": "Characterizing prolonged heat effects on mortality in a sub-tropical high-density city, Hong Kong",
+                "volume": "61",
+                "author": "Ho",
+                "year": "2017",
+                "journal-title": "Int. J. Biometeorol."
+              },
+              {
+                "issue": "5",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0120",
+                "doi-asserted-by": "crossref",
+                "first-page": "3097",
+                "DOI": "10.5194/acp-19-3097-2019",
+                "article-title": "From ERA-Interim to ERA5: the considerable impact of ECMWF’s next-generation reanalysis on Lagrangian transport simulations",
+                "volume": "19",
+                "author": "Hoffmann",
+                "year": "2019",
+                "journal-title": "Atmos. Chem. Phys."
+              },
+              {
+                "issue": "13",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0125",
+                "doi-asserted-by": "crossref",
+                "first-page": "3786",
+                "DOI": "10.1175/2009JCLI2864.1",
+                "article-title": "The extreme cold anomaly over Southeast Asia in February 2008: roles of ISO and ENSO",
+                "volume": "22",
+                "author": "Hong",
+                "year": "2009",
+                "journal-title": "J. Clim."
+              },
+              {
+                "issue": "0",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0130",
+                "doi-asserted-by": "crossref",
+                "first-page": "41",
+                "DOI": "10.1016/j.envint.2018.08.058",
+                "article-title": "Mortality burden attributable to heatwaves in Thailand: a systematic assessment incorporating evidence-based lag structure",
+                "volume": "121",
+                "author": "Huang",
+                "year": "2018",
+                "journal-title": "Environ. Int."
+              },
+              {
+                "issue": "0",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0135",
+                "doi-asserted-by": "crossref",
+                "first-page": "160",
+                "DOI": "10.1016/j.gloplacha.2018.02.014",
+                "article-title": "Projections of rising heat stress over the western Maritime Continent from dynamically downscaled climate simulations",
+                "volume": "165",
+                "author": "Im",
+                "year": "2018",
+                "journal-title": "Glob. Planet. Chang."
+              },
+              {
+                "key": "10.1016/j.scitotenv.2020.137664_bb0140",
+                "series-title": "Climate Change 2007: The Physical Science Basis. Working Group I Contribution to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change",
+                "author": "IPCC",
+                "year": "2007"
+              },
+              {
+                "issue": "1",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0145",
+                "doi-asserted-by": "crossref",
+                "first-page": "43",
+                "DOI": "10.1038/s41558-017-0036-2",
+                "article-title": "Elevated increases in human-perceived temperature under climate warming",
+                "volume": "80",
+                "author": "Li",
+                "year": "2018",
+                "journal-title": "Nat. Clim. Chang."
+              },
+              {
+                "key": "10.1016/j.scitotenv.2020.137664_bb0150",
+                "doi-asserted-by": "crossref",
+                "first-page": "734",
+                "DOI": "10.1016/j.energy.2018.05.192",
+                "article-title": "Linking residential electricity consumption and outdoor climate in a tropical city",
+                "volume": "157",
+                "author": "Li",
+                "year": "2018",
+                "journal-title": "Energy"
+              },
+              {
+                "issue": "11",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0155",
+                "doi-asserted-by": "crossref",
+                "first-page": "e856",
+                "DOI": "10.1002/asl.856",
+                "article-title": "Impacts of El Niño–Southern Oscillation on heat waves in the Indochina peninsula",
+                "volume": "19",
+                "author": "Lin",
+                "year": "2018",
+                "journal-title": "Atmos. Sci. Lett."
+              },
+              {
+                "issue": "0",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0160",
+                "doi-asserted-by": "crossref",
+                "first-page": "2707",
+                "DOI": "10.1007/s00382-017-4038-6",
+                "article-title": "Synoptic characteristics, atmospheric controls, and long-term changes of heat waves over the Indochina peninsula",
+                "volume": "51",
+                "author": "Luo",
+                "year": "2018",
+                "journal-title": "Clim. Dyn."
+              },
+              {
+                "issue": "16",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0165",
+                "doi-asserted-by": "crossref",
+                "first-page": "9423",
+                "DOI": "10.1029/2019JD031155",
+                "article-title": "Does ERA-5 outperform other reanalysis products for hydrologic applications in India?",
+                "volume": "124",
+                "author": "Mahto",
+                "year": "2019",
+                "journal-title": "J. Geophys. Res.: Atmos."
+              },
+              {
+                "issue": "3",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0170",
+                "doi-asserted-by": "crossref",
+                "first-page": "245",
+                "DOI": "10.2307/1907187",
+                "article-title": "Nonparametric tests against trend",
+                "volume": "130",
+                "author": "Mann",
+                "year": "1945",
+                "journal-title": "Econometrica"
+              },
+              {
+                "issue": "3",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0175",
+                "doi-asserted-by": "crossref",
+                "first-page": "269",
+                "DOI": "10.1002/joc.610",
+                "article-title": "Trends in extreme daily rainfall and temperature in Southeast Asia and the South Pacific: 1961–1998",
+                "volume": "21",
+                "author": "Manton",
+                "year": "2001",
+                "journal-title": "Int. J. Climatol."
+              },
+              {
+                "issue": "7",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0180",
+                "doi-asserted-by": "crossref",
+                "first-page": "501",
+                "DOI": "10.1038/nclimate3322",
+                "article-title": "Global risk of deadly heat",
+                "volume": "70",
+                "author": "Mora",
+                "year": "2017",
+                "journal-title": "Nat. Clim. Chang."
+              },
+              {
+                "issue": "10",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0185",
+                "doi-asserted-by": "crossref",
+                "first-page": "2653",
+                "DOI": "10.1175/JAMC-D-17-0035.1",
+                "article-title": "Defining and predicting heat waves in Bangladesh",
+                "volume": "56",
+                "author": "Nissan",
+                "year": "2017",
+                "journal-title": "J. Appl. Meteorol. Climatol."
+              },
+              {
+                "key": "10.1016/j.scitotenv.2020.137664_bb0190",
+                "author": "NWS"
+              },
+              {
+                "issue": "13",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0195",
+                "doi-asserted-by": "crossref",
+                "first-page": "4500",
+                "DOI": "10.1175/JCLI-D-12-00383.1",
+                "article-title": "On the measurement of heat waves",
+                "volume": "26",
+                "author": "Perkins",
+                "year": "2013",
+                "journal-title": "J. Clim."
+              },
+              {
+                "issue": "20",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0200",
+                "doi-asserted-by": "crossref",
+                "first-page": "L20714",
+                "DOI": "10.1029/2012GL053361",
+                "article-title": "Increasing frequency, intensity and duration of observed global heatwaves and warm spells",
+                "volume": "39",
+                "author": "Perkins",
+                "year": "2012",
+                "journal-title": "Geophys. Res. Lett."
+              },
+              {
+                "issue": "1",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0205",
+                "doi-asserted-by": "crossref",
+                "first-page": "12256",
+                "DOI": "10.1038/s41598-017-12520-2",
+                "article-title": "Changes in regional heatwave characteristics as a function of increasing global temperature",
+                "volume": "70",
+                "author": "Perkins-Kirkpatrick",
+                "year": "2017",
+                "journal-title": "Sci. Rep."
+              },
+              {
+                "issue": "21",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0210",
+                "doi-asserted-by": "crossref",
+                "first-page": "210",
+                "DOI": "10.1029/2004EO210004",
+                "article-title": "Assessing “global warming” with surface heat content",
+                "volume": "85",
+                "author": "Pielke",
+                "year": "2004",
+                "journal-title": "Eos, Transactions of American Geophysical Union"
+              },
+              {
+                "issue": "24",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0215",
+                "first-page": "1220",
+                "article-title": "Spatiotemporal patterns and synoptics of extreme wet-bulb temperature in the contiguous United States",
+                "author": "Raymond",
+                "year": "2017",
+                "journal-title": "J. Geophys. Res.: Atmos."
+              },
+              {
+                "issue": "1",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0220",
+                "doi-asserted-by": "crossref",
+                "first-page": "7477",
+                "DOI": "10.1038/s41598-017-07536-7",
+                "article-title": "Humid heat waves at different warming levels",
+                "volume": "70",
+                "author": "Russo",
+                "year": "2017",
+                "journal-title": "Sci. Rep."
+              },
+              {
+                "key": "10.1016/j.scitotenv.2020.137664_bb0225",
+                "series-title": "NCEP Climate Forecast System Reanalysis (CFSR) Selected Hourly Time-Series Products, January 1979 to December 2010",
+                "author": "Saha",
+                "year": "2010"
+              },
+              {
+                "issue": "0",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0230",
+                "doi-asserted-by": "crossref",
+                "first-page": "360",
+                "DOI": "10.1038/43854",
+                "article-title": "A dipole mode in the tropical Indian Ocean",
+                "volume": "401",
+                "author": "Saji",
+                "year": "1999",
+                "journal-title": "Nature"
+              },
+              {
+                "issue": "2",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0235",
+                "doi-asserted-by": "crossref",
+                "first-page": "128",
+                "DOI": "10.1038/nclimate2864",
+                "article-title": "The worst heat waves to come",
+                "volume": "60",
+                "author": "Schär",
+                "year": "2016",
+                "journal-title": "Nat. Clim. Chang."
+              },
+              {
+                "issue": "9",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0240",
+                "doi-asserted-by": "crossref",
+                "first-page": "2621",
+                "DOI": "10.1175/JAMC-D-16-0393.1",
+                "article-title": "Recent changes in U.S. regional heat wave characteristics in observations and reanalyses",
+                "volume": "56",
+                "author": "Schoof",
+                "year": "2017",
+                "journal-title": "J. Appl. Meteorol. Climatol."
+              },
+              {
+                "issue": "324",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0245",
+                "doi-asserted-by": "crossref",
+                "first-page": "1379",
+                "DOI": "10.1080/01621459.1968.10480934",
+                "article-title": "Estimates of the regression coefficient based on Kendall’s tau",
+                "volume": "63",
+                "author": "Sen",
+                "year": "1968",
+                "journal-title": "J. Am. Stat. Assoc."
+              },
+              {
+                "issue": "21",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0250",
+                "doi-asserted-by": "crossref",
+                "first-page": "11808",
+                "DOI": "10.1029/2018JD028969",
+                "article-title": "How important is humidity in heat stress?",
+                "volume": "123",
+                "author": "Sherwood",
+                "year": "2018",
+                "journal-title": "J. Geophys. Res.: Atmos."
+              },
+              {
+                "issue": "21",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0255",
+                "doi-asserted-by": "crossref",
+                "first-page": "9552",
+                "DOI": "10.1073/pnas.0913352107",
+                "article-title": "An adaptability limit to climate change due to heat stress",
+                "volume": "107",
+                "author": "Sherwood",
+                "year": "2010",
+                "journal-title": "Proc. Natl. Acad. Sci."
+              },
+              {
+                "issue": "0",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0260",
+                "doi-asserted-by": "crossref",
+                "first-page": "696",
+                "DOI": "10.1002/joc.5032",
+                "article-title": "Characteristics of precipitation extremes in Malaysia associated with El Niño and La Niña events",
+                "volume": "37",
+                "author": "Tangang",
+                "year": "2017",
+                "journal-title": "Int. J. Climatol."
+              },
+              {
+                "issue": "14",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0265",
+                "doi-asserted-by": "crossref",
+                "first-page": "L14S07",
+                "DOI": "10.1029/2008GL033429",
+                "article-title": "On the roles of the northeast cold surge, the Borneo vortex, the Madden-Julian Oscillation, and the Indian Ocean Dipole during the extreme 2006/2007 flood in southern Peninsular Malaysia",
+                "volume": "35",
+                "author": "Tangang",
+                "year": "2008",
+                "journal-title": "Geophys. Res. Lett."
+              },
+              {
+                "issue": "0",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0270",
+                "first-page": "1",
+                "article-title": "Evaluation of the ERA5 reanalysis as a potential reference dataset for hydrological modeling over North-America",
+                "volume": "2019",
+                "author": "Tarek",
+                "year": "2019",
+                "journal-title": "Hydrol. Earth Syst. Sci. Discuss."
+              },
+              {
+                "key": "10.1016/j.scitotenv.2020.137664_bb0275",
+                "doi-asserted-by": "crossref",
+                "first-page": "15531",
+                "DOI": "10.1038/ncomms15531",
+                "article-title": "Extreme temperatures in Southeast Asia caused by El Niño and worsened by global warming",
+                "volume": "8",
+                "author": "Thirumalai",
+                "year": "2017",
+                "journal-title": "Nat. Commun."
+              },
+              {
+                "issue": "14",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0280",
+                "doi-asserted-by": "crossref",
+                "first-page": "5151",
+                "DOI": "10.1175/JCLI-D-16-0575.1",
+                "article-title": "SA-OBS: a daily gridded surface temperature and precipitation dataset for Southeast Asia",
+                "volume": "30",
+                "author": "Van den Besselaar",
+                "year": "2017",
+                "journal-title": "J. Clim."
+              },
+              {
+                "issue": "5",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0285",
+                "doi-asserted-by": "crossref",
+                "first-page": "1905",
+                "DOI": "10.1175/JCLI-D-14-00531.1",
+                "article-title": "Significant influences of global mean temperature and ENSO on extreme rainfall in Southeast Asia",
+                "volume": "28",
+                "author": "Villafuerte",
+                "year": "2015",
+                "journal-title": "J. Clim."
+              },
+              {
+                "issue": "12",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0290",
+                "doi-asserted-by": "crossref",
+                "first-page": "S81",
+                "DOI": "10.1175/BAMS-D-16-0145.1",
+                "article-title": "The deadly combination of heat and humidity in India and Pakistan in summer 2015",
+                "volume": "97",
+                "author": "Wehner",
+                "year": "2016",
+                "journal-title": "Bull. Am. Meteorol. Soc."
+              },
+              {
+                "issue": "2",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0295",
+                "doi-asserted-by": "crossref",
+                "first-page": "161",
+                "DOI": "10.1002/joc.2257",
+                "article-title": "Exceedance of heat index thresholds for 15 regions under a warming climate using the wet-bulb globe temperature",
+                "volume": "32",
+                "author": "Willett",
+                "year": "2012",
+                "journal-title": "Int. J. Climatol."
+              },
+              {
+                "key": "10.1016/j.scitotenv.2020.137664_bb0300",
+                "doi-asserted-by": "crossref",
+                "first-page": "811",
+                "DOI": "10.1016/j.jclepro.2017.10.069",
+                "article-title": "Assessment of the economic impacts of heat waves: a case study of Nanjing, China",
+                "volume": "171",
+                "author": "Xia",
+                "year": "2018",
+                "journal-title": "J. Clean. Prod."
+              },
+              {
+                "issue": "0",
+                "key": "10.1016/j.scitotenv.2020.137664_bb0305",
+                "doi-asserted-by": "crossref",
+                "first-page": "193",
+                "DOI": "10.1016/j.envint.2016.02.007",
+                "article-title": "Impact of heatwave on mortality under different heatwave definitions: a systematic review and meta-analysis",
+                "volume": "89",
+                "author": "Xu",
+                "year": "2016",
+                "journal-title": "Environ. Int."
+              }
+            ],
+            "container-title": [
+              "Science of The Total Environment"
+            ],
+            "language": "en",
+            "link": [
+              {
+                "URL": "https://api.elsevier.com/content/article/PII:S004896972031175X?httpAccept=text/xml",
+                "content-type": "text/xml",
+                "content-version": "vor",
+                "intended-application": "text-mining"
+              },
+              {
+                "URL": "https://api.elsevier.com/content/article/PII:S004896972031175X?httpAccept=text/plain",
+                "content-type": "text/plain",
+                "content-version": "vor",
+                "intended-application": "text-mining"
+              }
+            ],
+            "deposited": {
+              "date-parts": [
+                [
+                  2025,
+                  9,
+                  24
+                ]
+              ],
+              "date-time": "2025-09-24T10:08:36Z",
+              "timestamp": 1758708516000
+            },
+            "score": 29.899357,
+            "resource": {
+              "primary": {
+                "URL": "https://linkinghub.elsevier.com/retrieve/pii/S004896972031175X"
+              }
+            },
+            "issued": {
+              "date-parts": [
+                [
+                  2020,
+                  6
+                ]
+              ]
+            },
+            "references-count": 61,
+            "alternative-id": [
+              "S004896972031175X"
+            ],
+            "URL": "https://doi.org/10.1016/j.scitotenv.2020.137664",
+            "ISSN": [
+              "0048-9697"
+            ],
+            "issn-type": [
+              {
+                "value": "0048-9697",
+                "type": "print"
+              }
+            ],
+            "published": {
+              "date-parts": [
+                [
+                  2020,
+                  6
+                ]
+              ]
+            },
+            "assertion": [
+              {
+                "value": "Elsevier",
+                "name": "publisher",
+                "label": "This article is maintained by"
+              },
+              {
+                "value": "Heat wave trends in Southeast Asia during 1979–2018: The impact of humidity",
+                "name": "articletitle",
+                "label": "Article Title"
+              },
+              {
+                "value": "Science of The Total Environment",
+                "name": "journaltitle",
+                "label": "Journal Title"
+              },
+              {
+                "value": "https://doi.org/10.1016/j.scitotenv.2020.137664",
+                "name": "articlelink",
+                "label": "CrossRef DOI link to publisher maintained version"
+              },
+              {
+                "value": "article",
+                "name": "content_type",
+                "label": "Content Type"
+              },
+              {
+                "value": "© 2020 Elsevier B.V. All rights reserved.",
+                "name": "copyright",
+                "label": "Copyright"
+              }
+            ],
+            "article-number": "137664"
+          },
+          {
+            "indexed": {
+              "date-parts": [
+                [
+                  2026,
+                  11,
+                  13
+                ]
+              ],
+              "date-time": "2026-11-13T09:53:22Z",
+              "timestamp": 1794563602097,
+              "version": "4.9.1"
+            },
+            "reference-count": 0,
+            "publisher": "ISEAS Publishing",
+            "isbn-type": [
+              {
+                "value": "9789814414388",
+                "type": "electronic"
+              }
+            ],
+            "content-domain": {
+              "domain": [],
+              "crossmark-restriction": false
+            },
+            "published-print": {
+              "date-parts": [
+                [
+                  1973,
+                  12,
+                  31
+                ]
+              ]
+            },
+            "DOI": "10.1355/9789814414388-003",
+            "type": "book-chapter",
+            "created": {
+              "date-parts": [
+                [
+                  2018,
+                  3,
+                  20
+                ]
+              ],
+              "date-time": "2018-03-20T18:16:46Z",
+              "timestamp": 1521569806000
+            },
+            "page": "3-15",
+            "source": "Crossref",
+            "is-referenced-by-count": 1,
+            "title": [
+              "ECONOMIC TRENDS IN SOUTHEAST ASIA"
+            ],
+            "prefix": "10.1355",
+            "member": "112",
+            "container-title": [
+              "Economic and Political Trends in Southeast Asia"
+            ],
+            "link": [
+              {
+                "URL": "https://www.degruyter.com/view/book/9789814414388/10.1355/9789814414388-003.xml",
+                "content-type": "text/html",
+                "content-version": "vor",
+                "intended-application": "text-mining"
+              },
+              {
+                "URL": "https://www.degruyter.com/document/doi/10.1355/9789814414388-003/pdf",
+                "content-type": "unspecified",
+                "content-version": "vor",
+                "intended-application": "similarity-checking"
+              }
+            ],
+            "deposited": {
+              "date-parts": [
+                [
+                  2021,
+                  4,
+                  19
+                ]
+              ],
+              "date-time": "2021-04-19T12:00:22Z",
+              "timestamp": 1618833622000
+            },
+            "score": 29.489334,
+            "resource": {
+              "primary": {
+                "URL": "https://www.degruyter.com/document/doi/10.1355/9789814414388-003/html"
+              }
+            },
+            "issued": {
+              "date-parts": [
+                [
+                  1973,
+                  12,
+                  31
+                ]
+              ]
+            },
+            "ISBN": [
+              "9789814414388"
+            ],
+            "references-count": 0,
+            "URL": "https://doi.org/10.1355/9789814414388-003",
+            "relation": {
+              "is-part-of": [
+                {
+                  "id-type": "doi",
+                  "id": "https://doi.org/10.1355/9789814414388",
+                  "asserted-by": "object"
+                }
+              ]
+            },
+            "published": {
+              "date-parts": [
+                [
+                  1973,
+                  12,
+                  31
+                ]
+              ]
+            }
+          }
+        ],
+        "items-per-page": 3,
+        "query": {
+          "start-index": 0,
+          "search-terms": null
+        }
+      }
+    }
+  },
+  "openalex": {
+    "status": 200,
+    "response": {
+      "meta": {
+        "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+        "count": 4958,
+        "db_response_time_ms": 473,
+        "page": 1,
+        "per_page": 3,
+        "groups_count": null,
+        "x_query": {
+          "oql": "get works with (Heat Wave Trends in Southeast Asia: Comparison of Results From Observation \"and\" Reanalysis Data) in the title, abstract, or full text",
+          "x_new_oql": "get works with (Heat Wave Trends in Southeast Asia: Comparison of Results From Observation \"and\" Reanalysis Data) in the title, abstract, or full text",
+          "oqo": {
+            "get_rows": "works",
+            "filter_rows": [
+              {
+                "column_id": "fulltext.search",
+                "value": "Heat Wave Trends in Southeast Asia: Comparison of Results From Observation and Reanalysis Data",
+                "operator": "has"
+              }
+            ]
+          },
+          "url": "/works?filter=fulltext.search:Heat Wave Trends in Southeast Asia: Comparison of Results From Observation and Reanalysis Data&per_page=3",
+          "order": "best matches first",
+          "order_default": true
+        },
+        "cost_usd": 0.001
+      },
+      "results": [
+        {
+          "id": "https://openalex.org/W4210641307",
+          "doi": "https://doi.org/10.1029/2021gl097151",
+          "title": "Heat Wave Trends in Southeast Asia: Comparison of Results From Observation and Reanalysis Data",
+          "display_name": "Heat Wave Trends in Southeast Asia: Comparison of Results From Observation and Reanalysis Data",
+          "alternate_titles": [],
+          "relevance_score": 437.05978,
+          "publication_year": 2022,
+          "publication_date": "2022-02-14",
+          "publication_date_precision": "day",
+          "ids": {
+            "openalex": "https://openalex.org/W4210641307",
+            "doi": "https://doi.org/10.1029/2021gl097151"
+          },
+          "language": "en",
+          "primary_location": {
+            "id": "doi:10.1029/2021gl097151",
+            "doi": "https://doi.org/10.1029/2021gl097151",
+            "is_oa": false,
+            "landing_page_url": "https://doi.org/10.1029/2021gl097151",
+            "pdf_url": null,
+            "source": {
+              "id": "https://openalex.org/S36624081",
+              "display_name": "Geophysical Research Letters",
+              "issn_l": "0094-8276",
+              "issn": [
+                "0094-8276",
+                "1944-8007"
+              ],
+              "is_oa": false,
+              "is_in_doaj": true,
+              "is_core": true,
+              "is_suspected_hijacked": false,
+              "listed_in": [
+                "anvur-scientific",
+                "cwts-core",
+                "doaj",
+                "dongbi-a",
+                "jufo-3",
+                "ki-jl-1",
+                "norway-2",
+                "oarl",
+                "poland-140",
+                "russia-white-list-1",
+                "vabb-shw"
+              ],
+              "host_organization": "https://openalex.org/P4310315809",
+              "host_organization_name": "American Geophysical Union",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310315809"
+              ],
+              "host_organization_lineage_names": [
+                "American Geophysical Union"
+              ],
+              "type": "journal"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Geophysical Research Letters",
+            "raw_type": "journal-article"
+          },
+          "parent_works": [],
+          "lineage": [
+            "https://openalex.org/W4210641307"
+          ],
+          "child_works_count": 0,
+          "pull_notice_works": [],
+          "type": "article",
+          "is_traditional": true,
+          "indexed_in": [
+            "crossref"
+          ],
+          "open_access": {
+            "is_oa": false,
+            "oa_status": "closed",
+            "oa_url": null,
+            "any_repository_has_fulltext": false
+          },
+          "authorships": [
+            {
+              "author_position": "first",
+              "author": {
+                "id": "https://openalex.org/A5069236689",
+                "display_name": "Xian‐Xiang Li",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0002-8688-6206",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0002-8688-6206"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I157773358",
+                  "display_name": "Sun Yat-sen University",
+                  "ror": "https://ror.org/0064kty71",
+                  "country_code": "CN",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I157773358"
+                  ]
+                },
+                {
+                  "id": "https://openalex.org/I4391012567",
+                  "display_name": "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai)",
+                  "ror": "https://ror.org/03swgqh13",
+                  "country_code": "CN",
+                  "type": "facility",
+                  "lineage": [
+                    "https://openalex.org/I4391012567"
+                  ]
+                }
+              ],
+              "countries": [
+                "CN"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "Xian‐Xiang Li",
+              "raw_affiliation_strings": [
+                "Key Laboratory of Tropical Atmosphere-Ocean System, Ministry of Education, Zhuhai, China",
+                "School of Atmospheric Sciences, Sun Yat-sen University, Zhuhai, China",
+                "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai), Zhuhai, China"
+              ],
+              "raw_orcid": "https://orcid.org/0000-0002-8688-6206",
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Key Laboratory of Tropical Atmosphere-Ocean System, Ministry of Education, Zhuhai, China",
+                  "institution_ids": []
+                },
+                {
+                  "raw_affiliation_string": "School of Atmospheric Sciences, Sun Yat-sen University, Zhuhai, China",
+                  "institution_ids": [
+                    "https://openalex.org/I157773358"
+                  ]
+                },
+                {
+                  "raw_affiliation_string": "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai), Zhuhai, China",
+                  "institution_ids": [
+                    "https://openalex.org/I4391012567"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "middle",
+              "author": {
+                "id": "https://openalex.org/A5059652487",
+                "display_name": "Chao Yuan",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0001-5404-5050",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0001-5404-5050",
+                  "https://orcid.org/0000-0002-4124-9895"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I165932596",
+                  "display_name": "National University of Singapore",
+                  "ror": "https://ror.org/01tgyzw49",
+                  "country_code": "SG",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I165932596"
+                  ]
+                }
+              ],
+              "countries": [
+                "SG"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "Chao Yuan",
+              "raw_affiliation_strings": [
+                "School of Design and Environment, National University of Singapore, Singapore, Singapore"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "School of Design and Environment, National University of Singapore, Singapore, Singapore",
+                  "institution_ids": [
+                    "https://openalex.org/I165932596"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "last",
+              "author": {
+                "id": "https://openalex.org/A5012777989",
+                "display_name": "Jian Hang",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0002-9881-5077",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0002-9881-5077"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I157773358",
+                  "display_name": "Sun Yat-sen University",
+                  "ror": "https://ror.org/0064kty71",
+                  "country_code": "CN",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I157773358"
+                  ]
+                },
+                {
+                  "id": "https://openalex.org/I4391012567",
+                  "display_name": "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai)",
+                  "ror": "https://ror.org/03swgqh13",
+                  "country_code": "CN",
+                  "type": "facility",
+                  "lineage": [
+                    "https://openalex.org/I4391012567"
+                  ]
+                }
+              ],
+              "countries": [
+                "CN"
+              ],
+              "is_corresponding": true,
+              "contributor_roles": [],
+              "raw_author_name": "Jian Hang",
+              "raw_affiliation_strings": [
+                "Key Laboratory of Tropical Atmosphere-Ocean System, Ministry of Education, Zhuhai, China",
+                "School of Atmospheric Sciences, Sun Yat-sen University, Zhuhai, China",
+                "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai), Zhuhai, China"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Key Laboratory of Tropical Atmosphere-Ocean System, Ministry of Education, Zhuhai, China",
+                  "institution_ids": []
+                },
+                {
+                  "raw_affiliation_string": "School of Atmospheric Sciences, Sun Yat-sen University, Zhuhai, China",
+                  "institution_ids": [
+                    "https://openalex.org/I157773358"
+                  ]
+                },
+                {
+                  "raw_affiliation_string": "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai), Zhuhai, China",
+                  "institution_ids": [
+                    "https://openalex.org/I4391012567"
+                  ]
+                }
+              ]
+            }
+          ],
+          "institutions": [],
+          "countries_distinct_count": 2,
+          "institutions_distinct_count": 3,
+          "corresponding_author_ids": [
+            "https://openalex.org/A5012777989"
+          ],
+          "corresponding_institution_ids": [
+            "https://openalex.org/I157773358",
+            "https://openalex.org/I4391012567"
+          ],
+          "apc_list": {
+            "value": 2700,
+            "currency": "USD",
+            "value_usd": 2700
+          },
+          "apc_paid": null,
+          "fwci": 2.941,
+          "is_authors_truncated": false,
+          "has_fulltext": false,
+          "cited_by_count": 56,
+          "reviewed_by_count": 0,
+          "citation_normalized_percentile": {
+            "value": 0.92675198,
+            "is_in_top_1_percent": false,
+            "is_in_top_10_percent": true
+          },
+          "cited_by_percentile_year": {
+            "min": 96,
+            "max": 97
+          },
+          "biblio": {
+            "volume": "49",
+            "issue": "4",
+            "first_page": "e2021GL097151",
+            "last_page": null
+          },
+          "is_retracted": false,
+          "is_pulled": false,
+          "has_ai_disclosure": false,
+          "ai_disclosure": null,
+          "is_paratext": false,
+          "is_xpac": false,
+          "primary_topic": {
+            "id": "https://openalex.org/T10029",
+            "display_name": "Climate variability and models",
+            "score": 0.9961000084877014,
+            "subfield": {
+              "id": "https://openalex.org/subfields/2306",
+              "display_name": "Global and Planetary Change"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/23",
+              "display_name": "Environmental Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          "topics": [
+            {
+              "id": "https://openalex.org/T10029",
+              "display_name": "Climate variability and models",
+              "score": 0.9961000084877014,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T11186",
+              "display_name": "Hydrology and Drought Analysis",
+              "score": 0.0012000000569969416,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T13530",
+              "display_name": "Climate Change and Environmental Impact",
+              "score": 0.0008999999845400453,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            }
+          ],
+          "keywords": [
+            {
+              "id": "https://openalex.org/keywords/heat-waves",
+              "display_name": "heat waves",
+              "score": 0.9729999899864197
+            },
+            {
+              "id": "https://openalex.org/keywords/southeast-asia",
+              "display_name": "Southeast Asia",
+              "score": 0.8939999938011169
+            },
+            {
+              "id": "https://openalex.org/keywords/heatwave-trends",
+              "display_name": "heatwave trends",
+              "score": 0.859000027179718
+            },
+            {
+              "id": "https://openalex.org/keywords/minimum-temperature",
+              "display_name": "minimum temperature",
+              "score": 0.6759999990463257
+            },
+            {
+              "id": "https://openalex.org/keywords/maximum-temperature",
+              "display_name": "maximum temperature",
+              "score": 0.9480000138282776
+            },
+            {
+              "id": "https://openalex.org/keywords/nighttime-warming",
+              "display_name": "nighttime warming",
+              "score": 0.48899999260902405
+            },
+            {
+              "id": "https://openalex.org/keywords/heatwave-duration",
+              "display_name": "heatwave duration",
+              "score": 0.8489999771118164
+            },
+            {
+              "id": "https://openalex.org/keywords/heatwave-intensity",
+              "display_name": "heatwave intensity",
+              "score": 0.7760000228881836
+            },
+            {
+              "id": "https://openalex.org/keywords/era5-reanalysis",
+              "display_name": "ERA5 reanalysis",
+              "score": 0.8119999766349792
+            },
+            {
+              "id": "https://openalex.org/keywords/reanalysis-evaluation",
+              "display_name": "reanalysis evaluation",
+              "score": 0.7039999961853027
+            },
+            {
+              "id": "https://openalex.org/keywords/observational-data",
+              "display_name": "observational data",
+              "score": 0.6069999933242798
+            },
+            {
+              "id": "https://openalex.org/keywords/climate-change",
+              "display_name": "climate change",
+              "score": 0.5120000243186951
+            }
+          ],
+          "concepts": [
+            {
+              "id": "https://openalex.org/C49204034",
+              "wikidata": "https://www.wikidata.org/wiki/Q52139",
+              "display_name": "Climatology",
+              "level": 1,
+              "score": 0.6504321098327637
+            },
+            {
+              "id": "https://openalex.org/C2993220731",
+              "wikidata": "https://www.wikidata.org/wiki/Q215864",
+              "display_name": "Heat wave",
+              "level": 3,
+              "score": 0.6450559496879578
+            },
+            {
+              "id": "https://openalex.org/C39432304",
+              "wikidata": "https://www.wikidata.org/wiki/Q188847",
+              "display_name": "Environmental science",
+              "level": 0,
+              "score": 0.5790069103240967
+            },
+            {
+              "id": "https://openalex.org/C23131810",
+              "wikidata": "https://www.wikidata.org/wiki/Q818574",
+              "display_name": "Observational study",
+              "level": 2,
+              "score": 0.5524083375930786
+            },
+            {
+              "id": "https://openalex.org/C3019398675",
+              "wikidata": "https://www.wikidata.org/wiki/Q11708",
+              "display_name": "Southeast asia",
+              "level": 2,
+              "score": 0.4961176812648773
+            },
+            {
+              "id": "https://openalex.org/C134097258",
+              "wikidata": "https://www.wikidata.org/wiki/Q1507383",
+              "display_name": "Sea surface temperature",
+              "level": 2,
+              "score": 0.4909668266773224
+            },
+            {
+              "id": "https://openalex.org/C126691448",
+              "wikidata": "https://www.wikidata.org/wiki/Q2028919",
+              "display_name": "Magnitude (astronomy)",
+              "level": 2,
+              "score": 0.49059000611305237
+            },
+            {
+              "id": "https://openalex.org/C58489278",
+              "wikidata": "https://www.wikidata.org/wiki/Q1172284",
+              "display_name": "Data set",
+              "level": 2,
+              "score": 0.4441468119621277
+            },
+            {
+              "id": "https://openalex.org/C127313418",
+              "wikidata": "https://www.wikidata.org/wiki/Q1069",
+              "display_name": "Geology",
+              "level": 0,
+              "score": 0.21592417359352112
+            },
+            {
+              "id": "https://openalex.org/C132651083",
+              "wikidata": "https://www.wikidata.org/wiki/Q7942",
+              "display_name": "Climate change",
+              "level": 2,
+              "score": 0.16614556312561035
+            },
+            {
+              "id": "https://openalex.org/C95457728",
+              "wikidata": "https://www.wikidata.org/wiki/Q309",
+              "display_name": "History",
+              "level": 0,
+              "score": 0.15820267796516418
+            },
+            {
+              "id": "https://openalex.org/C111368507",
+              "wikidata": "https://www.wikidata.org/wiki/Q43518",
+              "display_name": "Oceanography",
+              "level": 1,
+              "score": 0.1504884660243988
+            },
+            {
+              "id": "https://openalex.org/C105795698",
+              "wikidata": "https://www.wikidata.org/wiki/Q12483",
+              "display_name": "Statistics",
+              "level": 1,
+              "score": 0.12318593263626099
+            },
+            {
+              "id": "https://openalex.org/C33923547",
+              "wikidata": "https://www.wikidata.org/wiki/Q395",
+              "display_name": "Mathematics",
+              "level": 0,
+              "score": 0.08390909433364868
+            },
+            {
+              "id": "https://openalex.org/C121332964",
+              "wikidata": "https://www.wikidata.org/wiki/Q413",
+              "display_name": "Physics",
+              "level": 0,
+              "score": 0.07995694875717163
+            },
+            {
+              "id": "https://openalex.org/C195244886",
+              "wikidata": "https://www.wikidata.org/wiki/Q41493",
+              "display_name": "Ancient history",
+              "level": 1,
+              "score": 0.0
+            },
+            {
+              "id": "https://openalex.org/C1276947",
+              "wikidata": "https://www.wikidata.org/wiki/Q333",
+              "display_name": "Astronomy",
+              "level": 1,
+              "score": 0.0
+            }
+          ],
+          "mesh": [],
+          "locations_count": 1,
+          "locations": [
+            {
+              "id": "doi:10.1029/2021gl097151",
+              "doi": "https://doi.org/10.1029/2021gl097151",
+              "is_oa": false,
+              "landing_page_url": "https://doi.org/10.1029/2021gl097151",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S36624081",
+                "display_name": "Geophysical Research Letters",
+                "issn_l": "0094-8276",
+                "issn": [
+                  "0094-8276",
+                  "1944-8007"
+                ],
+                "is_oa": false,
+                "is_in_doaj": true,
+                "is_core": true,
+                "is_suspected_hijacked": false,
+                "listed_in": [
+                  "anvur-scientific",
+                  "cwts-core",
+                  "doaj",
+                  "dongbi-a",
+                  "jufo-3",
+                  "ki-jl-1",
+                  "norway-2",
+                  "oarl",
+                  "poland-140",
+                  "russia-white-list-1",
+                  "vabb-shw"
+                ],
+                "host_organization": "https://openalex.org/P4310315809",
+                "host_organization_name": "American Geophysical Union",
+                "host_organization_lineage": [
+                  "https://openalex.org/P4310315809"
+                ],
+                "host_organization_lineage_names": [
+                  "American Geophysical Union"
+                ],
+                "type": "journal"
+              },
+              "license": null,
+              "license_id": null,
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Geophysical Research Letters",
+              "raw_type": "journal-article"
+            }
+          ],
+          "best_oa_location": null,
+          "sustainable_development_goals": [
+            {
+              "score": 0.821399986743927,
+              "display_name": "Climate action",
+              "id": "https://metadata.un.org/sdg/13"
+            }
+          ],
+          "study_designs": [],
+          "awards": [],
+          "funders": [
+            {
+              "id": "https://openalex.org/F4320321160",
+              "display_name": "Sun Yat-sen University",
+              "ror": "https://ror.org/0064kty71"
+            }
+          ],
+          "has_content": {
+            "pdf": false,
+            "grobid_xml": false
+          },
+          "content_urls": null,
+          "referenced_works_count": 30,
+          "referenced_works": [
+            "https://openalex.org/W1533882250",
+            "https://openalex.org/W1959213299",
+            "https://openalex.org/W1971906282",
+            "https://openalex.org/W1972285425",
+            "https://openalex.org/W2018764772",
+            "https://openalex.org/W2049377387",
+            "https://openalex.org/W2086825875",
+            "https://openalex.org/W2094863145",
+            "https://openalex.org/W2135015323",
+            "https://openalex.org/W2167622596",
+            "https://openalex.org/W2261645655",
+            "https://openalex.org/W2318680928",
+            "https://openalex.org/W2604258022",
+            "https://openalex.org/W2610130478",
+            "https://openalex.org/W2736845296",
+            "https://openalex.org/W2740108775",
+            "https://openalex.org/W2741058285",
+            "https://openalex.org/W2763160961",
+            "https://openalex.org/W2791406550",
+            "https://openalex.org/W2791755148",
+            "https://openalex.org/W2792591325",
+            "https://openalex.org/W2795397383",
+            "https://openalex.org/W2795528341",
+            "https://openalex.org/W2807653498",
+            "https://openalex.org/W2902336780",
+            "https://openalex.org/W2918688350",
+            "https://openalex.org/W2953184019",
+            "https://openalex.org/W3012020662",
+            "https://openalex.org/W3086406126",
+            "https://openalex.org/W3177260572"
+          ],
+          "related_works": [
+            "https://openalex.org/W3012020662",
+            "https://openalex.org/W3177260572",
+            "https://openalex.org/W4410488227",
+            "https://openalex.org/W4387931812",
+            "https://openalex.org/W2759715372",
+            "https://openalex.org/W4410558749",
+            "https://openalex.org/W4406416926",
+            "https://openalex.org/W7135214343",
+            "https://openalex.org/W4392000220"
+          ],
+          "abstract_inverted_index": {
+            "Southeast": [
+              0
+            ],
+            "Asia": [
+              1
+            ],
+            "(SEA),": [
+              2
+            ],
+            "a": [
+              3,
+              67
+            ],
+            "region": [
+              4
+            ],
+            "climatologically": [
+              5
+            ],
+            "important": [
+              6
+            ],
+            "but": [
+              7,
+              108,
+              127
+            ],
+            "limited": [
+              8
+            ],
+            "by": [
+              9,
+              56,
+              63,
+              104,
+              111
+            ],
+            "data": [
+              10,
+              115
+            ],
+            "availability,": [
+              11
+            ],
+            "is": [
+              12
+            ],
+            "suffering": [
+              13
+            ],
+            "from": [
+              14
+            ],
+            "serious": [
+              15
+            ],
+            "scarceness": [
+              16
+            ],
+            "of": [
+              17,
+              34,
+              52,
+              69,
+              74,
+              83,
+              138
+            ],
+            "heat": [
+              18
+            ],
+            "wave": [
+              19
+            ],
+            "(HW)": [
+              20
+            ],
+            "research.": [
+              21
+            ],
+            "Using": [
+              22
+            ],
+            "the": [
+              23,
+              100,
+              136,
+              146
+            ],
+            "observational": [
+              24,
+              142
+            ],
+            "and": [
+              25,
+              42,
+              44,
+              81,
+              123
+            ],
+            "reanalysis": [
+              26
+            ],
+            "data,": [
+              27,
+              140
+            ],
+            "we": [
+              28
+            ],
+            "find": [
+              29
+            ],
+            "that": [
+              30
+            ],
+            "in": [
+              31,
+              90,
+              149
+            ],
+            "most": [
+              32
+            ],
+            "parts": [
+              33
+            ],
+            "SEA,": [
+              35
+            ],
+            "HWs": [
+              36
+            ],
+            "are": [
+              37,
+              59
+            ],
+            "becoming": [
+              38
+            ],
+            "more": [
+              39,
+              46,
+              91
+            ],
+            "frequent,": [
+              40
+            ],
+            "longer‐lasting,": [
+              41
+            ],
+            "stronger,": [
+              43
+            ],
+            "affect": [
+              45
+            ],
+            "land": [
+              47
+            ],
+            "areas.": [
+              48
+            ],
+            "The": [
+              49,
+              114
+            ],
+            "increasing": [
+              50
+            ],
+            "trends": [
+              51,
+              89,
+              102
+            ],
+            "HW": [
+              53,
+              77,
+              86,
+              101,
+              125,
+              147
+            ],
+            "characteristics": [
+              54
+            ],
+            "defined": [
+              55,
+              103
+            ],
+            "minimum": [
+              57,
+              106,
+              131
+            ],
+            "temperatures": [
+              58
+            ],
+            "larger": [
+              60
+            ],
+            "than": [
+              61,
+              93
+            ],
+            "those": [
+              62,
+              110
+            ],
+            "maximum": [
+              64,
+              112,
+              121
+            ],
+            "temperatures,": [
+              65,
+              107
+            ],
+            "alarming": [
+              66
+            ],
+            "situation": [
+              68
+            ],
+            "anomalously": [
+              70
+            ],
+            "warm": [
+              71
+            ],
+            "night.": [
+              72
+            ],
+            "Magnitude": [
+              73
+            ],
+            "yearly": [
+              75,
+              84
+            ],
+            "hottest": [
+              76
+            ],
+            "event": [
+              78
+            ],
+            "increases": [
+              79
+            ],
+            "faster,": [
+              80
+            ],
+            "duration": [
+              82
+            ],
+            "longest": [
+              85
+            ],
+            "shows": [
+              87
+            ],
+            "significant": [
+              88
+            ],
+            "areas": [
+              92
+            ],
+            "their": [
+              94
+            ],
+            "average": [
+              95
+            ],
+            "counterparts.": [
+              96
+            ],
+            "ERA5": [
+              97
+            ],
+            "reproduces": [
+              98
+            ],
+            "well": [
+              99
+            ],
+            "daily": [
+              105,
+              120,
+              130
+            ],
+            "underestimate": [
+              109
+            ],
+            "temperature.": [
+              113,
+              132
+            ],
+            "set": [
+              116
+            ],
+            "CHIRTS": [
+              117
+            ],
+            "improves": [
+              118
+            ],
+            "on": [
+              119,
+              129,
+              145
+            ],
+            "temperature": [
+              122
+            ],
+            "associated": [
+              124
+            ],
+            "trends,": [
+              126
+            ],
+            "deteriorates": [
+              128
+            ],
+            "This": [
+              133
+            ],
+            "study": [
+              134,
+              148
+            ],
+            "highlights": [
+              135
+            ],
+            "importance": [
+              137
+            ],
+            "high‐quality": [
+              139
+            ],
+            "either": [
+              141
+            ],
+            "or": [
+              143
+            ],
+            "reanalysis,": [
+              144
+            ],
+            "SEA.": [
+              150
+            ]
+          },
+          "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4210641307",
+          "counts_by_year": [
+            {
+              "year": 2026,
+              "cited_by_count": 13
+            },
+            {
+              "year": 2025,
+              "cited_by_count": 20
+            },
+            {
+              "year": 2024,
+              "cited_by_count": 12
+            },
+            {
+              "year": 2023,
+              "cited_by_count": 8
+            },
+            {
+              "year": 2022,
+              "cited_by_count": 3
+            }
+          ],
+          "updated_date": "2026-12-07T08:38:52.554165",
+          "created_date": "2022-02-08T00:00:00"
+        },
+        {
+          "id": "https://openalex.org/W2086825875",
+          "doi": "https://doi.org/10.1175/jcli-d-12-00383.1",
+          "title": "On the Measurement of Heat Waves",
+          "display_name": "On the Measurement of Heat Waves",
+          "alternate_titles": [],
+          "relevance_score": 49.35765,
+          "publication_year": 2013,
+          "publication_date": "2013-07-01",
+          "publication_date_precision": "day",
+          "ids": {
+            "openalex": "https://openalex.org/W2086825875",
+            "doi": "https://doi.org/10.1175/jcli-d-12-00383.1",
+            "mag": "2086825875"
+          },
+          "language": "en",
+          "primary_location": {
+            "id": "doi:10.1175/jcli-d-12-00383.1",
+            "doi": "https://doi.org/10.1175/jcli-d-12-00383.1",
+            "is_oa": true,
+            "landing_page_url": "https://doi.org/10.1175/jcli-d-12-00383.1",
+            "pdf_url": "https://journals.ametsoc.org/downloadpdf/journals/clim/26/13/jcli-d-12-00383.1.pdf",
+            "source": {
+              "id": "https://openalex.org/S80591372",
+              "display_name": "Journal of Climate",
+              "issn_l": "0894-8755",
+              "issn": [
+                "0894-8755",
+                "1520-0442"
+              ],
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": true,
+              "is_suspected_hijacked": false,
+              "listed_in": [
+                "cwts-core",
+                "dongbi-b",
+                "jufo-2",
+                "norway-2",
+                "poland-200",
+                "russia-white-list-1",
+                "vabb-shw"
+              ],
+              "host_organization": "https://openalex.org/P4310320260",
+              "host_organization_name": "American Meteorological Society",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310320260"
+              ],
+              "host_organization_lineage_names": [
+                "American Meteorological Society"
+              ],
+              "type": "journal"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Journal of Climate",
+            "raw_type": "journal-article"
+          },
+          "parent_works": [],
+          "lineage": [
+            "https://openalex.org/W2086825875"
+          ],
+          "child_works_count": 0,
+          "pull_notice_works": [],
+          "type": "article",
+          "is_traditional": true,
+          "indexed_in": [
+            "crossref"
+          ],
+          "open_access": {
+            "is_oa": true,
+            "oa_status": "bronze",
+            "oa_url": "https://journals.ametsoc.org/downloadpdf/journals/clim/26/13/jcli-d-12-00383.1.pdf",
+            "any_repository_has_fulltext": true
+          },
+          "authorships": [
+            {
+              "author_position": "first",
+              "author": {
+                "id": "https://openalex.org/A5049901095",
+                "display_name": "Sarah E Perkins-Kirkpatrick",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0001-9443-4915",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0001-9443-4915"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I31746571",
+                  "display_name": "UNSW Sydney",
+                  "ror": "https://ror.org/03r8z3t63",
+                  "country_code": "AU",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I31746571"
+                  ]
+                },
+                {
+                  "id": "https://openalex.org/I4210120769",
+                  "display_name": "ARC Centre of Excellence for Climate System Science",
+                  "ror": "https://ror.org/0288wcg94",
+                  "country_code": "AU",
+                  "type": "facility",
+                  "lineage": [
+                    "https://openalex.org/I1337719021",
+                    "https://openalex.org/I2801453606",
+                    "https://openalex.org/I31746571",
+                    "https://openalex.org/I4210120769",
+                    "https://openalex.org/I4210132349"
+                  ]
+                },
+                {
+                  "id": "https://openalex.org/I4405259391",
+                  "display_name": "Climate Change Research Centre",
+                  "ror": "https://ror.org/02603xz34",
+                  "country_code": "AU",
+                  "type": "facility",
+                  "lineage": [
+                    "https://openalex.org/I31746571",
+                    "https://openalex.org/I4405259391"
+                  ]
+                }
+              ],
+              "countries": [
+                "AU"
+              ],
+              "is_corresponding": true,
+              "contributor_roles": [],
+              "raw_author_name": "S. E. Perkins",
+              "raw_affiliation_strings": [
+                "Centre of Excellence for Climate System Science, Climate Change Research Centre, The University of New South Wales, Sydney, Australia"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Centre of Excellence for Climate System Science, Climate Change Research Centre, The University of New South Wales, Sydney, Australia",
+                  "institution_ids": [
+                    "https://openalex.org/I31746571",
+                    "https://openalex.org/I4210120769",
+                    "https://openalex.org/I4405259391"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "last",
+              "author": {
+                "id": "https://openalex.org/A5007565458",
+                "display_name": "Lisa V. Alexander",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0002-5635-2457",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0002-5635-2457"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I31746571",
+                  "display_name": "UNSW Sydney",
+                  "ror": "https://ror.org/03r8z3t63",
+                  "country_code": "AU",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I31746571"
+                  ]
+                },
+                {
+                  "id": "https://openalex.org/I4210120769",
+                  "display_name": "ARC Centre of Excellence for Climate System Science",
+                  "ror": "https://ror.org/0288wcg94",
+                  "country_code": "AU",
+                  "type": "facility",
+                  "lineage": [
+                    "https://openalex.org/I1337719021",
+                    "https://openalex.org/I2801453606",
+                    "https://openalex.org/I31746571",
+                    "https://openalex.org/I4210120769",
+                    "https://openalex.org/I4210132349"
+                  ]
+                },
+                {
+                  "id": "https://openalex.org/I4405259391",
+                  "display_name": "Climate Change Research Centre",
+                  "ror": "https://ror.org/02603xz34",
+                  "country_code": "AU",
+                  "type": "facility",
+                  "lineage": [
+                    "https://openalex.org/I31746571",
+                    "https://openalex.org/I4405259391"
+                  ]
+                }
+              ],
+              "countries": [
+                "AU"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "L. V. Alexander",
+              "raw_affiliation_strings": [
+                "Centre of Excellence for Climate System Science, Climate Change Research Centre, The University of New South Wales, Sydney, Australia"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Centre of Excellence for Climate System Science, Climate Change Research Centre, The University of New South Wales, Sydney, Australia",
+                  "institution_ids": [
+                    "https://openalex.org/I31746571",
+                    "https://openalex.org/I4210120769",
+                    "https://openalex.org/I4405259391"
+                  ]
+                }
+              ]
+            }
+          ],
+          "institutions": [],
+          "countries_distinct_count": 1,
+          "institutions_distinct_count": 3,
+          "corresponding_author_ids": [
+            "https://openalex.org/A5049901095"
+          ],
+          "corresponding_institution_ids": [
+            "https://openalex.org/I31746571",
+            "https://openalex.org/I4210120769",
+            "https://openalex.org/I4405259391"
+          ],
+          "apc_list": null,
+          "apc_paid": null,
+          "fwci": 14.8778,
+          "is_authors_truncated": false,
+          "has_fulltext": true,
+          "cited_by_count": 1640,
+          "reviewed_by_count": 0,
+          "citation_normalized_percentile": {
+            "value": 0.9936191,
+            "is_in_top_1_percent": true,
+            "is_in_top_10_percent": true
+          },
+          "cited_by_percentile_year": {
+            "min": 99,
+            "max": 100
+          },
+          "biblio": {
+            "volume": "26",
+            "issue": "13",
+            "first_page": "4500",
+            "last_page": "4517"
+          },
+          "is_retracted": false,
+          "is_pulled": false,
+          "has_ai_disclosure": false,
+          "ai_disclosure": null,
+          "is_paratext": false,
+          "is_xpac": false,
+          "primary_topic": {
+            "id": "https://openalex.org/T10029",
+            "display_name": "Climate variability and models",
+            "score": 0.9878000020980835,
+            "subfield": {
+              "id": "https://openalex.org/subfields/2306",
+              "display_name": "Global and Planetary Change"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/23",
+              "display_name": "Environmental Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          "topics": [
+            {
+              "id": "https://openalex.org/T10029",
+              "display_name": "Climate variability and models",
+              "score": 0.9878000020980835,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T11186",
+              "display_name": "Hydrology and Drought Analysis",
+              "score": 0.0038999998942017555,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T11244",
+              "display_name": "Climate Change and Health Impacts",
+              "score": 0.00279999990016222,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2307",
+                "display_name": "Health, Toxicology and Mutagenesis"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            }
+          ],
+          "keywords": [
+            {
+              "id": "https://openalex.org/keywords/heat-waves",
+              "display_name": "heat waves",
+              "score": 0.9760000109672546
+            },
+            {
+              "id": "https://openalex.org/keywords/heat-wave-definition",
+              "display_name": "heat wave definition",
+              "score": 0.9589999914169312
+            },
+            {
+              "id": "https://openalex.org/keywords/heatwave-frequency",
+              "display_name": "heatwave frequency",
+              "score": 0.6970000267028809
+            },
+            {
+              "id": "https://openalex.org/keywords/heatwave-intensity",
+              "display_name": "heatwave intensity",
+              "score": 0.9750000238418579
+            },
+            {
+              "id": "https://openalex.org/keywords/temperature-percentiles",
+              "display_name": "temperature percentiles",
+              "score": 0.7459999918937683
+            },
+            {
+              "id": "https://openalex.org/keywords/australian-climate",
+              "display_name": "Australian climate",
+              "score": 0.6660000085830688
+            },
+            {
+              "id": "https://openalex.org/keywords/climate-change",
+              "display_name": "climate change",
+              "score": 0.39500001072883606
+            }
+          ],
+          "concepts": [
+            {
+              "id": "https://openalex.org/C122048520",
+              "wikidata": "https://www.wikidata.org/wiki/Q2913954",
+              "display_name": "Percentile",
+              "level": 2,
+              "score": 0.8620142936706543
+            },
+            {
+              "id": "https://openalex.org/C2993220731",
+              "wikidata": "https://www.wikidata.org/wiki/Q215864",
+              "display_name": "Heat wave",
+              "level": 3,
+              "score": 0.8343262076377869
+            },
+            {
+              "id": "https://openalex.org/C49204034",
+              "wikidata": "https://www.wikidata.org/wiki/Q52139",
+              "display_name": "Climatology",
+              "level": 1,
+              "score": 0.5716572999954224
+            },
+            {
+              "id": "https://openalex.org/C204323151",
+              "wikidata": "https://www.wikidata.org/wiki/Q905424",
+              "display_name": "Range (aeronautics)",
+              "level": 2,
+              "score": 0.5067196488380432
+            },
+            {
+              "id": "https://openalex.org/C93038891",
+              "wikidata": "https://www.wikidata.org/wiki/Q1061524",
+              "display_name": "Intensity (physics)",
+              "level": 2,
+              "score": 0.46738186478614807
+            },
+            {
+              "id": "https://openalex.org/C132651083",
+              "wikidata": "https://www.wikidata.org/wiki/Q7942",
+              "display_name": "Climate change",
+              "level": 2,
+              "score": 0.4661812484264374
+            },
+            {
+              "id": "https://openalex.org/C126691448",
+              "wikidata": "https://www.wikidata.org/wiki/Q2028919",
+              "display_name": "Magnitude (astronomy)",
+              "level": 2,
+              "score": 0.4605177640914917
+            },
+            {
+              "id": "https://openalex.org/C39432304",
+              "wikidata": "https://www.wikidata.org/wiki/Q188847",
+              "display_name": "Environmental science",
+              "level": 0,
+              "score": 0.4489738345146179
+            },
+            {
+              "id": "https://openalex.org/C185429906",
+              "wikidata": "https://www.wikidata.org/wiki/Q1130160",
+              "display_name": "Estimator",
+              "level": 2,
+              "score": 0.4480774402618408
+            },
+            {
+              "id": "https://openalex.org/C153294291",
+              "wikidata": "https://www.wikidata.org/wiki/Q25261",
+              "display_name": "Meteorology",
+              "level": 1,
+              "score": 0.3921870291233063
+            },
+            {
+              "id": "https://openalex.org/C205649164",
+              "wikidata": "https://www.wikidata.org/wiki/Q1071",
+              "display_name": "Geography",
+              "level": 0,
+              "score": 0.29959404468536377
+            },
+            {
+              "id": "https://openalex.org/C105795698",
+              "wikidata": "https://www.wikidata.org/wiki/Q12483",
+              "display_name": "Statistics",
+              "level": 1,
+              "score": 0.2995920777320862
+            },
+            {
+              "id": "https://openalex.org/C33923547",
+              "wikidata": "https://www.wikidata.org/wiki/Q395",
+              "display_name": "Mathematics",
+              "level": 0,
+              "score": 0.27559271454811096
+            },
+            {
+              "id": "https://openalex.org/C127313418",
+              "wikidata": "https://www.wikidata.org/wiki/Q1069",
+              "display_name": "Geology",
+              "level": 0,
+              "score": 0.23697325587272644
+            },
+            {
+              "id": "https://openalex.org/C121332964",
+              "wikidata": "https://www.wikidata.org/wiki/Q413",
+              "display_name": "Physics",
+              "level": 0,
+              "score": 0.1057358980178833
+            },
+            {
+              "id": "https://openalex.org/C192562407",
+              "wikidata": "https://www.wikidata.org/wiki/Q228736",
+              "display_name": "Materials science",
+              "level": 0,
+              "score": 0.09105992317199707
+            },
+            {
+              "id": "https://openalex.org/C159985019",
+              "wikidata": "https://www.wikidata.org/wiki/Q181790",
+              "display_name": "Composite material",
+              "level": 1,
+              "score": 0.0
+            },
+            {
+              "id": "https://openalex.org/C111368507",
+              "wikidata": "https://www.wikidata.org/wiki/Q43518",
+              "display_name": "Oceanography",
+              "level": 1,
+              "score": 0.0
+            },
+            {
+              "id": "https://openalex.org/C62520636",
+              "wikidata": "https://www.wikidata.org/wiki/Q944",
+              "display_name": "Quantum mechanics",
+              "level": 1,
+              "score": 0.0
+            },
+            {
+              "id": "https://openalex.org/C1276947",
+              "wikidata": "https://www.wikidata.org/wiki/Q333",
+              "display_name": "Astronomy",
+              "level": 1,
+              "score": 0.0
+            }
+          ],
+          "mesh": [],
+          "locations_count": 6,
+          "locations": [
+            {
+              "id": "doi:10.1175/jcli-d-12-00383.1",
+              "doi": "https://doi.org/10.1175/jcli-d-12-00383.1",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.1175/jcli-d-12-00383.1",
+              "pdf_url": "https://journals.ametsoc.org/downloadpdf/journals/clim/26/13/jcli-d-12-00383.1.pdf",
+              "source": {
+                "id": "https://openalex.org/S80591372",
+                "display_name": "Journal of Climate",
+                "issn_l": "0894-8755",
+                "issn": [
+                  "0894-8755",
+                  "1520-0442"
+                ],
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": true,
+                "is_suspected_hijacked": false,
+                "listed_in": [
+                  "cwts-core",
+                  "dongbi-b",
+                  "jufo-2",
+                  "norway-2",
+                  "poland-200",
+                  "russia-white-list-1",
+                  "vabb-shw"
+                ],
+                "host_organization": "https://openalex.org/P4310320260",
+                "host_organization_name": "American Meteorological Society",
+                "host_organization_lineage": [
+                  "https://openalex.org/P4310320260"
+                ],
+                "host_organization_lineage_names": [
+                  "American Meteorological Society"
+                ],
+                "type": "journal"
+              },
+              "license": null,
+              "license_id": null,
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Journal of Climate",
+              "raw_type": "journal-article"
+            },
+            {
+              "id": "pmh:oai:unsworks.library.unsw.edu.au:1959.4/53713",
+              "doi": null,
+              "is_oa": true,
+              "landing_page_url": "http://hdl.handle.net/1959.4/53713",
+              "pdf_url": "https://unsworks.unsw.edu.au/bitstreams/6536a42a-6311-4c32-971c-92351fde0cf2/download",
+              "source": {
+                "id": "https://openalex.org/S4306401737",
+                "display_name": "UNSWorks (University of New South Wales, Sydney, Australia)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I40053085",
+                "host_organization_name": "Australian Defence Force Academy",
+                "host_organization_lineage": [
+                  "https://openalex.org/I40053085"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "cc-by-nc-nd",
+              "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+              "version": "submittedVersion",
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": "Journal of Climate, 26, 13, 4500-4517",
+              "raw_type": "http://purl.org/coar/resource_type/c_6501"
+            },
+            {
+              "id": "pmh:oai:unsworks.unsw.edu.au:1959.4/53713",
+              "doi": null,
+              "is_oa": true,
+              "landing_page_url": "http://handle.unsw.edu.au/1959.4/53713",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4377196481",
+                "display_name": "UNSWorks (UNSW Sydney)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I31746571",
+                "host_organization_name": "UNSW Sydney",
+                "host_organization_lineage": [
+                  "https://openalex.org/I31746571"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "cc-by-nc-nd",
+              "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+              "version": "submittedVersion",
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": "",
+              "raw_type": "Journal Article"
+            },
+            {
+              "id": "pmh:oai:unsworks.unsw.edu.au:1959.4/unsworks_13582",
+              "doi": null,
+              "is_oa": true,
+              "landing_page_url": "http://handle.unsw.edu.au/1959.4/unsworks_13582",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4377196481",
+                "display_name": "UNSWorks (UNSW Sydney)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I31746571",
+                "host_organization_name": "UNSW Sydney",
+                "host_organization_lineage": [
+                  "https://openalex.org/I31746571"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "cc-by-nc-nd",
+              "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+              "version": "submittedVersion",
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": "",
+              "raw_type": "text"
+            },
+            {
+              "id": "pmh:oai:openresearch-repository.anu.edu.au:1885/733756543",
+              "doi": null,
+              "is_oa": false,
+              "landing_page_url": "http://www.scopus.com/inward/record.url?scp=84880668511&partnerID=8YFLogxK",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4306402539",
+                "display_name": "ANU Open Research (Australian National University)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I118347636",
+                "host_organization_name": "Australian National University",
+                "host_organization_lineage": [
+                  "https://openalex.org/I118347636"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": null,
+              "license_id": null,
+              "version": "submittedVersion",
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": "Journal of Climate",
+              "raw_type": "Journal article"
+            },
+            {
+              "id": "pmh:oai:unsworks.library.unsw.edu.au:1959.4/unsworks_13582",
+              "doi": null,
+              "is_oa": true,
+              "landing_page_url": "http://hdl.handle.net/1959.4/unsworks_13582",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4306401737",
+                "display_name": "UNSWorks (University of New South Wales, Sydney, Australia)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I40053085",
+                "host_organization_name": "Australian Defence Force Academy",
+                "host_organization_lineage": [
+                  "https://openalex.org/I40053085"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "cc-by-nc-nd",
+              "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+              "version": "submittedVersion",
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": "Journal of Climate, 26, 13, 4500-4517",
+              "raw_type": "http://purl.org/coar/resource_type/c_6501"
+            }
+          ],
+          "best_oa_location": {
+            "id": "doi:10.1175/jcli-d-12-00383.1",
+            "doi": "https://doi.org/10.1175/jcli-d-12-00383.1",
+            "is_oa": true,
+            "landing_page_url": "https://doi.org/10.1175/jcli-d-12-00383.1",
+            "pdf_url": "https://journals.ametsoc.org/downloadpdf/journals/clim/26/13/jcli-d-12-00383.1.pdf",
+            "source": {
+              "id": "https://openalex.org/S80591372",
+              "display_name": "Journal of Climate",
+              "issn_l": "0894-8755",
+              "issn": [
+                "0894-8755",
+                "1520-0442"
+              ],
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": true,
+              "is_suspected_hijacked": false,
+              "listed_in": [
+                "cwts-core",
+                "dongbi-b",
+                "jufo-2",
+                "norway-2",
+                "poland-200",
+                "russia-white-list-1",
+                "vabb-shw"
+              ],
+              "host_organization": "https://openalex.org/P4310320260",
+              "host_organization_name": "American Meteorological Society",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310320260"
+              ],
+              "host_organization_lineage_names": [
+                "American Meteorological Society"
+              ],
+              "type": "journal"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Journal of Climate",
+            "raw_type": "journal-article"
+          },
+          "sustainable_development_goals": [
+            {
+              "score": 0.5351999998092651,
+              "display_name": "Climate action",
+              "id": "https://metadata.un.org/sdg/13"
+            }
+          ],
+          "study_designs": [],
+          "awards": [],
+          "funders": [
+            {
+              "id": "https://openalex.org/F4320320386",
+              "display_name": "Commonwealth Scientific and Industrial Research Organisation",
+              "ror": "https://ror.org/03qn8fb07"
+            }
+          ],
+          "has_content": {
+            "pdf": true,
+            "grobid_xml": true
+          },
+          "content_urls": {
+            "pdf": "https://content.openalex.org/works/W2086825875.pdf",
+            "grobid_xml": "https://content.openalex.org/works/W2086825875.grobid-xml"
+          },
+          "referenced_works_count": 47,
+          "referenced_works": [
+            "https://openalex.org/W101505578",
+            "https://openalex.org/W174598607",
+            "https://openalex.org/W1531868900",
+            "https://openalex.org/W1574467565",
+            "https://openalex.org/W1586540568",
+            "https://openalex.org/W1938288702",
+            "https://openalex.org/W1959213299",
+            "https://openalex.org/W1965731662",
+            "https://openalex.org/W1966216504",
+            "https://openalex.org/W1970729100",
+            "https://openalex.org/W1973287677",
+            "https://openalex.org/W1977502891",
+            "https://openalex.org/W1979810891",
+            "https://openalex.org/W1985267307",
+            "https://openalex.org/W1988316185",
+            "https://openalex.org/W1998990870",
+            "https://openalex.org/W2000257837",
+            "https://openalex.org/W2006595470",
+            "https://openalex.org/W2009947463",
+            "https://openalex.org/W2016006311",
+            "https://openalex.org/W2018764772",
+            "https://openalex.org/W2033451738",
+            "https://openalex.org/W2038466965",
+            "https://openalex.org/W2040425741",
+            "https://openalex.org/W2044104068",
+            "https://openalex.org/W2044933266",
+            "https://openalex.org/W2049377387",
+            "https://openalex.org/W2050063259",
+            "https://openalex.org/W2058885540",
+            "https://openalex.org/W2070261143",
+            "https://openalex.org/W2078025045",
+            "https://openalex.org/W2079843671",
+            "https://openalex.org/W2081576292",
+            "https://openalex.org/W2094863145",
+            "https://openalex.org/W2097224090",
+            "https://openalex.org/W2100420764",
+            "https://openalex.org/W2131957523",
+            "https://openalex.org/W2140919295",
+            "https://openalex.org/W2151455735",
+            "https://openalex.org/W2153362169",
+            "https://openalex.org/W2163120800",
+            "https://openalex.org/W2168866942",
+            "https://openalex.org/W2174037357",
+            "https://openalex.org/W2174288345",
+            "https://openalex.org/W2327630412",
+            "https://openalex.org/W2939373165",
+            "https://openalex.org/W2940837245"
+          ],
+          "related_works": [
+            "https://openalex.org/W1971906282",
+            "https://openalex.org/W3084678635",
+            "https://openalex.org/W1586540568",
+            "https://openalex.org/W2888871570",
+            "https://openalex.org/W4224078294",
+            "https://openalex.org/W2810099400",
+            "https://openalex.org/W2904679030",
+            "https://openalex.org/W2130621330",
+            "https://openalex.org/W3207538318",
+            "https://openalex.org/W2737011100"
+          ],
+          "abstract_inverted_index": {
+            "Despite": [
+              0
+            ],
+            "their": [
+              1
+            ],
+            "adverse": [
+              2
+            ],
+            "impacts,": [
+              3
+            ],
+            "definitions": [
+              4,
+              55,
+              136,
+              237
+            ],
+            "and": [
+              5,
+              12,
+              79,
+              102,
+              105,
+              110,
+              129,
+              135,
+              165
+            ],
+            "measurements": [
+              6
+            ],
+            "of": [
+              7,
+              39,
+              64,
+              154,
+              158,
+              174,
+              182,
+              190,
+              210,
+              236,
+              246
+            ],
+            "heat": [
+              8,
+              41,
+              82,
+              96,
+              163,
+              167,
+              176,
+              192,
+              196,
+              250
+            ],
+            "waves": [
+              9
+            ],
+            "are": [
+              10,
+              118,
+              137
+            ],
+            "ambiguous": [
+              11
+            ],
+            "inconsistent,": [
+              13
+            ],
+            "generally": [
+              14
+            ],
+            "being": [
+              15
+            ],
+            "endemic": [
+              16
+            ],
+            "to": [
+              17
+            ],
+            "only": [
+              18
+            ],
+            "the": [
+              19,
+              23,
+              27,
+              50,
+              65,
+              67,
+              73,
+              103,
+              121,
+              155,
+              172,
+              180,
+              187,
+              203,
+              207,
+              219
+            ],
+            "group": [
+              20
+            ],
+            "affected,": [
+              21
+            ],
+            "or": [
+              22,
+              58
+            ],
+            "respective": [
+              24
+            ],
+            "study": [
+              25,
+              31,
+              212
+            ],
+            "reporting": [
+              26
+            ],
+            "analysis.": [
+              28
+            ],
+            "The": [
+              29,
+              54
+            ],
+            "present": [
+              30
+            ],
+            "addresses": [
+              32
+            ],
+            "this": [
+              33,
+              211
+            ],
+            "issue": [
+              34
+            ],
+            "by": [
+              35,
+              113,
+              249
+            ],
+            "employing": [
+              36
+            ],
+            "a": [
+              37,
+              92,
+              162,
+              191,
+              234,
+              243
+            ],
+            "set": [
+              38
+            ],
+            "three": [
+              40,
+              57
+            ],
+            "wave": [
+              42,
+              97,
+              164,
+              168,
+              177,
+              193,
+              197
+            ],
+            "definitions,": [
+              43
+            ],
+            "derived": [
+              44
+            ],
+            "from": [
+              45
+            ],
+            "surveying": [
+              46
+            ],
+            "heat-related": [
+              47
+            ],
+            "indices": [
+              48
+            ],
+            "in": [
+              49,
+              132,
+              139,
+              152,
+              161,
+              186
+            ],
+            "climate": [
+              51
+            ],
+            "science": [
+              52
+            ],
+            "literature.": [
+              53
+            ],
+            "include": [
+              56
+            ],
+            "more": [
+              59,
+              142
+            ],
+            "consecutive": [
+              60
+            ],
+            "days": [
+              61,
+              159,
+              178
+            ],
+            "above": [
+              62
+            ],
+            "one": [
+              63
+            ],
+            "following:": [
+              66
+            ],
+            "90th": [
+              68,
+              74
+            ],
+            "percentile": [
+              69,
+              75
+            ],
+            "for": [
+              70,
+              76,
+              120,
+              124,
+              144,
+              147,
+              216,
+              242
+            ],
+            "maximum": [
+              71
+            ],
+            "temperature,": [
+              72,
+              78
+            ],
+            "minimum": [
+              77
+            ],
+            "positive": [
+              80
+            ],
+            "extreme": [
+              81
+            ],
+            "factor": [
+              83
+            ],
+            "(EHF)": [
+              84
+            ],
+            "conditions.": [
+              85
+            ],
+            "Additionally,": [
+              86
+            ],
+            "each": [
+              87
+            ],
+            "index": [
+              88
+            ],
+            "is": [
+              89,
+              199,
+              228
+            ],
+            "studied": [
+              90
+            ],
+            "using": [
+              91
+            ],
+            "multiaspect": [
+              93
+            ],
+            "framework": [
+              94
+            ],
+            "measuring": [
+              95
+            ],
+            "number,": [
+              98
+            ],
+            "duration,": [
+              99
+            ],
+            "participating": [
+              100,
+              160
+            ],
+            "days,": [
+              101
+            ],
+            "peak": [
+              104
+            ],
+            "mean": [
+              106,
+              204
+            ],
+            "magnitudes.": [
+              107
+            ],
+            "Observed": [
+              108
+            ],
+            "climatologies": [
+              109
+            ],
+            "trends": [
+              111,
+              153,
+              185
+            ],
+            "computed": [
+              112
+            ],
+            "Sen's": [
+              114
+            ],
+            "Kendall": [
+              115
+            ],
+            "slope": [
+              116
+            ],
+            "estimator": [
+              117
+            ],
+            "presented": [
+              119
+            ],
+            "Australian": [
+              122
+            ],
+            "continent": [
+              123
+            ],
+            "two": [
+              125
+            ],
+            "time": [
+              126
+            ],
+            "periods": [
+              127
+            ],
+            "(1951–2008": [
+              128
+            ],
+            "1971–2008).": [
+              130
+            ],
+            "Trends": [
+              131
+            ],
+            "all": [
+              133
+            ],
+            "aspects": [
+              134
+            ],
+            "smaller": [
+              138
+            ],
+            "magnitude": [
+              140
+            ],
+            "but": [
+              141
+            ],
+            "significant": [
+              143
+            ],
+            "1951–2008": [
+              145
+            ],
+            "than": [
+              146,
+              202
+            ],
+            "1971–2008.": [
+              148
+            ],
+            "Considerable": [
+              149
+            ],
+            "similarities": [
+              150
+            ],
+            "exist": [
+              151
+            ],
+            "yearly": [
+              156,
+              166
+            ],
+            "number": [
+              157,
+              173,
+              181
+            ],
+            "frequency,": [
+              169
+            ],
+            "suggesting": [
+              170
+            ],
+            "that": [
+              171,
+              195,
+              226,
+              238
+            ],
+            "available": [
+              175
+            ],
+            "drives": [
+              179
+            ],
+            "events.": [
+              183
+            ],
+            "Larger": [
+              184
+            ],
+            "hottest": [
+              188
+            ],
+            "part": [
+              189
+            ],
+            "suggest": [
+              194
+            ],
+            "intensity": [
+              198
+            ],
+            "increasing": [
+              200
+            ],
+            "faster": [
+              201
+            ],
+            "magnitude.": [
+              205
+            ],
+            "Although": [
+              206
+            ],
+            "direct": [
+              208
+            ],
+            "results": [
+              209
+            ],
+            "cannot": [
+              213
+            ],
+            "be": [
+              214,
+              240
+            ],
+            "inferred": [
+              215
+            ],
+            "other": [
+              217
+            ],
+            "regions,": [
+              218
+            ],
+            "methodology": [
+              220
+            ],
+            "has": [
+              221
+            ],
+            "been": [
+              222
+            ],
+            "designed": [
+              223
+            ],
+            "as": [
+              224
+            ],
+            "such": [
+              225
+            ],
+            "it": [
+              227,
+              232
+            ],
+            "widely": [
+              229
+            ],
+            "applicable.": [
+              230
+            ],
+            "Furthermore,": [
+              231
+            ],
+            "includes": [
+              233
+            ],
+            "range": [
+              235,
+              245
+            ],
+            "may": [
+              239
+            ],
+            "useful": [
+              241
+            ],
+            "wide": [
+              244
+            ],
+            "systems": [
+              247
+            ],
+            "impacted": [
+              248
+            ],
+            "waves.": [
+              251
+            ]
+          },
+          "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2086825875",
+          "counts_by_year": [
+            {
+              "year": 2026,
+              "cited_by_count": 345
+            },
+            {
+              "year": 2025,
+              "cited_by_count": 258
+            },
+            {
+              "year": 2024,
+              "cited_by_count": 161
+            },
+            {
+              "year": 2023,
+              "cited_by_count": 177
+            },
+            {
+              "year": 2022,
+              "cited_by_count": 163
+            },
+            {
+              "year": 2021,
+              "cited_by_count": 136
+            },
+            {
+              "year": 2020,
+              "cited_by_count": 95
+            },
+            {
+              "year": 2019,
+              "cited_by_count": 76
+            },
+            {
+              "year": 2018,
+              "cited_by_count": 65
+            },
+            {
+              "year": 2017,
+              "cited_by_count": 52
+            },
+            {
+              "year": 2016,
+              "cited_by_count": 47
+            },
+            {
+              "year": 2015,
+              "cited_by_count": 35
+            },
+            {
+              "year": 2014,
+              "cited_by_count": 18
+            },
+            {
+              "year": 2013,
+              "cited_by_count": 8
+            }
+          ],
+          "updated_date": "2026-12-13T07:27:06.082647",
+          "created_date": "2016-06-24T00:00:00"
+        },
+        {
+          "id": "https://openalex.org/W4322628343",
+          "doi": "https://doi.org/10.1175/jamc-d-21-0045.1",
+          "title": "Historical Climate Trends over High Mountain Asia Derived from ERA5 Reanalysis Data",
+          "display_name": "Historical Climate Trends over High Mountain Asia Derived from ERA5 Reanalysis Data",
+          "alternate_titles": [],
+          "relevance_score": 46.666744,
+          "publication_year": 2023,
+          "publication_date": "2023-02-01",
+          "publication_date_precision": "month",
+          "ids": {
+            "openalex": "https://openalex.org/W4322628343",
+            "doi": "https://doi.org/10.1175/jamc-d-21-0045.1"
+          },
+          "language": "en",
+          "primary_location": {
+            "id": "doi:10.1175/jamc-d-21-0045.1",
+            "doi": "https://doi.org/10.1175/jamc-d-21-0045.1",
+            "is_oa": true,
+            "landing_page_url": "https://doi.org/10.1175/jamc-d-21-0045.1",
+            "pdf_url": "https://journals.ametsoc.org/downloadpdf/journals/apme/62/2/JAMC-D-21-0045.1.pdf",
+            "source": {
+              "id": "https://openalex.org/S89108927",
+              "display_name": "Journal of Applied Meteorology and Climatology",
+              "issn_l": "1558-8424",
+              "issn": [
+                "1558-8424",
+                "1558-8432"
+              ],
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": true,
+              "is_suspected_hijacked": false,
+              "listed_in": [
+                "cwts-core",
+                "dongbi-b",
+                "jufo-1",
+                "norway-1",
+                "poland-100",
+                "russia-white-list-2",
+                "vabb-shw"
+              ],
+              "host_organization": "https://openalex.org/P4310320260",
+              "host_organization_name": "American Meteorological Society",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310320260"
+              ],
+              "host_organization_lineage_names": [
+                "American Meteorological Society"
+              ],
+              "type": "journal"
+            },
+            "license": "cc-by",
+            "license_id": "https://openalex.org/licenses/cc-by",
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Journal of Applied Meteorology and Climatology",
+            "raw_type": "journal-article"
+          },
+          "parent_works": [],
+          "lineage": [
+            "https://openalex.org/W4322628343"
+          ],
+          "child_works_count": 0,
+          "pull_notice_works": [],
+          "type": "article",
+          "is_traditional": true,
+          "indexed_in": [
+            "crossref"
+          ],
+          "open_access": {
+            "is_oa": true,
+            "oa_status": "hybrid",
+            "oa_url": "https://journals.ametsoc.org/downloadpdf/journals/apme/62/2/JAMC-D-21-0045.1.pdf",
+            "any_repository_has_fulltext": true
+          },
+          "authorships": [
+            {
+              "author_position": "first",
+              "author": {
+                "id": "https://openalex.org/A5060837595",
+                "display_name": "Sonu Khanal",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0003-4113-4972",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0003-4113-4972"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I865915315",
+                  "display_name": "Vrije Universiteit Amsterdam",
+                  "ror": "https://ror.org/008xxew50",
+                  "country_code": "NL",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I865915315"
+                  ]
+                }
+              ],
+              "countries": [
+                "NL"
+              ],
+              "is_corresponding": true,
+              "contributor_roles": [],
+              "raw_author_name": "S. Khanal",
+              "raw_affiliation_strings": [
+                "a Vrije University, Institute for Environmental Research, De Boelelaan, Amsterdam, Netherlands",
+                "b FutureWater, Costerweg, Wageningen, Netherlands",
+                "Vrije University, Institute for Environmental Research, De Boelelaan, Amsterdam, Netherlands; b FutureWater, Costerweg, Wageningen, Netherlands"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "a Vrije University, Institute for Environmental Research, De Boelelaan, Amsterdam, Netherlands",
+                  "institution_ids": [
+                    "https://openalex.org/I865915315"
+                  ]
+                },
+                {
+                  "raw_affiliation_string": "b FutureWater, Costerweg, Wageningen, Netherlands",
+                  "institution_ids": []
+                },
+                {
+                  "raw_affiliation_string": "Vrije University, Institute for Environmental Research, De Boelelaan, Amsterdam, Netherlands; b FutureWater, Costerweg, Wageningen, Netherlands",
+                  "institution_ids": [
+                    "https://openalex.org/I865915315"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "middle",
+              "author": {
+                "id": "https://openalex.org/A5029462228",
+                "display_name": "S. Tiwari",
+                "type": null,
+                "orcid": null,
+                "observed_orcids": []
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I913481162",
+                  "display_name": "Wageningen University & Research",
+                  "ror": "https://ror.org/04qw24q55",
+                  "country_code": "NL",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I913481162"
+                  ]
+                }
+              ],
+              "countries": [
+                "NL"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "S. Tiwari",
+              "raw_affiliation_strings": [
+                "b FutureWater, Costerweg, Wageningen, Netherlands",
+                "c Department of Hydrology and Quantitative Water Management Group, Wageningen University, Wageningen, Netherlands",
+                "FutureWater, Costerweg, Wageningen, Netherlands; c Department of Hydrology and Quantitative Water Management Group, Wageningen University, Wageningen, Netherlands"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "b FutureWater, Costerweg, Wageningen, Netherlands",
+                  "institution_ids": []
+                },
+                {
+                  "raw_affiliation_string": "c Department of Hydrology and Quantitative Water Management Group, Wageningen University, Wageningen, Netherlands",
+                  "institution_ids": [
+                    "https://openalex.org/I913481162"
+                  ]
+                },
+                {
+                  "raw_affiliation_string": "FutureWater, Costerweg, Wageningen, Netherlands; c Department of Hydrology and Quantitative Water Management Group, Wageningen University, Wageningen, Netherlands",
+                  "institution_ids": [
+                    "https://openalex.org/I913481162"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "middle",
+              "author": {
+                "id": "https://openalex.org/A5001935106",
+                "display_name": "Arthur Lutz",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0002-6327-1487",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0002-6327-1487"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I193662353",
+                  "display_name": "Utrecht University",
+                  "ror": "https://ror.org/04pp8hn57",
+                  "country_code": "NL",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I193662353"
+                  ]
+                },
+                {
+                  "id": "https://openalex.org/I913481162",
+                  "display_name": "Wageningen University & Research",
+                  "ror": "https://ror.org/04qw24q55",
+                  "country_code": "NL",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I913481162"
+                  ]
+                }
+              ],
+              "countries": [
+                "NL"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "A. F. Lutz",
+              "raw_affiliation_strings": [
+                "b FutureWater, Costerweg, Wageningen, Netherlands",
+                "d Department of Physical Geography, Utrecht University, Utrecht, Netherlands",
+                "FutureWater, Costerweg, Wageningen, Netherlands; d Department of Physical Geography, Utrecht University, Utrecht, Netherlands"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "b FutureWater, Costerweg, Wageningen, Netherlands",
+                  "institution_ids": []
+                },
+                {
+                  "raw_affiliation_string": "d Department of Physical Geography, Utrecht University, Utrecht, Netherlands",
+                  "institution_ids": [
+                    "https://openalex.org/I193662353"
+                  ]
+                },
+                {
+                  "raw_affiliation_string": "FutureWater, Costerweg, Wageningen, Netherlands; d Department of Physical Geography, Utrecht University, Utrecht, Netherlands",
+                  "institution_ids": [
+                    "https://openalex.org/I193662353",
+                    "https://openalex.org/I913481162"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "middle",
+              "author": {
+                "id": "https://openalex.org/A5055178909",
+                "display_name": "Bart van den Hurk",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0003-3726-7086",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0003-3726-7086"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I4210103266",
+                  "display_name": "Deltares",
+                  "ror": "https://ror.org/01deh9c76",
+                  "country_code": "NL",
+                  "type": "facility",
+                  "lineage": [
+                    "https://openalex.org/I4210103266"
+                  ]
+                },
+                {
+                  "id": "https://openalex.org/I865915315",
+                  "display_name": "Vrije Universiteit Amsterdam",
+                  "ror": "https://ror.org/008xxew50",
+                  "country_code": "NL",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I865915315"
+                  ]
+                }
+              ],
+              "countries": [
+                "NL"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "B. V. D. Hurk",
+              "raw_affiliation_strings": [
+                "a Vrije University, Institute for Environmental Research, De Boelelaan, Amsterdam, Netherlands",
+                "e Deltares, Boussinesqweg, Delft, Netherlands",
+                "Vrije University, Institute for Environmental Research, De Boelelaan, Amsterdam, Netherlands; e Deltares, Boussinesqweg, Delft, Netherlands"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "a Vrije University, Institute for Environmental Research, De Boelelaan, Amsterdam, Netherlands",
+                  "institution_ids": [
+                    "https://openalex.org/I865915315"
+                  ]
+                },
+                {
+                  "raw_affiliation_string": "e Deltares, Boussinesqweg, Delft, Netherlands",
+                  "institution_ids": [
+                    "https://openalex.org/I4210103266"
+                  ]
+                },
+                {
+                  "raw_affiliation_string": "Vrije University, Institute for Environmental Research, De Boelelaan, Amsterdam, Netherlands; e Deltares, Boussinesqweg, Delft, Netherlands",
+                  "institution_ids": [
+                    "https://openalex.org/I4210103266",
+                    "https://openalex.org/I865915315"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "last",
+              "author": {
+                "id": "https://openalex.org/A5011004013",
+                "display_name": "Walter Willem Immerzeel",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0002-2010-9543",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0002-2010-9543"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I193662353",
+                  "display_name": "Utrecht University",
+                  "ror": "https://ror.org/04pp8hn57",
+                  "country_code": "NL",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I193662353"
+                  ]
+                }
+              ],
+              "countries": [
+                "NL"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "W. W. Immerzeel",
+              "raw_affiliation_strings": [
+                "Department of Physical Geography, Utrecht University, Utrecht, Netherlands"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Department of Physical Geography, Utrecht University, Utrecht, Netherlands",
+                  "institution_ids": [
+                    "https://openalex.org/I193662353"
+                  ]
+                }
+              ]
+            }
+          ],
+          "institutions": [],
+          "countries_distinct_count": 1,
+          "institutions_distinct_count": 4,
+          "corresponding_author_ids": [
+            "https://openalex.org/A5060837595"
+          ],
+          "corresponding_institution_ids": [
+            "https://openalex.org/I865915315"
+          ],
+          "apc_list": null,
+          "apc_paid": {
+            "value": 1261,
+            "currency": "EUR",
+            "value_usd": 1364
+          },
+          "fwci": 2.8306,
+          "is_authors_truncated": false,
+          "has_fulltext": true,
+          "cited_by_count": 42,
+          "reviewed_by_count": 0,
+          "citation_normalized_percentile": {
+            "value": 0.91995627,
+            "is_in_top_1_percent": false,
+            "is_in_top_10_percent": true
+          },
+          "cited_by_percentile_year": {
+            "min": 96,
+            "max": 97
+          },
+          "biblio": {
+            "volume": "62",
+            "issue": "2",
+            "first_page": "263",
+            "last_page": "288"
+          },
+          "is_retracted": false,
+          "is_pulled": false,
+          "has_ai_disclosure": false,
+          "ai_disclosure": null,
+          "is_paratext": false,
+          "is_xpac": false,
+          "primary_topic": {
+            "id": "https://openalex.org/T10029",
+            "display_name": "Climate variability and models",
+            "score": 0.9922000169754028,
+            "subfield": {
+              "id": "https://openalex.org/subfields/2306",
+              "display_name": "Global and Planetary Change"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/23",
+              "display_name": "Environmental Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          "topics": [
+            {
+              "id": "https://openalex.org/T10029",
+              "display_name": "Climate variability and models",
+              "score": 0.9922000169754028,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T10644",
+              "display_name": "Cryospheric studies and observations",
+              "score": 0.004100000020116568,
+              "subfield": {
+                "id": "https://openalex.org/subfields/1902",
+                "display_name": "Atmospheric Science"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/19",
+                "display_name": "Earth and Planetary Sciences"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T13530",
+              "display_name": "Climate Change and Environmental Impact",
+              "score": 0.0007999999797903001,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            }
+          ],
+          "keywords": [
+            {
+              "id": "https://openalex.org/keywords/high-mountain-asia",
+              "display_name": "High Mountain Asia",
+              "score": 0.9829999804496765
+            },
+            {
+              "id": "https://openalex.org/keywords/global-warming",
+              "display_name": "global warming",
+              "score": 0.5559999942779541
+            },
+            {
+              "id": "https://openalex.org/keywords/precipitation-trends",
+              "display_name": "precipitation trends",
+              "score": 0.8460000157356262
+            },
+            {
+              "id": "https://openalex.org/keywords/compound-extreme-events",
+              "display_name": "compound extreme events",
+              "score": 0.6880000233650208
+            },
+            {
+              "id": "https://openalex.org/keywords/heat-waves",
+              "display_name": "heat waves",
+              "score": 0.9509999752044678
+            },
+            {
+              "id": "https://openalex.org/keywords/extreme-precipitation",
+              "display_name": "heavy rainfall",
+              "score": 0.8059999942779541
+            },
+            {
+              "id": "https://openalex.org/keywords/dry-period",
+              "display_name": "dry period",
+              "score": 0.7839999794960022
+            },
+            {
+              "id": "https://openalex.org/keywords/seasonal-climate-trends",
+              "display_name": "seasonal climate trends",
+              "score": 0.460999995470047
+            },
+            {
+              "id": "https://openalex.org/keywords/era5-reanalysis",
+              "display_name": "ERA5 reanalysis",
+              "score": 0.6150000095367432
+            }
+          ],
+          "concepts": [
+            {
+              "id": "https://openalex.org/C107054158",
+              "wikidata": "https://www.wikidata.org/wiki/Q25257",
+              "display_name": "Precipitation",
+              "level": 2,
+              "score": 0.780936062335968
+            },
+            {
+              "id": "https://openalex.org/C49204034",
+              "wikidata": "https://www.wikidata.org/wiki/Q52139",
+              "display_name": "Climatology",
+              "level": 1,
+              "score": 0.7019259929656982
+            },
+            {
+              "id": "https://openalex.org/C39432304",
+              "wikidata": "https://www.wikidata.org/wiki/Q188847",
+              "display_name": "Environmental science",
+              "level": 0,
+              "score": 0.6508182287216187
+            },
+            {
+              "id": "https://openalex.org/C132651083",
+              "wikidata": "https://www.wikidata.org/wiki/Q7942",
+              "display_name": "Climate change",
+              "level": 2,
+              "score": 0.59068763256073
+            },
+            {
+              "id": "https://openalex.org/C6350597",
+              "wikidata": "https://www.wikidata.org/wiki/Q339495",
+              "display_name": "Altitude (triangle)",
+              "level": 2,
+              "score": 0.58177649974823
+            },
+            {
+              "id": "https://openalex.org/C136996986",
+              "wikidata": "https://www.wikidata.org/wiki/Q42967",
+              "display_name": "Monsoon",
+              "level": 2,
+              "score": 0.5531976819038391
+            },
+            {
+              "id": "https://openalex.org/C115343472",
+              "wikidata": "https://www.wikidata.org/wiki/Q7942",
+              "display_name": "Global warming",
+              "level": 3,
+              "score": 0.49880266189575195
+            },
+            {
+              "id": "https://openalex.org/C186295008",
+              "wikidata": "https://www.wikidata.org/wiki/Q167903",
+              "display_name": "Landslide",
+              "level": 2,
+              "score": 0.4880036413669586
+            },
+            {
+              "id": "https://openalex.org/C100970517",
+              "wikidata": "https://www.wikidata.org/wiki/Q52107",
+              "display_name": "Physical geography",
+              "level": 1,
+              "score": 0.3597135543823242
+            },
+            {
+              "id": "https://openalex.org/C205649164",
+              "wikidata": "https://www.wikidata.org/wiki/Q1071",
+              "display_name": "Geography",
+              "level": 0,
+              "score": 0.24496135115623474
+            },
+            {
+              "id": "https://openalex.org/C127313418",
+              "wikidata": "https://www.wikidata.org/wiki/Q1069",
+              "display_name": "Geology",
+              "level": 0,
+              "score": 0.16233140230178833
+            },
+            {
+              "id": "https://openalex.org/C153294291",
+              "wikidata": "https://www.wikidata.org/wiki/Q25261",
+              "display_name": "Meteorology",
+              "level": 1,
+              "score": 0.0925319492816925
+            },
+            {
+              "id": "https://openalex.org/C187320778",
+              "wikidata": "https://www.wikidata.org/wiki/Q1349130",
+              "display_name": "Geotechnical engineering",
+              "level": 1,
+              "score": 0.0
+            },
+            {
+              "id": "https://openalex.org/C33923547",
+              "wikidata": "https://www.wikidata.org/wiki/Q395",
+              "display_name": "Mathematics",
+              "level": 0,
+              "score": 0.0
+            },
+            {
+              "id": "https://openalex.org/C111368507",
+              "wikidata": "https://www.wikidata.org/wiki/Q43518",
+              "display_name": "Oceanography",
+              "level": 1,
+              "score": 0.0
+            },
+            {
+              "id": "https://openalex.org/C2524010",
+              "wikidata": "https://www.wikidata.org/wiki/Q8087",
+              "display_name": "Geometry",
+              "level": 1,
+              "score": 0.0
+            }
+          ],
+          "mesh": [],
+          "locations_count": 3,
+          "locations": [
+            {
+              "id": "doi:10.1175/jamc-d-21-0045.1",
+              "doi": "https://doi.org/10.1175/jamc-d-21-0045.1",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.1175/jamc-d-21-0045.1",
+              "pdf_url": "https://journals.ametsoc.org/downloadpdf/journals/apme/62/2/JAMC-D-21-0045.1.pdf",
+              "source": {
+                "id": "https://openalex.org/S89108927",
+                "display_name": "Journal of Applied Meteorology and Climatology",
+                "issn_l": "1558-8424",
+                "issn": [
+                  "1558-8424",
+                  "1558-8432"
+                ],
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": true,
+                "is_suspected_hijacked": false,
+                "listed_in": [
+                  "cwts-core",
+                  "dongbi-b",
+                  "jufo-1",
+                  "norway-1",
+                  "poland-100",
+                  "russia-white-list-2",
+                  "vabb-shw"
+                ],
+                "host_organization": "https://openalex.org/P4310320260",
+                "host_organization_name": "American Meteorological Society",
+                "host_organization_lineage": [
+                  "https://openalex.org/P4310320260"
+                ],
+                "host_organization_lineage_names": [
+                  "American Meteorological Society"
+                ],
+                "type": "journal"
+              },
+              "license": "cc-by",
+              "license_id": "https://openalex.org/licenses/cc-by",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Journal of Applied Meteorology and Climatology",
+              "raw_type": "journal-article"
+            },
+            {
+              "id": "pmh:oai:research.vu.nl:openaire/491504c3-d09c-47f5-97b7-f488fb76a66a",
+              "doi": null,
+              "is_oa": true,
+              "landing_page_url": "https://research.vu.nl/en/publications/491504c3-d09c-47f5-97b7-f488fb76a66a",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4306401107",
+                "display_name": "VU Research Portal",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I865915315",
+                "host_organization_name": "Vrije Universiteit Amsterdam",
+                "host_organization_lineage": [
+                  "https://openalex.org/I865915315"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "other-oa",
+              "license_id": "https://openalex.org/licenses/other-oa",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Khanal, S, Tiwari, S, Lutz, A F, v. d. Hurk, B & Immerzeel, W W 2023, 'Historical Climate Trends over High Mountain Asia Derived from ERA5 Reanalysis Data', Journal of Applied Meteorology and Climatology, vol. 62, no. 2, pp. 263-288. https://doi.org/10.1175/JAMC-D-21-0045.1",
+              "raw_type": "info:eu-repo/semantics/article"
+            },
+            {
+              "id": "pmh:oai:dspace.library.uu.nl:1874/428460",
+              "doi": null,
+              "is_oa": true,
+              "landing_page_url": "https://dspace.library.uu.nl/handle/1874/428460",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4306401649",
+                "display_name": "Utrecht University Repository (Utrecht University)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I193662353",
+                "host_organization_name": "Utrecht University",
+                "host_organization_lineage": [
+                  "https://openalex.org/I193662353"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "other-oa",
+              "license_id": "https://openalex.org/licenses/other-oa",
+              "version": "submittedVersion",
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": null,
+              "raw_type": "Article"
+            }
+          ],
+          "best_oa_location": {
+            "id": "doi:10.1175/jamc-d-21-0045.1",
+            "doi": "https://doi.org/10.1175/jamc-d-21-0045.1",
+            "is_oa": true,
+            "landing_page_url": "https://doi.org/10.1175/jamc-d-21-0045.1",
+            "pdf_url": "https://journals.ametsoc.org/downloadpdf/journals/apme/62/2/JAMC-D-21-0045.1.pdf",
+            "source": {
+              "id": "https://openalex.org/S89108927",
+              "display_name": "Journal of Applied Meteorology and Climatology",
+              "issn_l": "1558-8424",
+              "issn": [
+                "1558-8424",
+                "1558-8432"
+              ],
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": true,
+              "is_suspected_hijacked": false,
+              "listed_in": [
+                "cwts-core",
+                "dongbi-b",
+                "jufo-1",
+                "norway-1",
+                "poland-100",
+                "russia-white-list-2",
+                "vabb-shw"
+              ],
+              "host_organization": "https://openalex.org/P4310320260",
+              "host_organization_name": "American Meteorological Society",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310320260"
+              ],
+              "host_organization_lineage_names": [
+                "American Meteorological Society"
+              ],
+              "type": "journal"
+            },
+            "license": "cc-by",
+            "license_id": "https://openalex.org/licenses/cc-by",
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Journal of Applied Meteorology and Climatology",
+            "raw_type": "journal-article"
+          },
+          "sustainable_development_goals": [
+            {
+              "score": 1.0,
+              "display_name": "Climate action",
+              "id": "https://metadata.un.org/sdg/13"
+            }
+          ],
+          "study_designs": [],
+          "awards": [
+            {
+              "id": "https://openalex.org/G434337789",
+              "display_name": null,
+              "funder_award_id": "HORIZON2020",
+              "funder_id": "https://openalex.org/F4320320300",
+              "funder_display_name": "European Commission"
+            },
+            {
+              "id": "https://openalex.org/G5764984294",
+              "display_name": null,
+              "funder_award_id": "XDA20100300",
+              "funder_id": "https://openalex.org/F4320321133",
+              "funder_display_name": "Chinese Academy of Sciences"
+            },
+            {
+              "id": "https://openalex.org/G6441889913",
+              "display_name": "A Large-Scale Systems Approach to Flood Risk Assessment and Management",
+              "funder_award_id": "676027",
+              "funder_id": "https://openalex.org/F4320320300",
+              "funder_display_name": "European Commission"
+            }
+          ],
+          "funders": [
+            {
+              "id": "https://openalex.org/F4320320300",
+              "display_name": "European Commission",
+              "ror": "https://ror.org/00k4n6c32"
+            },
+            {
+              "id": "https://openalex.org/F4320321133",
+              "display_name": "Chinese Academy of Sciences",
+              "ror": "https://ror.org/034t30j35"
+            }
+          ],
+          "has_content": {
+            "pdf": true,
+            "grobid_xml": true
+          },
+          "content_urls": {
+            "pdf": "https://content.openalex.org/works/W4322628343.pdf",
+            "grobid_xml": "https://content.openalex.org/works/W4322628343.grobid-xml"
+          },
+          "referenced_works_count": 176,
+          "referenced_works": [
+            "https://openalex.org/W1516248698",
+            "https://openalex.org/W1568694182",
+            "https://openalex.org/W1570887727",
+            "https://openalex.org/W1625949124",
+            "https://openalex.org/W1639620002",
+            "https://openalex.org/W1650177443",
+            "https://openalex.org/W1672852929",
+            "https://openalex.org/W1693067445",
+            "https://openalex.org/W1860446517",
+            "https://openalex.org/W1925425840",
+            "https://openalex.org/W1929725744",
+            "https://openalex.org/W1961672453",
+            "https://openalex.org/W1963529460",
+            "https://openalex.org/W1963640185",
+            "https://openalex.org/W1969731347",
+            "https://openalex.org/W1970327765",
+            "https://openalex.org/W1972285425",
+            "https://openalex.org/W1973200177",
+            "https://openalex.org/W1975117422",
+            "https://openalex.org/W1976358361",
+            "https://openalex.org/W1979249420",
+            "https://openalex.org/W1980826815",
+            "https://openalex.org/W1982518595",
+            "https://openalex.org/W1985184516",
+            "https://openalex.org/W1985969131",
+            "https://openalex.org/W1990504257",
+            "https://openalex.org/W1990825125",
+            "https://openalex.org/W1995622703",
+            "https://openalex.org/W2000257837",
+            "https://openalex.org/W2002926103",
+            "https://openalex.org/W2005088832",
+            "https://openalex.org/W2005308331",
+            "https://openalex.org/W2007669466",
+            "https://openalex.org/W2012881663",
+            "https://openalex.org/W2013708248",
+            "https://openalex.org/W2016029848",
+            "https://openalex.org/W2017793249",
+            "https://openalex.org/W2018764772",
+            "https://openalex.org/W2021530952",
+            "https://openalex.org/W2022560935",
+            "https://openalex.org/W2022860573",
+            "https://openalex.org/W2025412377",
+            "https://openalex.org/W2025919700",
+            "https://openalex.org/W2028081603",
+            "https://openalex.org/W2028999185",
+            "https://openalex.org/W2036125646",
+            "https://openalex.org/W2038716572",
+            "https://openalex.org/W2039023069",
+            "https://openalex.org/W2044165646",
+            "https://openalex.org/W2048273455",
+            "https://openalex.org/W2048329679",
+            "https://openalex.org/W2049603423",
+            "https://openalex.org/W2050198538",
+            "https://openalex.org/W2051693931",
+            "https://openalex.org/W2051817718",
+            "https://openalex.org/W2053910628",
+            "https://openalex.org/W2057571429",
+            "https://openalex.org/W2059707707",
+            "https://openalex.org/W2066907097",
+            "https://openalex.org/W2070528371",
+            "https://openalex.org/W2078852068",
+            "https://openalex.org/W2079078125",
+            "https://openalex.org/W2082291024",
+            "https://openalex.org/W2082816525",
+            "https://openalex.org/W2085585287",
+            "https://openalex.org/W2093388432",
+            "https://openalex.org/W2098322019",
+            "https://openalex.org/W2099644586",
+            "https://openalex.org/W2101394945",
+            "https://openalex.org/W2104157175",
+            "https://openalex.org/W2105591794",
+            "https://openalex.org/W2107680164",
+            "https://openalex.org/W2113951488",
+            "https://openalex.org/W2121745948",
+            "https://openalex.org/W2122848956",
+            "https://openalex.org/W2125741498",
+            "https://openalex.org/W2133894646",
+            "https://openalex.org/W2134702259",
+            "https://openalex.org/W2136488638",
+            "https://openalex.org/W2137446795",
+            "https://openalex.org/W2141442289",
+            "https://openalex.org/W2147416393",
+            "https://openalex.org/W2148331154",
+            "https://openalex.org/W2150580963",
+            "https://openalex.org/W2153301836",
+            "https://openalex.org/W2153326603",
+            "https://openalex.org/W2153544489",
+            "https://openalex.org/W2156439213",
+            "https://openalex.org/W2160917851",
+            "https://openalex.org/W2165306075",
+            "https://openalex.org/W2169245074",
+            "https://openalex.org/W2170280355",
+            "https://openalex.org/W2171675471",
+            "https://openalex.org/W2174243311",
+            "https://openalex.org/W2203757945",
+            "https://openalex.org/W2261645655",
+            "https://openalex.org/W2318680928",
+            "https://openalex.org/W2326509726",
+            "https://openalex.org/W2397311736",
+            "https://openalex.org/W2410135257",
+            "https://openalex.org/W2506083926",
+            "https://openalex.org/W2509507403",
+            "https://openalex.org/W2514270415",
+            "https://openalex.org/W2521529765",
+            "https://openalex.org/W2545223525",
+            "https://openalex.org/W2547427275",
+            "https://openalex.org/W2555442175",
+            "https://openalex.org/W2559757886",
+            "https://openalex.org/W2572798469",
+            "https://openalex.org/W2583989407",
+            "https://openalex.org/W2597216225",
+            "https://openalex.org/W2599648539",
+            "https://openalex.org/W2616483903",
+            "https://openalex.org/W2619120731",
+            "https://openalex.org/W2740973936",
+            "https://openalex.org/W2743601199",
+            "https://openalex.org/W2744605110",
+            "https://openalex.org/W2752836859",
+            "https://openalex.org/W2755224296",
+            "https://openalex.org/W2758336036",
+            "https://openalex.org/W2769041836",
+            "https://openalex.org/W2776567945",
+            "https://openalex.org/W2778573305",
+            "https://openalex.org/W2793695946",
+            "https://openalex.org/W2807782417",
+            "https://openalex.org/W2890739257",
+            "https://openalex.org/W2904020421",
+            "https://openalex.org/W2907467315",
+            "https://openalex.org/W2908335074",
+            "https://openalex.org/W2908498484",
+            "https://openalex.org/W2909326392",
+            "https://openalex.org/W2924154667",
+            "https://openalex.org/W2935256557",
+            "https://openalex.org/W2944042389",
+            "https://openalex.org/W2946181087",
+            "https://openalex.org/W2946559426",
+            "https://openalex.org/W2952140053",
+            "https://openalex.org/W2953220025",
+            "https://openalex.org/W2954278476",
+            "https://openalex.org/W2955154202",
+            "https://openalex.org/W2964271610",
+            "https://openalex.org/W2970882890",
+            "https://openalex.org/W2981764160",
+            "https://openalex.org/W2983970905",
+            "https://openalex.org/W2992210793",
+            "https://openalex.org/W2997758357",
+            "https://openalex.org/W2998975905",
+            "https://openalex.org/W3003669653",
+            "https://openalex.org/W3005813145",
+            "https://openalex.org/W3006071021",
+            "https://openalex.org/W3009095192",
+            "https://openalex.org/W3016343593",
+            "https://openalex.org/W3017283281",
+            "https://openalex.org/W3022490421",
+            "https://openalex.org/W3025949386",
+            "https://openalex.org/W3028000673",
+            "https://openalex.org/W3034056829",
+            "https://openalex.org/W3041727426",
+            "https://openalex.org/W3045527847",
+            "https://openalex.org/W3085051861",
+            "https://openalex.org/W3095258848",
+            "https://openalex.org/W3096283719",
+            "https://openalex.org/W3117355275",
+            "https://openalex.org/W3117750948",
+            "https://openalex.org/W3117963717",
+            "https://openalex.org/W3119941428",
+            "https://openalex.org/W3134656743",
+            "https://openalex.org/W3161104803",
+            "https://openalex.org/W3174540719",
+            "https://openalex.org/W3180447170",
+            "https://openalex.org/W3183301022",
+            "https://openalex.org/W4200229148",
+            "https://openalex.org/W4223497127",
+            "https://openalex.org/W4281489598",
+            "https://openalex.org/W4282963590",
+            "https://openalex.org/W4284971022"
+          ],
+          "related_works": [
+            "https://openalex.org/W3093063979",
+            "https://openalex.org/W4392139620",
+            "https://openalex.org/W3041727426",
+            "https://openalex.org/W7222827969",
+            "https://openalex.org/W7204994375",
+            "https://openalex.org/W4281666939",
+            "https://openalex.org/W6902648780",
+            "https://openalex.org/W4220946973",
+            "https://openalex.org/W2614355599",
+            "https://openalex.org/W7171564535"
+          ],
+          "abstract_inverted_index": {
+            "The": [
+              0,
+              125,
+              143,
+              165
+            ],
+            "climate": [
+              1,
+              92
+            ],
+            "of": [
+              2,
+              50,
+              58,
+              74,
+              123,
+              136,
+              145,
+              163,
+              204,
+              215
+            ],
+            "High": [
+              3
+            ],
+            "Mountain": [
+              4
+            ],
+            "Asia": [
+              5
+            ],
+            "(HMA)": [
+              6
+            ],
+            "has": [
+              7
+            ],
+            "changed": [
+              8
+            ],
+            "in": [
+              9,
+              64,
+              75,
+              80,
+              87,
+              102,
+              133,
+              141,
+              154,
+              160,
+              196,
+              202,
+              211,
+              224
+            ],
+            "recent": [
+              10
+            ],
+            "decades.": [
+              11
+            ],
+            "While": [
+              12
+            ],
+            "the": [
+              13,
+              23,
+              47,
+              51,
+              61,
+              85,
+              98,
+              120,
+              134,
+              197,
+              212
+            ],
+            "temperature": [
+              14,
+              187
+            ],
+            "is": [
+              15,
+              179,
+              194
+            ],
+            "consistently": [
+              16
+            ],
+            "increasing": [
+              17,
+              131,
+              180
+            ],
+            "at": [
+              18
+            ],
+            "a": [
+              19,
+              55,
+              71,
+              128,
+              170
+            ],
+            "higher": [
+              20,
+              48
+            ],
+            "rate": [
+              21
+            ],
+            "than": [
+              22,
+              159
+            ],
+            "global": [
+              24
+            ],
+            "warming": [
+              25,
+              38,
+              115
+            ],
+            "rate,": [
+              26
+            ],
+            "precipitation": [
+              27,
+              149,
+              185
+            ],
+            "changes": [
+              28,
+              86,
+              201
+            ],
+            "are": [
+              29,
+              54,
+              68
+            ],
+            "inconsistent,": [
+              30
+            ],
+            "with": [
+              31,
+              147
+            ],
+            "substantial": [
+              32,
+              209
+            ],
+            "temporal": [
+              33
+            ],
+            "and": [
+              34,
+              90,
+              94,
+              116,
+              156,
+              175,
+              178,
+              186,
+              221,
+              229
+            ],
+            "spatial": [
+              35
+            ],
+            "variation.": [
+              36
+            ],
+            "Climate": [
+              37
+            ],
+            "will": [
+              39
+            ],
+            "have": [
+              40
+            ],
+            "enormous": [
+              41
+            ],
+            "consequences": [
+              42
+            ],
+            "for": [
+              43,
+              60,
+              181
+            ],
+            "hydroclimatic": [
+              44
+            ],
+            "extremes.": [
+              45
+            ],
+            "For": [
+              46
+            ],
+            "altitudes": [
+              49
+            ],
+            "HMA,": [
+              52
+            ],
+            "which": [
+              53,
+              223
+            ],
+            "significant": [
+              56,
+              130,
+              152
+            ],
+            "source": [
+              57
+            ],
+            "water": [
+              59
+            ],
+            "large": [
+              62
+            ],
+            "rivers": [
+              63
+            ],
+            "Asia,": [
+              65
+            ],
+            "often": [
+              66
+            ],
+            "trends": [
+              67,
+              153
+            ],
+            "calculated": [
+              69
+            ],
+            "using": [
+              70,
+              104
+            ],
+            "limited": [
+              72
+            ],
+            "number": [
+              73,
+              144
+            ],
+            "situ": [
+              76
+            ],
+            "observations": [
+              77
+            ],
+            "mainly": [
+              78
+            ],
+            "observed": [
+              79
+            ],
+            "valleys.": [
+              81
+            ],
+            "This": [
+              82
+            ],
+            "study": [
+              83
+            ],
+            "explores": [
+              84
+            ],
+            "mean,": [
+              88
+            ],
+            "extreme,": [
+              89
+            ],
+            "compound-extreme": [
+              91
+            ],
+            "variables": [
+              93
+            ],
+            "their": [
+              95,
+              191
+            ],
+            "seasonality": [
+              96
+            ],
+            "along": [
+              97
+            ],
+            "full": [
+              99
+            ],
+            "altitudinal": [
+              100
+            ],
+            "range": [
+              101
+            ],
+            "HMA": [
+              103
+            ],
+            "daily": [
+              105
+            ],
+            "ERA5": [
+              106
+            ],
+            "reanalysis": [
+              107
+            ],
+            "data": [
+              108
+            ],
+            "(1979–2018).": [
+              109
+            ],
+            "Our": [
+              110
+            ],
+            "results": [
+              111,
+              126
+            ],
+            "show": [
+              112,
+              188
+            ],
+            "that": [
+              113
+            ],
+            "winter": [
+              114
+            ],
+            "summer": [
+              117
+            ],
+            "wetting": [
+              118
+            ],
+            "dominate": [
+              119
+            ],
+            "interior": [
+              121
+            ],
+            "part": [
+              122
+            ],
+            "HMA.": [
+              124,
+              142,
+              164
+            ],
+            "indicate": [
+              127
+            ],
+            "coherent": [
+              129,
+              195
+            ],
+            "trend": [
+              132
+            ],
+            "occurrence": [
+              135,
+              168,
+              193,
+              214
+            ],
+            "heatwaves": [
+              137
+            ],
+            "across": [
+              138
+            ],
+            "all": [
+              139
+            ],
+            "regions": [
+              140,
+              177
+            ],
+            "days": [
+              146
+            ],
+            "heavy": [
+              148
+            ],
+            "shows": [
+              150,
+              169
+            ],
+            "more": [
+              151
+            ],
+            "southern": [
+              155
+            ],
+            "eastern": [
+              157
+            ],
+            "basins": [
+              158
+            ],
+            "other": [
+              161
+            ],
+            "areas": [
+              162
+            ],
+            "dry": [
+              166
+            ],
+            "period": [
+              167
+            ],
+            "distinct": [
+              171
+            ],
+            "demarcation": [
+              172
+            ],
+            "between": [
+              173
+            ],
+            "lower-": [
+              174
+            ],
+            "higher-altitude": [
+              176
+            ],
+            "most": [
+              182
+            ],
+            "basins.": [
+              183,
+              199
+            ],
+            "Although": [
+              184
+            ],
+            "variable": [
+              189
+            ],
+            "tendencies,": [
+              190
+            ],
+            "compound": [
+              192
+            ],
+            "monsoon-dominated": [
+              198
+            ],
+            "These": [
+              200
+            ],
+            "indicators": [
+              203
+            ],
+            "climatic": [
+              205
+            ],
+            "extremes": [
+              206
+            ],
+            "may": [
+              207
+            ],
+            "imply": [
+              208
+            ],
+            "increases": [
+              210
+            ],
+            "future": [
+              213
+            ],
+            "hazards": [
+              216
+            ],
+            "such": [
+              217
+            ],
+            "as": [
+              218
+            ],
+            "floods,": [
+              219
+            ],
+            "landslides,": [
+              220
+            ],
+            "droughts,": [
+              222
+            ],
+            "turn": [
+              225
+            ],
+            "impact": [
+              226
+            ],
+            "economic": [
+              227
+            ],
+            "production": [
+              228
+            ],
+            "infrastructure.": [
+              230
+            ]
+          },
+          "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4322628343",
+          "counts_by_year": [
+            {
+              "year": 2026,
+              "cited_by_count": 17
+            },
+            {
+              "year": 2025,
+              "cited_by_count": 15
+            },
+            {
+              "year": 2024,
+              "cited_by_count": 6
+            },
+            {
+              "year": 2023,
+              "cited_by_count": 4
+            }
+          ],
+          "updated_date": "2026-12-11T08:11:17.765722",
+          "created_date": "2023-03-01T00:00:00"
+        }
+      ],
+      "group_by": []
+    }
+  }
+}

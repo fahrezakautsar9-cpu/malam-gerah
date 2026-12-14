@@ -1,0 +1,122 @@
+[
+  {
+    "check": "every frozen computational setting rejects unsupported changes",
+    "status": "pass"
+  },
+  {
+    "check": "unique nightly station-date keys",
+    "status": "pass"
+  },
+  {
+    "check": "unique selected hourly slots",
+    "status": "pass"
+  },
+  {
+    "check": "eight-hour target uses exactly eight measurements",
+    "status": "pass"
+  },
+  {
+    "check": "target reconciles to hourly observations",
+    "status": "pass"
+  },
+  {
+    "check": "previous-night feature respects calendar gaps",
+    "status": "pass"
+  },
+  {
+    "check": "input 12:00 never uses later observation",
+    "status": "pass"
+  },
+  {
+    "check": "input 14:00 never uses later observation",
+    "status": "pass"
+  },
+  {
+    "check": "input 16:00 never uses later observation",
+    "status": "pass"
+  },
+  {
+    "check": "only 2024-2025 used for final test",
+    "status": "pass"
+  },
+  {
+    "check": "monthly thresholds use training outcomes only",
+    "status": "pass"
+  },
+  {
+    "check": "future outcome mutation cannot change training thresholds",
+    "status": "pass"
+  },
+  {
+    "check": "exported primary metric reconciles to decisions",
+    "status": "pass"
+  },
+  {
+    "check": "A exported choices match score ranking",
+    "status": "pass"
+  },
+  {
+    "check": "A daily true positives reconcile",
+    "status": "pass"
+  },
+  {
+    "check": "A saved model reproduces exported scores",
+    "status": "pass"
+  },
+  {
+    "check": "A test outcomes cannot enter prediction inputs",
+    "status": "pass"
+  },
+  {
+    "check": "A daily cutoff comes only from shared 2023 inputs",
+    "status": "pass"
+  },
+  {
+    "check": "A calibration bounds and membership reconcile to validation-only bins",
+    "status": "pass"
+  },
+  {
+    "check": "B exported choices match score ranking",
+    "status": "pass"
+  },
+  {
+    "check": "B daily true positives reconcile",
+    "status": "pass"
+  },
+  {
+    "check": "B saved model reproduces exported scores",
+    "status": "pass"
+  },
+  {
+    "check": "B test outcomes cannot enter prediction inputs",
+    "status": "pass"
+  },
+  {
+    "check": "B daily cutoff comes only from shared 2023 inputs",
+    "status": "pass"
+  },
+  {
+    "check": "B calibration bounds and membership reconcile to validation-only bins",
+    "status": "pass"
+  },
+  {
+    "check": "every primary bootstrap replication was valid",
+    "status": "pass"
+  },
+  {
+    "check": "matched pairs never reuse a night",
+    "status": "pass"
+  },
+  {
+    "check": "all matched pairs satisfy prespecified criteria",
+    "status": "pass"
+  },
+  {
+    "check": "all dashboard manifest hashes reconcile",
+    "status": "pass"
+  },
+  {
+    "check": "dashboard JSON contains no NaN or Infinity",
+    "status": "pass"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "year": 2024,
+    "budget": 0.1,
+    "A": {
+      "n": 316,
+      "events": 100,
+      "selections": 31,
+      "tp": 19,
+      "fp": 12,
+      "fn": 81,
+      "tn": 204,
+      "precision": 0.6129032258064516,
+      "recall": 0.19
+    },
+    "B": {
+      "n": 316,
+      "events": 100,
+      "selections": 31,
+      "tp": 20,
+      "fp": 11,
+      "fn": 80,
+      "tn": 205,
+      "precision": 0.6451612903225806,
+      "recall": 0.2
+    },
+    "extra": 7,
+    "lost": 6,
+    "net": 1,
+    "delta": 3.225806451612903,
+    "both_found": 13,
+    "both_missed": 74
+  },
+  {
+    "year": 2025,
+    "budget": 0.1,
+    "A": {
+      "n": 337,
+      "events": 30,
+      "selections": 33,
+      "tp": 6,
+      "fp": 27,
+      "fn": 24,
+      "tn": 280,
+      "precision": 0.18181818181818182,
+      "recall": 0.2
+    },
+    "B": {
+      "n": 337,
+      "events": 30,
+      "selections": 33,
+      "tp": 5,
+      "fp": 28,
+      "fn": 25,
+      "tn": 279,
+      "precision": 0.15151515151515152,
+      "recall": 0.16666666666666666
+    },
+    "extra": 2,
+    "lost": 3,
+    "net": -1,
+    "delta": -3.0303030303030303,
+    "both_found": 3,
+    "both_missed": 22
+  }
+]

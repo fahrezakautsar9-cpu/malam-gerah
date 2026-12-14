@@ -1,0 +1,3824 @@
+{
+  "query": "Heat wave trends in Southeast Asia during 1979–2018: The impact of humidity",
+  "date": "2026-12-13",
+  "crossref": {
+    "error": "JSONDecodeError"
+  },
+  "openalex": {
+    "status": 200,
+    "response": {
+      "meta": {
+        "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+        "count": 2440,
+        "db_response_time_ms": 440,
+        "page": 1,
+        "per_page": 3,
+        "groups_count": null,
+        "x_query": {
+          "oql": "get works with (Heat wave trends in Southeast Asia during 1979–2018: The impact of humidity) in the title, abstract, or full text",
+          "x_new_oql": "get works with (Heat wave trends in Southeast Asia during 1979–2018: The impact of humidity) in the title, abstract, or full text",
+          "oqo": {
+            "get_rows": "works",
+            "filter_rows": [
+              {
+                "column_id": "fulltext.search",
+                "value": "Heat wave trends in Southeast Asia during 1979–2018: The impact of humidity",
+                "operator": "has"
+              }
+            ]
+          },
+          "url": "/works?filter=fulltext.search:Heat wave trends in Southeast Asia during 1979%E2%80%932018: The impact of humidity&per_page=3",
+          "order": "best matches first",
+          "order_default": true
+        },
+        "cost_usd": 0.001
+      },
+      "results": [
+        {
+          "id": "https://openalex.org/W3012020662",
+          "doi": "https://doi.org/10.1016/j.scitotenv.2020.137664",
+          "title": "Heat wave trends in Southeast Asia during 1979–2018: The impact of humidity",
+          "display_name": "Heat wave trends in Southeast Asia during 1979–2018: The impact of humidity",
+          "alternate_titles": [],
+          "relevance_score": 492.1239,
+          "publication_year": 2020,
+          "publication_date": "2020-03-08",
+          "publication_date_precision": "day",
+          "ids": {
+            "openalex": "https://openalex.org/W3012020662",
+            "doi": "https://doi.org/10.1016/j.scitotenv.2020.137664",
+            "mag": "3012020662",
+            "pmid": "https://pubmed.ncbi.nlm.nih.gov/32182463"
+          },
+          "language": "en",
+          "primary_location": {
+            "id": "doi:10.1016/j.scitotenv.2020.137664",
+            "doi": "https://doi.org/10.1016/j.scitotenv.2020.137664",
+            "is_oa": false,
+            "landing_page_url": "https://doi.org/10.1016/j.scitotenv.2020.137664",
+            "pdf_url": null,
+            "source": {
+              "id": "https://openalex.org/S86852077",
+              "display_name": "The Science of The Total Environment",
+              "issn_l": "0048-9697",
+              "issn": [
+                "0048-9697",
+                "1879-1026"
+              ],
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": true,
+              "is_suspected_hijacked": false,
+              "listed_in": [
+                "anvur-class-a",
+                "anvur-scientific",
+                "cwts-core",
+                "jufo-2",
+                "medline",
+                "norway-2",
+                "poland-200",
+                "russia-white-list-1",
+                "vabb-shw"
+              ],
+              "host_organization": "https://openalex.org/P4310320990",
+              "host_organization_name": "Elsevier BV",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310320990"
+              ],
+              "host_organization_lineage_names": [
+                "Elsevier BV"
+              ],
+              "type": "journal"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Science of The Total Environment",
+            "raw_type": "journal-article"
+          },
+          "parent_works": [],
+          "lineage": [
+            "https://openalex.org/W3012020662"
+          ],
+          "child_works_count": 0,
+          "pull_notice_works": [],
+          "type": "article",
+          "is_traditional": true,
+          "indexed_in": [
+            "crossref",
+            "pubmed"
+          ],
+          "open_access": {
+            "is_oa": false,
+            "oa_status": "closed",
+            "oa_url": null,
+            "any_repository_has_fulltext": false
+          },
+          "authorships": [
+            {
+              "author_position": "first",
+              "author": {
+                "id": "https://openalex.org/A5069236689",
+                "display_name": "Xian‐Xiang Li",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0002-8688-6206",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0002-8688-6206"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I157773358",
+                  "display_name": "Sun Yat-sen University",
+                  "ror": "https://ror.org/0064kty71",
+                  "country_code": "CN",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I157773358"
+                  ]
+                },
+                {
+                  "id": "https://openalex.org/I4391012567",
+                  "display_name": "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai)",
+                  "ror": "https://ror.org/03swgqh13",
+                  "country_code": "CN",
+                  "type": "facility",
+                  "lineage": [
+                    "https://openalex.org/I4391012567"
+                  ]
+                }
+              ],
+              "countries": [
+                "CN"
+              ],
+              "is_corresponding": true,
+              "contributor_roles": [],
+              "raw_author_name": "Xian-Xiang Li",
+              "raw_affiliation_strings": [
+                "School of Atmospheric Sciences, Sun Yat-sen University, China; Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai), China; Guangdong Province Key Laboratory for Climate Change and Natural Disaster Studies, Sun Yat-sen University, China. Electronic address: lixx98@mail.sysu.edu.cn",
+                "Guangdong Province Key Laboratory for Climate Change and Natural Disaster Studies, Sun Yat-sen University, China",
+                "School of Atmospheric Sciences, Sun Yat-sen University, China",
+                "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai), China"
+              ],
+              "raw_orcid": "https://orcid.org/0000-0002-8688-6206",
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "School of Atmospheric Sciences, Sun Yat-sen University, China; Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai), China; Guangdong Province Key Laboratory for Climate Change and Natural Disaster Studies, Sun Yat-sen University, China. Electronic address: lixx98@mail.sysu.edu.cn",
+                  "institution_ids": [
+                    "https://openalex.org/I157773358",
+                    "https://openalex.org/I4391012567"
+                  ]
+                },
+                {
+                  "raw_affiliation_string": "Guangdong Province Key Laboratory for Climate Change and Natural Disaster Studies, Sun Yat-sen University, China",
+                  "institution_ids": [
+                    "https://openalex.org/I157773358"
+                  ]
+                },
+                {
+                  "raw_affiliation_string": "School of Atmospheric Sciences, Sun Yat-sen University, China",
+                  "institution_ids": [
+                    "https://openalex.org/I157773358"
+                  ]
+                },
+                {
+                  "raw_affiliation_string": "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai), China",
+                  "institution_ids": [
+                    "https://openalex.org/I4391012567"
+                  ]
+                }
+              ]
+            }
+          ],
+          "institutions": [],
+          "countries_distinct_count": 1,
+          "institutions_distinct_count": 2,
+          "corresponding_author_ids": [
+            "https://openalex.org/A5069236689"
+          ],
+          "corresponding_institution_ids": [
+            "https://openalex.org/I157773358",
+            "https://openalex.org/I4391012567"
+          ],
+          "apc_list": {
+            "value": 3400,
+            "currency": "USD",
+            "value_usd": 3400
+          },
+          "apc_paid": null,
+          "fwci": 3.7853,
+          "is_authors_truncated": false,
+          "has_fulltext": false,
+          "cited_by_count": 126,
+          "reviewed_by_count": 0,
+          "citation_normalized_percentile": {
+            "value": 0.94838347,
+            "is_in_top_1_percent": false,
+            "is_in_top_10_percent": true
+          },
+          "cited_by_percentile_year": {
+            "min": 98,
+            "max": 99
+          },
+          "biblio": {
+            "volume": "721",
+            "issue": null,
+            "first_page": "137664",
+            "last_page": "137664"
+          },
+          "is_retracted": false,
+          "is_pulled": false,
+          "has_ai_disclosure": false,
+          "ai_disclosure": null,
+          "is_paratext": false,
+          "is_xpac": false,
+          "primary_topic": {
+            "id": "https://openalex.org/T10029",
+            "display_name": "Climate variability and models",
+            "score": 0.9976000189781189,
+            "subfield": {
+              "id": "https://openalex.org/subfields/2306",
+              "display_name": "Global and Planetary Change"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/23",
+              "display_name": "Environmental Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          "topics": [
+            {
+              "id": "https://openalex.org/T10029",
+              "display_name": "Climate variability and models",
+              "score": 0.9976000189781189,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T13530",
+              "display_name": "Climate Change and Environmental Impact",
+              "score": 0.0008999999845400453,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T11186",
+              "display_name": "Hydrology and Drought Analysis",
+              "score": 0.0007999999797903001,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            }
+          ],
+          "keywords": [
+            {
+              "id": "https://openalex.org/keywords/heat-waves",
+              "display_name": "heat waves",
+              "score": 0.9729999899864197
+            },
+            {
+              "id": "https://openalex.org/keywords/southeast-asia",
+              "display_name": "Southeast Asia",
+              "score": 0.7820000052452087
+            },
+            {
+              "id": "https://openalex.org/keywords/humidity",
+              "display_name": "humidity",
+              "score": 0.859000027179718
+            },
+            {
+              "id": "https://openalex.org/keywords/wet-bulb-temperature",
+              "display_name": "wet-bulb temperature",
+              "score": 0.9950000047683716
+            },
+            {
+              "id": "https://openalex.org/keywords/dry-bulb-temperature",
+              "display_name": "dry bulb temperature",
+              "score": 0.996999979019165
+            },
+            {
+              "id": "https://openalex.org/keywords/nighttime-warming",
+              "display_name": "nighttime warming",
+              "score": 0.7179999947547913
+            },
+            {
+              "id": "https://openalex.org/keywords/el-nino",
+              "display_name": "El Niño",
+              "score": 0.781000018119812
+            },
+            {
+              "id": "https://openalex.org/keywords/indian-ocean-dipole",
+              "display_name": "Indian Ocean Dipole",
+              "score": 1.0
+            },
+            {
+              "id": "https://openalex.org/keywords/heatwave-trends",
+              "display_name": "heatwave trends",
+              "score": 0.7670000195503235
+            },
+            {
+              "id": "https://openalex.org/keywords/era5-reanalysis",
+              "display_name": "ERA5 reanalysis",
+              "score": 0.7910000085830688
+            },
+            {
+              "id": "https://openalex.org/keywords/indo-china-peninsula",
+              "display_name": "Indo-China Peninsula",
+              "score": 0.6069999933242798
+            },
+            {
+              "id": "https://openalex.org/keywords/malay-peninsula",
+              "display_name": "Malay Peninsula",
+              "score": 0.9929999709129333
+            }
+          ],
+          "concepts": [
+            {
+              "id": "https://openalex.org/C2991987753",
+              "wikidata": "https://www.wikidata.org/wiki/Q18758",
+              "display_name": "Malay peninsula",
+              "level": 2,
+              "score": 0.6008509397506714
+            },
+            {
+              "id": "https://openalex.org/C39432304",
+              "wikidata": "https://www.wikidata.org/wiki/Q188847",
+              "display_name": "Environmental science",
+              "level": 0,
+              "score": 0.5303837656974792
+            },
+            {
+              "id": "https://openalex.org/C151420433",
+              "wikidata": "https://www.wikidata.org/wiki/Q180600",
+              "display_name": "Humidity",
+              "level": 2,
+              "score": 0.5225131511688232
+            },
+            {
+              "id": "https://openalex.org/C162569806",
+              "wikidata": "https://www.wikidata.org/wiki/Q15147130",
+              "display_name": "Wet-bulb temperature",
+              "level": 3,
+              "score": 0.5168307423591614
+            },
+            {
+              "id": "https://openalex.org/C3019398675",
+              "wikidata": "https://www.wikidata.org/wiki/Q11708",
+              "display_name": "Southeast asia",
+              "level": 2,
+              "score": 0.4704904556274414
+            },
+            {
+              "id": "https://openalex.org/C49204034",
+              "wikidata": "https://www.wikidata.org/wiki/Q52139",
+              "display_name": "Climatology",
+              "level": 1,
+              "score": 0.45582330226898193
+            },
+            {
+              "id": "https://openalex.org/C205649164",
+              "wikidata": "https://www.wikidata.org/wiki/Q1071",
+              "display_name": "Geography",
+              "level": 0,
+              "score": 0.36667346954345703
+            },
+            {
+              "id": "https://openalex.org/C153294291",
+              "wikidata": "https://www.wikidata.org/wiki/Q25261",
+              "display_name": "Meteorology",
+              "level": 1,
+              "score": 0.22515112161636353
+            },
+            {
+              "id": "https://openalex.org/C127313418",
+              "wikidata": "https://www.wikidata.org/wiki/Q1069",
+              "display_name": "Geology",
+              "level": 0,
+              "score": 0.19465965032577515
+            },
+            {
+              "id": "https://openalex.org/C95457728",
+              "wikidata": "https://www.wikidata.org/wiki/Q309",
+              "display_name": "History",
+              "level": 0,
+              "score": 0.07623231410980225
+            },
+            {
+              "id": "https://openalex.org/C195244886",
+              "wikidata": "https://www.wikidata.org/wiki/Q41493",
+              "display_name": "Ancient history",
+              "level": 1,
+              "score": 0.0
+            }
+          ],
+          "mesh": [],
+          "locations_count": 2,
+          "locations": [
+            {
+              "id": "doi:10.1016/j.scitotenv.2020.137664",
+              "doi": "https://doi.org/10.1016/j.scitotenv.2020.137664",
+              "is_oa": false,
+              "landing_page_url": "https://doi.org/10.1016/j.scitotenv.2020.137664",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S86852077",
+                "display_name": "The Science of The Total Environment",
+                "issn_l": "0048-9697",
+                "issn": [
+                  "0048-9697",
+                  "1879-1026"
+                ],
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": true,
+                "is_suspected_hijacked": false,
+                "listed_in": [
+                  "anvur-class-a",
+                  "anvur-scientific",
+                  "cwts-core",
+                  "jufo-2",
+                  "medline",
+                  "norway-2",
+                  "poland-200",
+                  "russia-white-list-1",
+                  "vabb-shw"
+                ],
+                "host_organization": "https://openalex.org/P4310320990",
+                "host_organization_name": "Elsevier BV",
+                "host_organization_lineage": [
+                  "https://openalex.org/P4310320990"
+                ],
+                "host_organization_lineage_names": [
+                  "Elsevier BV"
+                ],
+                "type": "journal"
+              },
+              "license": null,
+              "license_id": null,
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Science of The Total Environment",
+              "raw_type": "journal-article"
+            },
+            {
+              "id": "pmid:32182463",
+              "doi": null,
+              "is_oa": false,
+              "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/32182463",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4306525036",
+                "display_name": "PubMed",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I1299303238",
+                "host_organization_name": "National Institutes of Health",
+                "host_organization_lineage": [
+                  "https://openalex.org/I1299303238"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": null,
+              "license_id": null,
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "The Science of the total environment",
+              "raw_type": "Journal Article"
+            }
+          ],
+          "best_oa_location": null,
+          "sustainable_development_goals": [
+            {
+              "id": "https://metadata.un.org/sdg/13",
+              "display_name": "Climate action",
+              "score": 0.9786999821662903
+            }
+          ],
+          "study_designs": [],
+          "awards": [],
+          "funders": [
+            {
+              "id": "https://openalex.org/F4320320709",
+              "display_name": "National Research Foundation Singapore",
+              "ror": "https://ror.org/03cpyc314"
+            },
+            {
+              "id": "https://openalex.org/F4320321160",
+              "display_name": "Sun Yat-sen University",
+              "ror": "https://ror.org/0064kty71"
+            }
+          ],
+          "has_content": {
+            "grobid_xml": false,
+            "pdf": false
+          },
+          "content_urls": null,
+          "referenced_works_count": 57,
+          "referenced_works": [
+            "https://openalex.org/W1533882250",
+            "https://openalex.org/W1959213299",
+            "https://openalex.org/W1972285425",
+            "https://openalex.org/W1982753436",
+            "https://openalex.org/W1996338571",
+            "https://openalex.org/W1997566024",
+            "https://openalex.org/W2000257837",
+            "https://openalex.org/W2007065442",
+            "https://openalex.org/W2018764772",
+            "https://openalex.org/W2040410518",
+            "https://openalex.org/W2040957324",
+            "https://openalex.org/W2053063519",
+            "https://openalex.org/W2058120680",
+            "https://openalex.org/W2067239917",
+            "https://openalex.org/W2082001988",
+            "https://openalex.org/W2086127021",
+            "https://openalex.org/W2086825875",
+            "https://openalex.org/W2094863145",
+            "https://openalex.org/W2099468086",
+            "https://openalex.org/W2121745948",
+            "https://openalex.org/W2127673213",
+            "https://openalex.org/W2167622596",
+            "https://openalex.org/W2220109943",
+            "https://openalex.org/W2260552638",
+            "https://openalex.org/W2280318000",
+            "https://openalex.org/W2318680928",
+            "https://openalex.org/W2578304138",
+            "https://openalex.org/W2596642523",
+            "https://openalex.org/W2604258022",
+            "https://openalex.org/W2611772571",
+            "https://openalex.org/W2622853287",
+            "https://openalex.org/W2626726142",
+            "https://openalex.org/W2736845296",
+            "https://openalex.org/W2740108775",
+            "https://openalex.org/W2741058285",
+            "https://openalex.org/W2741364466",
+            "https://openalex.org/W2755645881",
+            "https://openalex.org/W2763160961",
+            "https://openalex.org/W2771065185",
+            "https://openalex.org/W2771782502",
+            "https://openalex.org/W2775480501",
+            "https://openalex.org/W2777594439",
+            "https://openalex.org/W2785379279",
+            "https://openalex.org/W2791406550",
+            "https://openalex.org/W2795397383",
+            "https://openalex.org/W2795528341",
+            "https://openalex.org/W2807653498",
+            "https://openalex.org/W2888837887",
+            "https://openalex.org/W2893609414",
+            "https://openalex.org/W2898278744",
+            "https://openalex.org/W2902336780",
+            "https://openalex.org/W2906220397",
+            "https://openalex.org/W2945337859",
+            "https://openalex.org/W2956359150",
+            "https://openalex.org/W2968995990",
+            "https://openalex.org/W2969273247",
+            "https://openalex.org/W2999993291"
+          ],
+          "related_works": [
+            "https://openalex.org/W4210641307",
+            "https://openalex.org/W3177260572",
+            "https://openalex.org/W2771782502",
+            "https://openalex.org/W7164007888",
+            "https://openalex.org/W7133561844",
+            "https://openalex.org/W4410558749",
+            "https://openalex.org/W4408653190",
+            "https://openalex.org/W4410996173",
+            "https://openalex.org/W4414236775",
+            "https://openalex.org/W2893609414"
+          ],
+          "abstract_inverted_index": null,
+          "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3012020662",
+          "counts_by_year": [
+            {
+              "year": 2026,
+              "cited_by_count": 24
+            },
+            {
+              "year": 2025,
+              "cited_by_count": 22
+            },
+            {
+              "year": 2024,
+              "cited_by_count": 20
+            },
+            {
+              "year": 2023,
+              "cited_by_count": 19
+            },
+            {
+              "year": 2022,
+              "cited_by_count": 23
+            },
+            {
+              "year": 2021,
+              "cited_by_count": 16
+            },
+            {
+              "year": 2020,
+              "cited_by_count": 2
+            }
+          ],
+          "updated_date": "2026-12-08T11:01:30.141942",
+          "created_date": "2020-03-23T00:00:00"
+        },
+        {
+          "id": "https://openalex.org/W4414421709",
+          "doi": "https://doi.org/10.1080/19475705.2025.2555725",
+          "title": "Spatiotemporal trends of compound extremes and their impacts in Southeast Asia from 1983 to 2022",
+          "display_name": "Spatiotemporal trends of compound extremes and their impacts in Southeast Asia from 1983 to 2022",
+          "alternate_titles": [],
+          "relevance_score": 47.749332,
+          "publication_year": 2025,
+          "publication_date": "2025-09-23",
+          "publication_date_precision": "day",
+          "ids": {
+            "openalex": "https://openalex.org/W4414421709",
+            "doi": "https://doi.org/10.1080/19475705.2025.2555725"
+          },
+          "language": "en",
+          "primary_location": {
+            "id": "doi:10.1080/19475705.2025.2555725",
+            "doi": "https://doi.org/10.1080/19475705.2025.2555725",
+            "is_oa": true,
+            "landing_page_url": "https://doi.org/10.1080/19475705.2025.2555725",
+            "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/19475705.2025.2555725",
+            "source": {
+              "id": "https://openalex.org/S83752769",
+              "display_name": "Geomatics Natural Hazards and Risk",
+              "issn_l": "1947-5705",
+              "issn": [
+                "1947-5705",
+                "1947-5713"
+              ],
+              "is_oa": true,
+              "is_in_doaj": true,
+              "is_core": true,
+              "is_suspected_hijacked": false,
+              "listed_in": [
+                "anvur-scientific",
+                "cwts-core",
+                "doaj",
+                "dongbi-d",
+                "jufo-1",
+                "norway-1",
+                "poland-70",
+                "russia-white-list-1",
+                "vabb-shw"
+              ],
+              "host_organization": "https://openalex.org/P4310320547",
+              "host_organization_name": "Taylor & Francis",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310320547",
+                "https://openalex.org/P4310320449"
+              ],
+              "host_organization_lineage_names": [
+                "Taylor & Francis",
+                "Informa"
+              ],
+              "type": "journal"
+            },
+            "license": "cc-by-nc",
+            "license_id": "https://openalex.org/licenses/cc-by-nc",
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Geomatics, Natural Hazards and Risk",
+            "raw_type": "journal-article"
+          },
+          "parent_works": [],
+          "lineage": [
+            "https://openalex.org/W4414421709"
+          ],
+          "child_works_count": 0,
+          "pull_notice_works": [],
+          "type": "article",
+          "is_traditional": true,
+          "indexed_in": [
+            "crossref",
+            "doaj"
+          ],
+          "open_access": {
+            "is_oa": true,
+            "oa_status": "gold",
+            "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/19475705.2025.2555725",
+            "any_repository_has_fulltext": true
+          },
+          "authorships": [
+            {
+              "author_position": "first",
+              "author": {
+                "id": "https://openalex.org/A5064156431",
+                "display_name": "Wei Jian",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0002-6723-2450",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0002-6723-2450"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I172675005",
+                  "display_name": "Nanyang Technological University",
+                  "ror": "https://ror.org/02e7b5302",
+                  "country_code": "SG",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I172675005"
+                  ]
+                }
+              ],
+              "countries": [
+                "SG"
+              ],
+              "is_corresponding": true,
+              "contributor_roles": [],
+              "raw_author_name": "Wei Jian",
+              "raw_affiliation_strings": [
+                "School of Civil and Environmental Engineering, Nanyang Technological University, Singapore"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "School of Civil and Environmental Engineering, Nanyang Technological University, Singapore",
+                  "institution_ids": [
+                    "https://openalex.org/I172675005"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "middle",
+              "author": {
+                "id": "https://openalex.org/A5047247642",
+                "display_name": "Diah Valentina Lestari",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0003-2848-1937",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0003-2848-1937"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I172675005",
+                  "display_name": "Nanyang Technological University",
+                  "ror": "https://ror.org/02e7b5302",
+                  "country_code": "SG",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I172675005"
+                  ]
+                }
+              ],
+              "countries": [
+                "SG"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "Diah Valentina Lestari",
+              "raw_affiliation_strings": [
+                "School of Civil and Environmental Engineering, Nanyang Technological University, Singapore"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "School of Civil and Environmental Engineering, Nanyang Technological University, Singapore",
+                  "institution_ids": [
+                    "https://openalex.org/I172675005"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "last",
+              "author": {
+                "id": "https://openalex.org/A5089290523",
+                "display_name": "Edmond Y. M. Lo",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0003-4055-8386",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0003-4055-8386"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I172675005",
+                  "display_name": "Nanyang Technological University",
+                  "ror": "https://ror.org/02e7b5302",
+                  "country_code": "SG",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I172675005"
+                  ]
+                },
+                {
+                  "id": "https://openalex.org/I4405278249",
+                  "display_name": "Institute of Catastrophe Risk Management",
+                  "ror": "https://ror.org/05fp1xs62",
+                  "country_code": "SG",
+                  "type": "facility",
+                  "lineage": [
+                    "https://openalex.org/I4405278249"
+                  ]
+                }
+              ],
+              "countries": [
+                "SG"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "Edmond Yatman Lo",
+              "raw_affiliation_strings": [
+                "Institute of Catastrophe Risk Management, Nanyang Technological University, Singapore",
+                "School of Civil and Environmental Engineering, Nanyang Technological University, Singapore"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Institute of Catastrophe Risk Management, Nanyang Technological University, Singapore",
+                  "institution_ids": [
+                    "https://openalex.org/I172675005",
+                    "https://openalex.org/I4405278249"
+                  ]
+                },
+                {
+                  "raw_affiliation_string": "School of Civil and Environmental Engineering, Nanyang Technological University, Singapore",
+                  "institution_ids": [
+                    "https://openalex.org/I172675005"
+                  ]
+                }
+              ]
+            }
+          ],
+          "institutions": [],
+          "countries_distinct_count": 1,
+          "institutions_distinct_count": 2,
+          "corresponding_author_ids": [
+            "https://openalex.org/A5064156431"
+          ],
+          "corresponding_institution_ids": [
+            "https://openalex.org/I172675005"
+          ],
+          "apc_list": {
+            "value": 1460,
+            "currency": "GBP",
+            "value_usd": 1790
+          },
+          "apc_paid": {
+            "value": 1460,
+            "currency": "GBP",
+            "value_usd": 1790
+          },
+          "fwci": 0.8341,
+          "is_authors_truncated": false,
+          "has_fulltext": true,
+          "cited_by_count": 4,
+          "reviewed_by_count": 0,
+          "citation_normalized_percentile": {
+            "value": 0.64169073,
+            "is_in_top_1_percent": false,
+            "is_in_top_10_percent": false
+          },
+          "cited_by_percentile_year": {
+            "min": 87,
+            "max": 89
+          },
+          "biblio": {
+            "volume": "16",
+            "issue": "1",
+            "first_page": "2555725",
+            "last_page": null
+          },
+          "is_retracted": false,
+          "is_pulled": false,
+          "has_ai_disclosure": false,
+          "ai_disclosure": null,
+          "is_paratext": false,
+          "is_xpac": false,
+          "primary_topic": {
+            "id": "https://openalex.org/T10029",
+            "display_name": "Climate variability and models",
+            "score": 0.9965999722480774,
+            "subfield": {
+              "id": "https://openalex.org/subfields/2306",
+              "display_name": "Global and Planetary Change"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/23",
+              "display_name": "Environmental Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          "topics": [
+            {
+              "id": "https://openalex.org/T10029",
+              "display_name": "Climate variability and models",
+              "score": 0.9965999722480774,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T11186",
+              "display_name": "Hydrology and Drought Analysis",
+              "score": 0.0013000000035390258,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T13530",
+              "display_name": "Climate Change and Environmental Impact",
+              "score": 0.0008999999845400453,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            }
+          ],
+          "keywords": [
+            {
+              "id": "https://openalex.org/keywords/compound-extreme-events",
+              "display_name": "compound extreme events",
+              "score": 0.9900000095367432
+            },
+            {
+              "id": "https://openalex.org/keywords/spatiotemporal-trends",
+              "display_name": "spatiotemporal trends",
+              "score": 0.8730000257492065
+            },
+            {
+              "id": "https://openalex.org/keywords/southeast-asia",
+              "display_name": "Southeast Asia",
+              "score": 0.6179999709129333
+            },
+            {
+              "id": "https://openalex.org/keywords/el-nino-southern-oscillation",
+              "display_name": "ENSO",
+              "score": 0.9459999799728394
+            },
+            {
+              "id": "https://openalex.org/keywords/indian-ocean-dipole",
+              "display_name": "Indian Ocean Dipole",
+              "score": 1.0
+            },
+            {
+              "id": "https://openalex.org/keywords/extreme-heat",
+              "display_name": "extreme heat",
+              "score": 0.3779999911785126
+            },
+            {
+              "id": "https://openalex.org/keywords/climate-change-impacts",
+              "display_name": "climate change impacts",
+              "score": 0.531000018119812
+            }
+          ],
+          "concepts": [
+            {
+              "id": "https://openalex.org/C49204034",
+              "wikidata": "https://www.wikidata.org/wiki/Q52139",
+              "display_name": "Climatology",
+              "level": 1,
+              "score": 0.7742999792098999
+            },
+            {
+              "id": "https://openalex.org/C39432304",
+              "wikidata": "https://www.wikidata.org/wiki/Q188847",
+              "display_name": "Environmental science",
+              "level": 0,
+              "score": 0.6168000102043152
+            },
+            {
+              "id": "https://openalex.org/C205649164",
+              "wikidata": "https://www.wikidata.org/wiki/Q1071",
+              "display_name": "Geography",
+              "level": 0,
+              "score": 0.506600022315979
+            },
+            {
+              "id": "https://openalex.org/C3019398675",
+              "wikidata": "https://www.wikidata.org/wiki/Q11708",
+              "display_name": "Southeast asia",
+              "level": 2,
+              "score": 0.4772999882698059
+            },
+            {
+              "id": "https://openalex.org/C132651083",
+              "wikidata": "https://www.wikidata.org/wiki/Q7942",
+              "display_name": "Climate change",
+              "level": 2,
+              "score": 0.45579999685287476
+            },
+            {
+              "id": "https://openalex.org/C136996986",
+              "wikidata": "https://www.wikidata.org/wiki/Q42967",
+              "display_name": "Monsoon",
+              "level": 2,
+              "score": 0.421099990606308
+            },
+            {
+              "id": "https://openalex.org/C507956050",
+              "wikidata": "https://www.wikidata.org/wiki/Q14524818",
+              "display_name": "El Niño Southern Oscillation",
+              "level": 2,
+              "score": 0.4074999988079071
+            },
+            {
+              "id": "https://openalex.org/C14168384",
+              "wikidata": "https://www.wikidata.org/wiki/Q16305538",
+              "display_name": "Subtropics",
+              "level": 2,
+              "score": 0.3869999945163727
+            },
+            {
+              "id": "https://openalex.org/C62897925",
+              "wikidata": "https://www.wikidata.org/wiki/Q1574518",
+              "display_name": "Indian Ocean Dipole",
+              "level": 3,
+              "score": 0.35850000381469727
+            },
+            {
+              "id": "https://openalex.org/C107054158",
+              "wikidata": "https://www.wikidata.org/wiki/Q25257",
+              "display_name": "Precipitation",
+              "level": 2,
+              "score": 0.3537999987602234
+            },
+            {
+              "id": "https://openalex.org/C2985189572",
+              "wikidata": "https://www.wikidata.org/wiki/Q1239",
+              "display_name": "Indian ocean",
+              "level": 2,
+              "score": 0.32120001316070557
+            },
+            {
+              "id": "https://openalex.org/C150284090",
+              "wikidata": "https://www.wikidata.org/wiki/Q2615451",
+              "display_name": "Atmospheric circulation",
+              "level": 2,
+              "score": 0.3163999915122986
+            },
+            {
+              "id": "https://openalex.org/C100970517",
+              "wikidata": "https://www.wikidata.org/wiki/Q52107",
+              "display_name": "Physical geography",
+              "level": 1,
+              "score": 0.3012000024318695
+            },
+            {
+              "id": "https://openalex.org/C160945548",
+              "wikidata": "https://www.wikidata.org/wiki/Q972926",
+              "display_name": "Subtropical ridge",
+              "level": 3,
+              "score": 0.29330000281333923
+            },
+            {
+              "id": "https://openalex.org/C168754636",
+              "wikidata": "https://www.wikidata.org/wiki/Q620920",
+              "display_name": "Climate model",
+              "level": 3,
+              "score": 0.29030001163482666
+            },
+            {
+              "id": "https://openalex.org/C2993643576",
+              "wikidata": "https://www.wikidata.org/wiki/Q1277161",
+              "display_name": "Climate extremes",
+              "level": 3,
+              "score": 0.2897000014781952
+            },
+            {
+              "id": "https://openalex.org/C154808844",
+              "wikidata": "https://www.wikidata.org/wiki/Q2033747",
+              "display_name": "Pacific decadal oscillation",
+              "level": 3,
+              "score": 0.2896000146865845
+            },
+            {
+              "id": "https://openalex.org/C2994067962",
+              "wikidata": "https://www.wikidata.org/wiki/Q3509184",
+              "display_name": "Climate system",
+              "level": 3,
+              "score": 0.28769999742507935
+            },
+            {
+              "id": "https://openalex.org/C39820584",
+              "wikidata": "https://www.wikidata.org/wiki/Q125928",
+              "display_name": "Climate pattern",
+              "level": 3,
+              "score": 0.28679999709129333
+            },
+            {
+              "id": "https://openalex.org/C115343472",
+              "wikidata": "https://www.wikidata.org/wiki/Q7942",
+              "display_name": "Global warming",
+              "level": 3,
+              "score": 0.27140000462532043
+            },
+            {
+              "id": "https://openalex.org/C2777774347",
+              "wikidata": "https://www.wikidata.org/wiki/Q841083",
+              "display_name": "Sea level rise",
+              "level": 3,
+              "score": 0.26820001006126404
+            },
+            {
+              "id": "https://openalex.org/C158709400",
+              "wikidata": "https://www.wikidata.org/wiki/Q3578586",
+              "display_name": "Spatial ecology",
+              "level": 2,
+              "score": 0.258899986743927
+            },
+            {
+              "id": "https://openalex.org/C122523270",
+              "wikidata": "https://www.wikidata.org/wiki/Q34027",
+              "display_name": "Latitude",
+              "level": 2,
+              "score": 0.2581000030040741
+            }
+          ],
+          "mesh": [],
+          "locations_count": 3,
+          "locations": [
+            {
+              "id": "doi:10.1080/19475705.2025.2555725",
+              "doi": "https://doi.org/10.1080/19475705.2025.2555725",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.1080/19475705.2025.2555725",
+              "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/19475705.2025.2555725",
+              "source": {
+                "id": "https://openalex.org/S83752769",
+                "display_name": "Geomatics Natural Hazards and Risk",
+                "issn_l": "1947-5705",
+                "issn": [
+                  "1947-5705",
+                  "1947-5713"
+                ],
+                "is_oa": true,
+                "is_in_doaj": true,
+                "is_core": true,
+                "is_suspected_hijacked": false,
+                "listed_in": [
+                  "anvur-scientific",
+                  "cwts-core",
+                  "doaj",
+                  "dongbi-d",
+                  "jufo-1",
+                  "norway-1",
+                  "poland-70",
+                  "russia-white-list-1",
+                  "vabb-shw"
+                ],
+                "host_organization": "https://openalex.org/P4310320547",
+                "host_organization_name": "Taylor & Francis",
+                "host_organization_lineage": [
+                  "https://openalex.org/P4310320547",
+                  "https://openalex.org/P4310320449"
+                ],
+                "host_organization_lineage_names": [
+                  "Taylor & Francis",
+                  "Informa"
+                ],
+                "type": "journal"
+              },
+              "license": "cc-by-nc",
+              "license_id": "https://openalex.org/licenses/cc-by-nc",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Geomatics, Natural Hazards and Risk",
+              "raw_type": "journal-article"
+            },
+            {
+              "id": "pmh:oai:dr.ntu.edu.sg:10356/202160",
+              "doi": null,
+              "is_oa": true,
+              "landing_page_url": "https://hdl.handle.net/10356/202160",
+              "pdf_url": "https://dr.ntu.edu.sg/bitstreams/cb9f0d8e-d08c-4809-a581-facadb78ff68/download",
+              "source": {
+                "id": "https://openalex.org/S4306402609",
+                "display_name": "DR-NTU (Nanyang Technological University)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I172675005",
+                "host_organization_name": "Nanyang Technological University",
+                "host_organization_lineage": [
+                  "https://openalex.org/I172675005"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "cc-by-nc",
+              "license_id": "https://openalex.org/licenses/cc-by-nc",
+              "version": "submittedVersion",
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": null,
+              "raw_type": "Journal Article"
+            },
+            {
+              "id": "pmh:oai:doaj.org/article:c9d2f07c3c294fa6acb1fd4eda996edc",
+              "doi": null,
+              "is_oa": false,
+              "landing_page_url": "https://doaj.org/article/c9d2f07c3c294fa6acb1fd4eda996edc",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4306401280",
+                "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": null,
+                "host_organization_name": null,
+                "host_organization_lineage": [],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": null,
+              "license_id": null,
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Geomatics, Natural Hazards & Risk, Vol 16, Iss 1 (2025)",
+              "raw_type": "article"
+            }
+          ],
+          "best_oa_location": {
+            "id": "doi:10.1080/19475705.2025.2555725",
+            "doi": "https://doi.org/10.1080/19475705.2025.2555725",
+            "is_oa": true,
+            "landing_page_url": "https://doi.org/10.1080/19475705.2025.2555725",
+            "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/19475705.2025.2555725",
+            "source": {
+              "id": "https://openalex.org/S83752769",
+              "display_name": "Geomatics Natural Hazards and Risk",
+              "issn_l": "1947-5705",
+              "issn": [
+                "1947-5705",
+                "1947-5713"
+              ],
+              "is_oa": true,
+              "is_in_doaj": true,
+              "is_core": true,
+              "is_suspected_hijacked": false,
+              "listed_in": [
+                "anvur-scientific",
+                "cwts-core",
+                "doaj",
+                "dongbi-d",
+                "jufo-1",
+                "norway-1",
+                "poland-70",
+                "russia-white-list-1",
+                "vabb-shw"
+              ],
+              "host_organization": "https://openalex.org/P4310320547",
+              "host_organization_name": "Taylor & Francis",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310320547",
+                "https://openalex.org/P4310320449"
+              ],
+              "host_organization_lineage_names": [
+                "Taylor & Francis",
+                "Informa"
+              ],
+              "type": "journal"
+            },
+            "license": "cc-by-nc",
+            "license_id": "https://openalex.org/licenses/cc-by-nc",
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Geomatics, Natural Hazards and Risk",
+            "raw_type": "journal-article"
+          },
+          "sustainable_development_goals": [
+            {
+              "id": "https://metadata.un.org/sdg/13",
+              "display_name": "Climate action",
+              "score": 1.0
+            }
+          ],
+          "study_designs": [],
+          "awards": [
+            {
+              "id": "https://openalex.org/G6854911330",
+              "display_name": null,
+              "funder_award_id": "MOE-T2EP50122-0003",
+              "funder_id": "https://openalex.org/F4320320751",
+              "funder_display_name": "Ministry of Education - Singapore"
+            },
+            {
+              "id": "https://openalex.org/G6854926366",
+              "display_name": null,
+              "funder_award_id": "Tier 2",
+              "funder_id": "https://openalex.org/F4320320751",
+              "funder_display_name": "Ministry of Education - Singapore"
+            }
+          ],
+          "funders": [
+            {
+              "id": "https://openalex.org/F4320320751",
+              "display_name": "Ministry of Education - Singapore",
+              "ror": "https://ror.org/01kcva023"
+            }
+          ],
+          "has_content": {
+            "grobid_xml": true,
+            "pdf": true
+          },
+          "content_urls": {
+            "pdf": "https://content.openalex.org/works/W4414421709.pdf",
+            "grobid_xml": "https://content.openalex.org/works/W4414421709.grobid-xml"
+          },
+          "referenced_works_count": 49,
+          "referenced_works": [
+            "https://openalex.org/W1985514943",
+            "https://openalex.org/W1989120577",
+            "https://openalex.org/W2018764772",
+            "https://openalex.org/W2065764894",
+            "https://openalex.org/W2170280355",
+            "https://openalex.org/W2296298476",
+            "https://openalex.org/W2318680928",
+            "https://openalex.org/W2576538279",
+            "https://openalex.org/W2588088234",
+            "https://openalex.org/W2589307070",
+            "https://openalex.org/W2600045851",
+            "https://openalex.org/W2611772571",
+            "https://openalex.org/W2622853287",
+            "https://openalex.org/W2805334823",
+            "https://openalex.org/W2886377464",
+            "https://openalex.org/W2908678253",
+            "https://openalex.org/W2920170650",
+            "https://openalex.org/W3000603233",
+            "https://openalex.org/W3007774593",
+            "https://openalex.org/W3012020662",
+            "https://openalex.org/W3013593181",
+            "https://openalex.org/W3025949386",
+            "https://openalex.org/W3106956718",
+            "https://openalex.org/W3136666806",
+            "https://openalex.org/W3153074288",
+            "https://openalex.org/W3177260572",
+            "https://openalex.org/W3214815354",
+            "https://openalex.org/W3215426448",
+            "https://openalex.org/W4205822064",
+            "https://openalex.org/W4206467288",
+            "https://openalex.org/W4210391913",
+            "https://openalex.org/W4210641307",
+            "https://openalex.org/W4283513179",
+            "https://openalex.org/W4288096056",
+            "https://openalex.org/W4289518652",
+            "https://openalex.org/W4292074317",
+            "https://openalex.org/W4309627593",
+            "https://openalex.org/W4310258940",
+            "https://openalex.org/W4311744405",
+            "https://openalex.org/W4378801250",
+            "https://openalex.org/W4382358620",
+            "https://openalex.org/W4383741686",
+            "https://openalex.org/W4387931812",
+            "https://openalex.org/W4399577256",
+            "https://openalex.org/W4400242042",
+            "https://openalex.org/W4403395525",
+            "https://openalex.org/W6926908520",
+            "https://openalex.org/W6948474788",
+            "https://openalex.org/W6964345860"
+          ],
+          "related_works": [
+            "https://openalex.org/W4407450603",
+            "https://openalex.org/W7117978782",
+            "https://openalex.org/W7130855616",
+            "https://openalex.org/W4393934096",
+            "https://openalex.org/W4407190882",
+            "https://openalex.org/W4288096056",
+            "https://openalex.org/W4414317102",
+            "https://openalex.org/W7221776132",
+            "https://openalex.org/W3187824819"
+          ],
+          "abstract_inverted_index": {
+            "Compound": [
+              0
+            ],
+            "extremes": [
+              1,
+              28,
+              34,
+              39
+            ],
+            "(CEs)": [
+              2
+            ],
+            "pose": [
+              3
+            ],
+            "escalating": [
+              4
+            ],
+            "threats": [
+              5
+            ],
+            "to": [
+              6,
+              82,
+              181
+            ],
+            "Southeast": [
+              7
+            ],
+            "Asia": [
+              8
+            ],
+            "(SEA)’s": [
+              9
+            ],
+            "densely": [
+              10
+            ],
+            "populated": [
+              11
+            ],
+            "and": [
+              12,
+              32,
+              36,
+              87,
+              116,
+              138,
+              178,
+              190
+            ],
+            "economically": [
+              13
+            ],
+            "dynamic": [
+              14
+            ],
+            "communities.": [
+              15
+            ],
+            "This": [
+              16,
+              119,
+              169
+            ],
+            "study": [
+              17
+            ],
+            "analyses": [
+              18
+            ],
+            "spatiotemporal": [
+              19
+            ],
+            "trends": [
+              20
+            ],
+            "in": [
+              21,
+              80,
+              91,
+              102,
+              113,
+              126,
+              175
+            ],
+            "three": [
+              22
+            ],
+            "predominant": [
+              23
+            ],
+            "CE": [
+              24,
+              68,
+              146,
+              176
+            ],
+            "types:": [
+              25
+            ],
+            "compound": [
+              26
+            ],
+            "precipitation-wind": [
+              27
+            ],
+            "(CPWEs),": [
+              29
+            ],
+            "dry": [
+              30
+            ],
+            "spell": [
+              31
+            ],
+            "heat": [
+              33
+            ],
+            "(DSHEs),": [
+              35
+            ],
+            "humid": [
+              37
+            ],
+            "heatwave": [
+              38
+            ],
+            "(HHWEs).": [
+              40
+            ],
+            "By": [
+              41
+            ],
+            "utilizing": [
+              42
+            ],
+            "multiple": [
+              43
+            ],
+            "widely": [
+              44
+            ],
+            "used": [
+              45
+            ],
+            "datasets,": [
+              46
+            ],
+            "we": [
+              47
+            ],
+            "establish": [
+              48
+            ],
+            "reliable": [
+              49
+            ],
+            "benchmark": [
+              50
+            ],
+            "event": [
+              51
+            ],
+            "sets": [
+              52
+            ],
+            "that": [
+              53
+            ],
+            "are": [
+              54,
+              89,
+              106
+            ],
+            "not": [
+              55
+            ],
+            "biased": [
+              56
+            ],
+            "by": [
+              57,
+              122,
+              148,
+              164
+            ],
+            "a": [
+              58,
+              157
+            ],
+            "single": [
+              59
+            ],
+            "source.": [
+              60
+            ],
+            "Our": [
+              61
+            ],
+            "analysis": [
+              62
+            ],
+            "reveals": [
+              63
+            ],
+            "distinct": [
+              64
+            ],
+            "subregional": [
+              65,
+              173
+            ],
+            "patterns": [
+              66
+            ],
+            "of": [
+              67,
+              111,
+              172
+            ],
+            "impacts.": [
+              69,
+              128
+            ],
+            "CPWEs": [
+              70
+            ],
+            "predominantly": [
+              71
+            ],
+            "occur": [
+              72
+            ],
+            "along": [
+              73
+            ],
+            "coastal": [
+              74
+            ],
+            "areas,": [
+              75
+            ],
+            "with": [
+              76,
+              108,
+              156
+            ],
+            "seasonal": [
+              77
+            ],
+            "hotspots": [
+              78
+            ],
+            "shifting": [
+              79
+            ],
+            "response": [
+              81,
+              180
+            ],
+            "monsoonal": [
+              83
+            ],
+            "wind": [
+              84
+            ],
+            "dynamics.": [
+              85
+            ],
+            "DSHEs": [
+              86
+            ],
+            "HHWEs": [
+              88
+            ],
+            "concentrated": [
+              90
+            ],
+            "continental": [
+              92
+            ],
+            "SEA,": [
+              93
+            ],
+            "often": [
+              94
+            ],
+            "compounding": [
+              95
+            ],
+            "during": [
+              96,
+              150,
+              166
+            ],
+            "peak": [
+              97
+            ],
+            "seasons.": [
+              98
+            ],
+            "Statistically": [
+              99
+            ],
+            "significant": [
+              100
+            ],
+            "rises": [
+              101
+            ],
+            "annual": [
+              103
+            ],
+            "HHWE": [
+              104
+            ],
+            "impacts": [
+              105,
+              147
+            ],
+            "detected,": [
+              107
+            ],
+            "decadal": [
+              109,
+              124
+            ],
+            "increases": [
+              110,
+              125
+            ],
+            "0.4–6.6%": [
+              112
+            ],
+            "both": [
+              114
+            ],
+            "duration": [
+              115
+            ],
+            "spatial": [
+              117
+            ],
+            "extent.": [
+              118
+            ],
+            "is": [
+              120
+            ],
+            "followed": [
+              121
+            ],
+            "0.5–3.8%": [
+              123
+            ],
+            "CPWE": [
+              127
+            ],
+            "Moreover,": [
+              129
+            ],
+            "large-scale": [
+              130
+            ],
+            "climate": [
+              131
+            ],
+            "drivers,": [
+              132
+            ],
+            "including": [
+              133
+            ],
+            "the": [
+              134,
+              139
+            ],
+            "El": [
+              135,
+              151
+            ],
+            "Niño-Southern": [
+              136
+            ],
+            "Oscillation": [
+              137
+            ],
+            "Indian": [
+              140
+            ],
+            "Ocean": [
+              141
+            ],
+            "Dipole": [
+              142
+            ],
+            "(IOD),": [
+              143
+            ],
+            "amplify": [
+              144
+            ],
+            "heat-related": [
+              145
+            ],
+            "7.6–91.7%": [
+              149
+            ],
+            "Niño": [
+              152
+            ],
+            "or": [
+              153
+            ],
+            "when": [
+              154
+            ],
+            "combined": [
+              155
+            ],
+            "positive": [
+              158
+            ],
+            "IOD": [
+              159
+            ],
+            "phase,": [
+              160
+            ],
+            "while": [
+              161
+            ],
+            "reducing": [
+              162
+            ],
+            "them": [
+              163
+            ],
+            "15.9–73.2%": [
+              165
+            ],
+            "La": [
+              167
+            ],
+            "Niña.": [
+              168
+            ],
+            "consistent": [
+              170
+            ],
+            "assessment": [
+              171
+            ],
+            "differences": [
+              174
+            ],
+            "hazards": [
+              177
+            ],
+            "their": [
+              179
+            ],
+            "atmospheric": [
+              182
+            ],
+            "circulation": [
+              183
+            ],
+            "shifts": [
+              184
+            ],
+            "can": [
+              185
+            ],
+            "inform": [
+              186
+            ],
+            "decision-making": [
+              187
+            ],
+            "for": [
+              188
+            ],
+            "mitigation": [
+              189
+            ],
+            "adaptation": [
+              191
+            ],
+            "strategies": [
+              192
+            ],
+            "across": [
+              193
+            ],
+            "SEA.": [
+              194
+            ]
+          },
+          "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414421709",
+          "counts_by_year": [
+            {
+              "year": 2026,
+              "cited_by_count": 4
+            }
+          ],
+          "updated_date": "2026-12-11T08:11:17.765722",
+          "created_date": "2025-10-10T00:00:00"
+        },
+        {
+          "id": "https://openalex.org/W7117447238",
+          "doi": "https://doi.org/10.1038/s41598-025-28817-6",
+          "title": "Widespread heat stress will become the norm in a warming Southeast Asia",
+          "display_name": "Widespread heat stress will become the norm in a warming Southeast Asia",
+          "alternate_titles": [],
+          "relevance_score": 46.977596,
+          "publication_year": 2025,
+          "publication_date": "2025-12-29",
+          "publication_date_precision": "day",
+          "ids": {
+            "openalex": "https://openalex.org/W7117447238",
+            "doi": "https://doi.org/10.1038/s41598-025-28817-6",
+            "pmid": "https://pubmed.ncbi.nlm.nih.gov/41461784",
+            "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12756238"
+          },
+          "language": "en",
+          "primary_location": {
+            "id": "doi:10.1038/s41598-025-28817-6",
+            "doi": "https://doi.org/10.1038/s41598-025-28817-6",
+            "is_oa": true,
+            "landing_page_url": "https://doi.org/10.1038/s41598-025-28817-6",
+            "pdf_url": "https://www.nature.com/articles/s41598-025-28817-6_reference.pdf",
+            "source": {
+              "id": "https://openalex.org/S196734849",
+              "display_name": "Scientific Reports",
+              "issn_l": "2045-2322",
+              "issn": [
+                "2045-2322"
+              ],
+              "is_oa": true,
+              "is_in_doaj": true,
+              "is_core": true,
+              "is_suspected_hijacked": false,
+              "listed_in": [
+                "anvur-class-a",
+                "anvur-scientific",
+                "cwts-core",
+                "doaj",
+                "dongbi-c",
+                "doyens",
+                "jufo-1",
+                "ki-jl-1",
+                "medline",
+                "norway-1",
+                "poland-140",
+                "russia-white-list-1",
+                "vabb-shw"
+              ],
+              "host_organization": "https://openalex.org/P4310319908",
+              "host_organization_name": "Nature Portfolio",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310319908",
+                "https://openalex.org/P4310319965"
+              ],
+              "host_organization_lineage_names": [
+                "Nature Portfolio",
+                "Springer Nature"
+              ],
+              "type": "journal"
+            },
+            "license": "cc-by-nc-nd",
+            "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Scientific Reports",
+            "raw_type": "journal-article"
+          },
+          "parent_works": [],
+          "lineage": [
+            "https://openalex.org/W7117447238"
+          ],
+          "child_works_count": 0,
+          "pull_notice_works": [],
+          "type": "article",
+          "is_traditional": true,
+          "indexed_in": [
+            "crossref",
+            "doaj",
+            "pubmed"
+          ],
+          "open_access": {
+            "is_oa": true,
+            "oa_status": "gold",
+            "oa_url": "https://www.nature.com/articles/s41598-025-28817-6_reference.pdf",
+            "any_repository_has_fulltext": true
+          },
+          "authorships": [
+            {
+              "author_position": "first",
+              "author": {
+                "id": "https://openalex.org/A5054617970",
+                "display_name": "Sonali Manimaran",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0003-3121-9358",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0003-3121-9358"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I172675005",
+                  "display_name": "Nanyang Technological University",
+                  "ror": "https://ror.org/02e7b5302",
+                  "country_code": "SG",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I172675005"
+                  ]
+                },
+                {
+                  "id": "https://openalex.org/I4210108017",
+                  "display_name": "Earth Observatory of Singapore",
+                  "ror": "https://ror.org/01167a838",
+                  "country_code": "SG",
+                  "type": "facility",
+                  "lineage": [
+                    "https://openalex.org/I4210108017"
+                  ]
+                }
+              ],
+              "countries": [
+                "SG"
+              ],
+              "is_corresponding": true,
+              "contributor_roles": [],
+              "raw_author_name": "Sonali Manimaran",
+              "raw_affiliation_strings": [
+                "Asian School of the Environment, Nanyang Technological University, 50 Nanyang Ave, Singapore, 639798, Singapore. emsonali@gmail.com",
+                "Earth Observatory of Singapore, Nanyang Technological University, 50 Nanyang Ave, Singapore, 639798, Singapore. emsonali@gmail.com"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Asian School of the Environment, Nanyang Technological University, 50 Nanyang Ave, Singapore, 639798, Singapore. emsonali@gmail.com",
+                  "institution_ids": [
+                    "https://openalex.org/I172675005"
+                  ]
+                },
+                {
+                  "raw_affiliation_string": "Earth Observatory of Singapore, Nanyang Technological University, 50 Nanyang Ave, Singapore, 639798, Singapore. emsonali@gmail.com",
+                  "institution_ids": [
+                    "https://openalex.org/I172675005",
+                    "https://openalex.org/I4210108017"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "middle",
+              "author": {
+                "id": "https://openalex.org/A5088239579",
+                "display_name": "Dennis Wagenaar",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0001-5215-6435",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0001-5215-6435"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I172675005",
+                  "display_name": "Nanyang Technological University",
+                  "ror": "https://ror.org/02e7b5302",
+                  "country_code": "SG",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I172675005"
+                  ]
+                },
+                {
+                  "id": "https://openalex.org/I4210108017",
+                  "display_name": "Earth Observatory of Singapore",
+                  "ror": "https://ror.org/01167a838",
+                  "country_code": "SG",
+                  "type": "facility",
+                  "lineage": [
+                    "https://openalex.org/I4210108017"
+                  ]
+                }
+              ],
+              "countries": [
+                "SG"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "Dennis Wagenaar",
+              "raw_affiliation_strings": [
+                "Asian School of the Environment, Nanyang Technological University, 50 Nanyang Ave, Singapore, 639798, Singapore",
+                "Earth Observatory of Singapore, Nanyang Technological University, 50 Nanyang Ave, Singapore, 639798, Singapore"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Asian School of the Environment, Nanyang Technological University, 50 Nanyang Ave, Singapore, 639798, Singapore",
+                  "institution_ids": [
+                    "https://openalex.org/I172675005"
+                  ]
+                },
+                {
+                  "raw_affiliation_string": "Earth Observatory of Singapore, Nanyang Technological University, 50 Nanyang Ave, Singapore, 639798, Singapore",
+                  "institution_ids": [
+                    "https://openalex.org/I172675005",
+                    "https://openalex.org/I4210108017"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "middle",
+              "author": {
+                "id": "https://openalex.org/A5023939990",
+                "display_name": "Christine Nam",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0001-9404-3412",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0001-9404-3412"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I4210139239",
+                  "display_name": "Helmholtz-Zentrum Hereon",
+                  "ror": "https://ror.org/03qjp1d79",
+                  "country_code": "DE",
+                  "type": "government",
+                  "lineage": [
+                    "https://openalex.org/I1305996414",
+                    "https://openalex.org/I4210139239"
+                  ]
+                },
+                {
+                  "id": "https://openalex.org/I4387152772",
+                  "display_name": "Climate Service Center",
+                  "ror": "https://ror.org/022rwzq94",
+                  "country_code": "DE",
+                  "type": "facility",
+                  "lineage": [
+                    "https://openalex.org/I1305996414",
+                    "https://openalex.org/I4210139239",
+                    "https://openalex.org/I4387152772"
+                  ]
+                }
+              ],
+              "countries": [
+                "DE"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "Christine Nam",
+              "raw_affiliation_strings": [
+                "Climate Service Center Germany (GERICS), Helmholtz-Zentrum Hereon, Fischertwiete 1, Hamburg, 20095, Germany"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Climate Service Center Germany (GERICS), Helmholtz-Zentrum Hereon, Fischertwiete 1, Hamburg, 20095, Germany",
+                  "institution_ids": [
+                    "https://openalex.org/I4210139239",
+                    "https://openalex.org/I4387152772"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "middle",
+              "author": {
+                "id": "https://openalex.org/A5070692530",
+                "display_name": "Indraneel Kasmalkar",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0001-5248-077X",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0001-5248-077X"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I172675005",
+                  "display_name": "Nanyang Technological University",
+                  "ror": "https://ror.org/02e7b5302",
+                  "country_code": "SG",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I172675005"
+                  ]
+                },
+                {
+                  "id": "https://openalex.org/I4210108017",
+                  "display_name": "Earth Observatory of Singapore",
+                  "ror": "https://ror.org/01167a838",
+                  "country_code": "SG",
+                  "type": "facility",
+                  "lineage": [
+                    "https://openalex.org/I4210108017"
+                  ]
+                }
+              ],
+              "countries": [
+                "SG"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "Indraneel Kasmalkar",
+              "raw_affiliation_strings": [
+                "Earth Observatory of Singapore, Nanyang Technological University, 50 Nanyang Ave, Singapore, 639798, Singapore"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Earth Observatory of Singapore, Nanyang Technological University, 50 Nanyang Ave, Singapore, 639798, Singapore",
+                  "institution_ids": [
+                    "https://openalex.org/I172675005",
+                    "https://openalex.org/I4210108017"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "middle",
+              "author": {
+                "id": "https://openalex.org/A5090000430",
+                "display_name": "Ludwig Lierhammer",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0002-7207-0003",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0002-7207-0003"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I172825728",
+                  "display_name": "Deutscher Wetterdienst",
+                  "ror": "https://ror.org/02nrqs528",
+                  "country_code": "DE",
+                  "type": "facility",
+                  "lineage": [
+                    "https://openalex.org/I172825728"
+                  ]
+                }
+              ],
+              "countries": [
+                "DE"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "Ludwig Lierhammer",
+              "raw_affiliation_strings": [
+                "Copernicus Climate Change Service, German Weather Service (DWD), Bernhard-Nocht-Straße 76, Hamburg, 20359, Germany"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Copernicus Climate Change Service, German Weather Service (DWD), Bernhard-Nocht-Straße 76, Hamburg, 20359, Germany",
+                  "institution_ids": [
+                    "https://openalex.org/I172825728"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "middle",
+              "author": {
+                "id": "https://openalex.org/A5061947345",
+                "display_name": "Laurens M. Bouwer",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0003-3498-2586",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0003-3498-2586"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I159176309",
+                  "display_name": "Universität Hamburg",
+                  "ror": "https://ror.org/00g30e956",
+                  "country_code": "DE",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I159176309"
+                  ]
+                },
+                {
+                  "id": "https://openalex.org/I4210139239",
+                  "display_name": "Helmholtz-Zentrum Hereon",
+                  "ror": "https://ror.org/03qjp1d79",
+                  "country_code": "DE",
+                  "type": "government",
+                  "lineage": [
+                    "https://openalex.org/I1305996414",
+                    "https://openalex.org/I4210139239"
+                  ]
+                },
+                {
+                  "id": "https://openalex.org/I4387152772",
+                  "display_name": "Climate Service Center",
+                  "ror": "https://ror.org/022rwzq94",
+                  "country_code": "DE",
+                  "type": "facility",
+                  "lineage": [
+                    "https://openalex.org/I1305996414",
+                    "https://openalex.org/I4210139239",
+                    "https://openalex.org/I4387152772"
+                  ]
+                }
+              ],
+              "countries": [
+                "DE"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "Laurens M. Bouwer",
+              "raw_affiliation_strings": [
+                "Climate Service Center Germany (GERICS), Helmholtz-Zentrum Hereon, Fischertwiete 1, Hamburg, 20095, Germany",
+                "Institute of Geography, University of Hamburg, Bundesstraße 55, Hamburg, 20146, Germany"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Climate Service Center Germany (GERICS), Helmholtz-Zentrum Hereon, Fischertwiete 1, Hamburg, 20095, Germany",
+                  "institution_ids": [
+                    "https://openalex.org/I4210139239",
+                    "https://openalex.org/I4387152772"
+                  ]
+                },
+                {
+                  "raw_affiliation_string": "Institute of Geography, University of Hamburg, Bundesstraße 55, Hamburg, 20146, Germany",
+                  "institution_ids": [
+                    "https://openalex.org/I159176309"
+                  ]
+                }
+              ]
+            },
+            {
+              "author_position": "last",
+              "author": {
+                "id": "https://openalex.org/A5081931354",
+                "display_name": "David Lallemant",
+                "type": null,
+                "orcid": "https://orcid.org/0000-0001-5759-9972",
+                "observed_orcids": [
+                  "https://orcid.org/0000-0001-5759-9972"
+                ]
+              },
+              "acted_on_behalf_of": [],
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I172675005",
+                  "display_name": "Nanyang Technological University",
+                  "ror": "https://ror.org/02e7b5302",
+                  "country_code": "SG",
+                  "type": "education",
+                  "lineage": [
+                    "https://openalex.org/I172675005"
+                  ]
+                },
+                {
+                  "id": "https://openalex.org/I4210108017",
+                  "display_name": "Earth Observatory of Singapore",
+                  "ror": "https://ror.org/01167a838",
+                  "country_code": "SG",
+                  "type": "facility",
+                  "lineage": [
+                    "https://openalex.org/I4210108017"
+                  ]
+                }
+              ],
+              "countries": [
+                "SG"
+              ],
+              "is_corresponding": false,
+              "contributor_roles": [],
+              "raw_author_name": "David Lallemant",
+              "raw_affiliation_strings": [
+                "Asian School of the Environment, Nanyang Technological University, 50 Nanyang Ave, Singapore, 639798, Singapore",
+                "Earth Observatory of Singapore, Nanyang Technological University, 50 Nanyang Ave, Singapore, 639798, Singapore"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Asian School of the Environment, Nanyang Technological University, 50 Nanyang Ave, Singapore, 639798, Singapore",
+                  "institution_ids": [
+                    "https://openalex.org/I172675005"
+                  ]
+                },
+                {
+                  "raw_affiliation_string": "Earth Observatory of Singapore, Nanyang Technological University, 50 Nanyang Ave, Singapore, 639798, Singapore",
+                  "institution_ids": [
+                    "https://openalex.org/I172675005",
+                    "https://openalex.org/I4210108017"
+                  ]
+                }
+              ]
+            }
+          ],
+          "institutions": [],
+          "countries_distinct_count": 2,
+          "institutions_distinct_count": 6,
+          "corresponding_author_ids": [
+            "https://openalex.org/A5054617970"
+          ],
+          "corresponding_institution_ids": [
+            "https://openalex.org/I172675005",
+            "https://openalex.org/I4210108017"
+          ],
+          "apc_list": {
+            "value": 2690,
+            "currency": "USD",
+            "value_usd": 2690
+          },
+          "apc_paid": {
+            "value": 2690,
+            "currency": "USD",
+            "value_usd": 2690
+          },
+          "fwci": 3.165,
+          "is_authors_truncated": false,
+          "has_fulltext": true,
+          "cited_by_count": 11,
+          "reviewed_by_count": 0,
+          "citation_normalized_percentile": {
+            "value": 0.92498857,
+            "is_in_top_1_percent": false,
+            "is_in_top_10_percent": true
+          },
+          "cited_by_percentile_year": {
+            "min": 95,
+            "max": 96
+          },
+          "biblio": {
+            "volume": "15",
+            "issue": "1",
+            "first_page": "45799",
+            "last_page": "45799"
+          },
+          "is_retracted": false,
+          "is_pulled": false,
+          "has_ai_disclosure": false,
+          "ai_disclosure": null,
+          "is_paratext": false,
+          "is_xpac": false,
+          "primary_topic": {
+            "id": "https://openalex.org/T11244",
+            "display_name": "Climate Change and Health Impacts",
+            "score": 0.975600004196167,
+            "subfield": {
+              "id": "https://openalex.org/subfields/2307",
+              "display_name": "Health, Toxicology and Mutagenesis"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/23",
+              "display_name": "Environmental Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          "topics": [
+            {
+              "id": "https://openalex.org/T11244",
+              "display_name": "Climate Change and Health Impacts",
+              "score": 0.975600004196167,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2307",
+                "display_name": "Health, Toxicology and Mutagenesis"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T11109",
+              "display_name": "Thermoregulation and physiological responses",
+              "score": 0.014399999752640724,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2737",
+                "display_name": "Physiology (medical)"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/27",
+                "display_name": "Medicine"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/4",
+                "display_name": "Health Sciences"
+              }
+            },
+            {
+              "id": "https://openalex.org/T10766",
+              "display_name": "Urban Heat Island Mitigation",
+              "score": 0.004800000227987766,
+              "subfield": {
+                "id": "https://openalex.org/subfields/2305",
+                "display_name": "Environmental Engineering"
+              },
+              "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+              },
+              "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+              }
+            }
+          ],
+          "keywords": [
+            {
+              "id": "https://openalex.org/keywords/heat-stress",
+              "display_name": "heat stress",
+              "score": 0.9160000085830688
+            },
+            {
+              "id": "https://openalex.org/keywords/extreme-heat",
+              "display_name": "extreme heat",
+              "score": 0.8769999742507935
+            },
+            {
+              "id": "https://openalex.org/keywords/climate-change-projections",
+              "display_name": "climate change projections",
+              "score": 0.5879999995231628
+            },
+            {
+              "id": "https://openalex.org/keywords/universal-thermal-climate-index",
+              "display_name": "Universal Thermal Climate Index",
+              "score": 0.9430000185966492
+            },
+            {
+              "id": "https://openalex.org/keywords/wet-bulb-globe-temperature",
+              "display_name": "wet bulb globe temperature",
+              "score": 0.9829999804496765
+            },
+            {
+              "id": "https://openalex.org/keywords/population-exposure",
+              "display_name": "population exposure",
+              "score": 0.640999972820282
+            },
+            {
+              "id": "https://openalex.org/keywords/rcp-scenarios",
+              "display_name": "RCP scenarios",
+              "score": 0.6779999732971191
+            },
+            {
+              "id": "https://openalex.org/keywords/southeast-asia",
+              "display_name": "Southeast Asia",
+              "score": 0.7580000162124634
+            },
+            {
+              "id": "https://openalex.org/keywords/heat-adaptation",
+              "display_name": "heat adaptation",
+              "score": 0.5540000200271606
+            },
+            {
+              "id": "https://openalex.org/keywords/heat-mitigation",
+              "display_name": "heat mitigation",
+              "score": 0.6620000004768372
+            }
+          ],
+          "concepts": [
+            {
+              "id": "https://openalex.org/C2987418964",
+              "wikidata": "https://www.wikidata.org/wiki/Q242165",
+              "display_name": "Heat stress",
+              "level": 2,
+              "score": 0.7623000144958496
+            },
+            {
+              "id": "https://openalex.org/C2993190167",
+              "wikidata": "https://www.wikidata.org/wiki/Q215864",
+              "display_name": "Extreme heat",
+              "level": 3,
+              "score": 0.7034000158309937
+            },
+            {
+              "id": "https://openalex.org/C3019398675",
+              "wikidata": "https://www.wikidata.org/wiki/Q11708",
+              "display_name": "Southeast asia",
+              "level": 2,
+              "score": 0.6665999889373779
+            },
+            {
+              "id": "https://openalex.org/C132651083",
+              "wikidata": "https://www.wikidata.org/wiki/Q7942",
+              "display_name": "Climate change",
+              "level": 2,
+              "score": 0.6128000020980835
+            },
+            {
+              "id": "https://openalex.org/C49204034",
+              "wikidata": "https://www.wikidata.org/wiki/Q52139",
+              "display_name": "Climatology",
+              "level": 1,
+              "score": 0.5914000272750854
+            },
+            {
+              "id": "https://openalex.org/C115343472",
+              "wikidata": "https://www.wikidata.org/wiki/Q7942",
+              "display_name": "Global warming",
+              "level": 3,
+              "score": 0.5357000231742859
+            },
+            {
+              "id": "https://openalex.org/C2908647359",
+              "wikidata": "https://www.wikidata.org/wiki/Q2625603",
+              "display_name": "Population",
+              "level": 2,
+              "score": 0.5307999849319458
+            },
+            {
+              "id": "https://openalex.org/C205649164",
+              "wikidata": "https://www.wikidata.org/wiki/Q1071",
+              "display_name": "Geography",
+              "level": 0,
+              "score": 0.492000013589859
+            },
+            {
+              "id": "https://openalex.org/C39432304",
+              "wikidata": "https://www.wikidata.org/wiki/Q188847",
+              "display_name": "Environmental science",
+              "level": 0,
+              "score": 0.4659000039100647
+            },
+            {
+              "id": "https://openalex.org/C75043328",
+              "wikidata": "https://www.wikidata.org/wiki/Q910009",
+              "display_name": "Wet-bulb globe temperature",
+              "level": 3,
+              "score": 0.45750001072883606
+            },
+            {
+              "id": "https://openalex.org/C2993643576",
+              "wikidata": "https://www.wikidata.org/wiki/Q1277161",
+              "display_name": "Climate extremes",
+              "level": 3,
+              "score": 0.43140000104904175
+            },
+            {
+              "id": "https://openalex.org/C2775899829",
+              "wikidata": "https://www.wikidata.org/wiki/Q3109007",
+              "display_name": "Globe",
+              "level": 2,
+              "score": 0.3765999972820282
+            },
+            {
+              "id": "https://openalex.org/C168754636",
+              "wikidata": "https://www.wikidata.org/wiki/Q620920",
+              "display_name": "Climate model",
+              "level": 3,
+              "score": 0.3447999954223633
+            },
+            {
+              "id": "https://openalex.org/C41156917",
+              "wikidata": "https://www.wikidata.org/wiki/Q682831",
+              "display_name": "Downscaling",
+              "level": 3,
+              "score": 0.3400000035762787
+            },
+            {
+              "id": "https://openalex.org/C205537798",
+              "wikidata": "https://www.wikidata.org/wiki/Q1277161",
+              "display_name": "Extreme weather",
+              "level": 3,
+              "score": 0.33239999413490295
+            },
+            {
+              "id": "https://openalex.org/C2993220731",
+              "wikidata": "https://www.wikidata.org/wiki/Q215864",
+              "display_name": "Heat wave",
+              "level": 3,
+              "score": 0.31779998540878296
+            },
+            {
+              "id": "https://openalex.org/C100970517",
+              "wikidata": "https://www.wikidata.org/wiki/Q52107",
+              "display_name": "Physical geography",
+              "level": 1,
+              "score": 0.31610000133514404
+            },
+            {
+              "id": "https://openalex.org/C139807058",
+              "wikidata": "https://www.wikidata.org/wiki/Q352374",
+              "display_name": "Adaptation (eye)",
+              "level": 2,
+              "score": 0.31459999084472656
+            },
+            {
+              "id": "https://openalex.org/C2776172968",
+              "wikidata": "https://www.wikidata.org/wiki/Q135712",
+              "display_name": "Tropical climate",
+              "level": 2,
+              "score": 0.30869999527931213
+            },
+            {
+              "id": "https://openalex.org/C50660011",
+              "wikidata": "https://www.wikidata.org/wiki/Q42530",
+              "display_name": "Tropics",
+              "level": 2,
+              "score": 0.2797999978065491
+            },
+            {
+              "id": "https://openalex.org/C191795146",
+              "wikidata": "https://www.wikidata.org/wiki/Q3878446",
+              "display_name": "Norm (philosophy)",
+              "level": 2,
+              "score": 0.274399995803833
+            },
+            {
+              "id": "https://openalex.org/C2778851808",
+              "wikidata": "https://www.wikidata.org/wiki/Q260607",
+              "display_name": "Climate change adaptation",
+              "level": 3,
+              "score": 0.2572999894618988
+            },
+            {
+              "id": "https://openalex.org/C158709400",
+              "wikidata": "https://www.wikidata.org/wiki/Q3578586",
+              "display_name": "Spatial ecology",
+              "level": 2,
+              "score": 0.25429999828338623
+            },
+            {
+              "id": "https://openalex.org/C2776433176",
+              "wikidata": "https://www.wikidata.org/wiki/Q1191065",
+              "display_name": "Heat illness",
+              "level": 2,
+              "score": 0.2517000138759613
+            },
+            {
+              "id": "https://openalex.org/C169733012",
+              "wikidata": "https://www.wikidata.org/wiki/Q1613416",
+              "display_name": "Population size",
+              "level": 3,
+              "score": 0.2508000135421753
+            }
+          ],
+          "mesh": [],
+          "locations_count": 5,
+          "locations": [
+            {
+              "id": "doi:10.1038/s41598-025-28817-6",
+              "doi": "https://doi.org/10.1038/s41598-025-28817-6",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.1038/s41598-025-28817-6",
+              "pdf_url": "https://www.nature.com/articles/s41598-025-28817-6_reference.pdf",
+              "source": {
+                "id": "https://openalex.org/S196734849",
+                "display_name": "Scientific Reports",
+                "issn_l": "2045-2322",
+                "issn": [
+                  "2045-2322"
+                ],
+                "is_oa": true,
+                "is_in_doaj": true,
+                "is_core": true,
+                "is_suspected_hijacked": false,
+                "listed_in": [
+                  "anvur-class-a",
+                  "anvur-scientific",
+                  "cwts-core",
+                  "doaj",
+                  "dongbi-c",
+                  "doyens",
+                  "jufo-1",
+                  "ki-jl-1",
+                  "medline",
+                  "norway-1",
+                  "poland-140",
+                  "russia-white-list-1",
+                  "vabb-shw"
+                ],
+                "host_organization": "https://openalex.org/P4310319908",
+                "host_organization_name": "Nature Portfolio",
+                "host_organization_lineage": [
+                  "https://openalex.org/P4310319908",
+                  "https://openalex.org/P4310319965"
+                ],
+                "host_organization_lineage_names": [
+                  "Nature Portfolio",
+                  "Springer Nature"
+                ],
+                "type": "journal"
+              },
+              "license": "cc-by-nc-nd",
+              "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Scientific Reports",
+              "raw_type": "journal-article"
+            },
+            {
+              "id": "pmh:oai:pubmedcentral.nih.gov:12756238",
+              "doi": null,
+              "is_oa": true,
+              "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12756238/",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S2764455111",
+                "display_name": "PubMed Central",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": true,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I1299303238",
+                "host_organization_name": "National Institutes of Health",
+                "host_organization_lineage": [
+                  "https://openalex.org/I1299303238"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "cc-by-nc-nd",
+              "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Sci Rep",
+              "raw_type": "Text"
+            },
+            {
+              "id": "pmid:41461784",
+              "doi": null,
+              "is_oa": false,
+              "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/41461784",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4306525036",
+                "display_name": "PubMed",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I1299303238",
+                "host_organization_name": "National Institutes of Health",
+                "host_organization_lineage": [
+                  "https://openalex.org/I1299303238"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": null,
+              "license_id": null,
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Scientific reports",
+              "raw_type": "Journal Article"
+            },
+            {
+              "id": "pmh:oai:dr.ntu.edu.sg:10356/209062",
+              "doi": null,
+              "is_oa": true,
+              "landing_page_url": "https://hdl.handle.net/10356/209062",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4306402609",
+                "display_name": "DR-NTU (Nanyang Technological University)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I172675005",
+                "host_organization_name": "Nanyang Technological University",
+                "host_organization_lineage": [
+                  "https://openalex.org/I172675005"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "cc-by-nc-nd",
+              "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": null,
+              "raw_type": "Journal Article"
+            },
+            {
+              "id": "pmh:oai:doaj.org/article:578e60c8116047f1b9903e3985ab4c87",
+              "doi": null,
+              "is_oa": false,
+              "landing_page_url": "https://doaj.org/article/578e60c8116047f1b9903e3985ab4c87",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4306401280",
+                "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": null,
+                "host_organization_name": null,
+                "host_organization_lineage": [],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": null,
+              "license_id": null,
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Scientific Reports, Vol 15, Iss 1, Pp 1-14 (2025)",
+              "raw_type": "article"
+            }
+          ],
+          "best_oa_location": {
+            "id": "doi:10.1038/s41598-025-28817-6",
+            "doi": "https://doi.org/10.1038/s41598-025-28817-6",
+            "is_oa": true,
+            "landing_page_url": "https://doi.org/10.1038/s41598-025-28817-6",
+            "pdf_url": "https://www.nature.com/articles/s41598-025-28817-6_reference.pdf",
+            "source": {
+              "id": "https://openalex.org/S196734849",
+              "display_name": "Scientific Reports",
+              "issn_l": "2045-2322",
+              "issn": [
+                "2045-2322"
+              ],
+              "is_oa": true,
+              "is_in_doaj": true,
+              "is_core": true,
+              "is_suspected_hijacked": false,
+              "listed_in": [
+                "anvur-class-a",
+                "anvur-scientific",
+                "cwts-core",
+                "doaj",
+                "dongbi-c",
+                "doyens",
+                "jufo-1",
+                "ki-jl-1",
+                "medline",
+                "norway-1",
+                "poland-140",
+                "russia-white-list-1",
+                "vabb-shw"
+              ],
+              "host_organization": "https://openalex.org/P4310319908",
+              "host_organization_name": "Nature Portfolio",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310319908",
+                "https://openalex.org/P4310319965"
+              ],
+              "host_organization_lineage_names": [
+                "Nature Portfolio",
+                "Springer Nature"
+              ],
+              "type": "journal"
+            },
+            "license": "cc-by-nc-nd",
+            "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Scientific Reports",
+            "raw_type": "journal-article"
+          },
+          "sustainable_development_goals": [
+            {
+              "id": "https://metadata.un.org/sdg/13",
+              "display_name": "Climate action",
+              "score": 0.9786999821662903
+            },
+            {
+              "id": "https://metadata.un.org/sdg/3",
+              "display_name": "Good health and well-being",
+              "score": 0.9476000070571899
+            },
+            {
+              "id": "https://metadata.un.org/sdg/11",
+              "display_name": "Sustainable cities and communities",
+              "score": 0.5142999887466431
+            }
+          ],
+          "study_designs": [],
+          "awards": [
+            {
+              "id": "https://openalex.org/G1447684371",
+              "display_name": null,
+              "funder_award_id": "MOE-2019- T3-1-004",
+              "funder_id": "https://openalex.org/F4320320751",
+              "funder_display_name": "Ministry of Education - Singapore"
+            },
+            {
+              "id": "https://openalex.org/G3196303670",
+              "display_name": null,
+              "funder_award_id": "MOE-T2EP50222-0016",
+              "funder_id": "https://openalex.org/F4320320751",
+              "funder_display_name": "Ministry of Education - Singapore"
+            },
+            {
+              "id": "https://openalex.org/G3882347383",
+              "display_name": null,
+              "funder_award_id": "Tier 3",
+              "funder_id": "https://openalex.org/F4320320751",
+              "funder_display_name": "Ministry of Education - Singapore"
+            },
+            {
+              "id": "https://openalex.org/G6854926366",
+              "display_name": null,
+              "funder_award_id": "Tier 2",
+              "funder_id": "https://openalex.org/F4320320751",
+              "funder_display_name": "Ministry of Education - Singapore"
+            }
+          ],
+          "funders": [
+            {
+              "id": "https://openalex.org/F4320320751",
+              "display_name": "Ministry of Education - Singapore",
+              "ror": "https://ror.org/01kcva023"
+            },
+            {
+              "id": "https://openalex.org/F4320320876",
+              "display_name": "Helmholtz-Gemeinschaft",
+              "ror": "https://ror.org/0281dp749"
+            }
+          ],
+          "has_content": {
+            "grobid_xml": true,
+            "pdf": true
+          },
+          "content_urls": {
+            "pdf": "https://content.openalex.org/works/W7117447238.pdf",
+            "grobid_xml": "https://content.openalex.org/works/W7117447238.grobid-xml"
+          },
+          "referenced_works_count": 35,
+          "referenced_works": [
+            "https://openalex.org/W752682158",
+            "https://openalex.org/W1975324114",
+            "https://openalex.org/W1989697551",
+            "https://openalex.org/W2047916105",
+            "https://openalex.org/W2070844476",
+            "https://openalex.org/W2078477567",
+            "https://openalex.org/W2117098918",
+            "https://openalex.org/W2244217450",
+            "https://openalex.org/W2254277633",
+            "https://openalex.org/W2298874232",
+            "https://openalex.org/W2472132332",
+            "https://openalex.org/W2594009924",
+            "https://openalex.org/W2622853287",
+            "https://openalex.org/W2907717233",
+            "https://openalex.org/W2990289136",
+            "https://openalex.org/W3000603233",
+            "https://openalex.org/W3010520506",
+            "https://openalex.org/W3012020662",
+            "https://openalex.org/W3046570261",
+            "https://openalex.org/W3177260572",
+            "https://openalex.org/W3200140371",
+            "https://openalex.org/W4205822064",
+            "https://openalex.org/W4220955039",
+            "https://openalex.org/W4225496763",
+            "https://openalex.org/W4281253428",
+            "https://openalex.org/W4288096056",
+            "https://openalex.org/W4295350358",
+            "https://openalex.org/W4313611927",
+            "https://openalex.org/W4321461048",
+            "https://openalex.org/W4377013082",
+            "https://openalex.org/W4378801250",
+            "https://openalex.org/W4402906867",
+            "https://openalex.org/W4404425777",
+            "https://openalex.org/W6889790680",
+            "https://openalex.org/W6931668670"
+          ],
+          "related_works": [
+            "https://openalex.org/W4392580799",
+            "https://openalex.org/W4205822064",
+            "https://openalex.org/W4281253428",
+            "https://openalex.org/W4387643208",
+            "https://openalex.org/W4406408429",
+            "https://openalex.org/W4220910099",
+            "https://openalex.org/W7169541502",
+            "https://openalex.org/W4409875461",
+            "https://openalex.org/W4327693021",
+            "https://openalex.org/W2775480501"
+          ],
+          "abstract_inverted_index": {
+            "Southeast": [
+              0,
+              77,
+              185
+            ],
+            "Asia": [
+              1,
+              78
+            ],
+            "faces": [
+              2,
+              192
+            ],
+            "growing": [
+              3
+            ],
+            "risks": [
+              4,
+              106
+            ],
+            "from": [
+              5,
+              162,
+              178
+            ],
+            "extreme": [
+              6,
+              159,
+              174
+            ],
+            "heat": [
+              7,
+              38,
+              74,
+              202,
+              244
+            ],
+            "under": [
+              8,
+              89,
+              169,
+              213
+            ],
+            "climate": [
+              9
+            ],
+            "change,": [
+              10
+            ],
+            "yet": [
+              11
+            ],
+            "existing": [
+              12
+            ],
+            "assessments": [
+              13
+            ],
+            "do": [
+              14
+            ],
+            "not": [
+              15
+            ],
+            "fully": [
+              16
+            ],
+            "account": [
+              17
+            ],
+            "for": [
+              18,
+              28
+            ],
+            "physiological": [
+              19
+            ],
+            "impacts": [
+              20
+            ],
+            "and": [
+              21,
+              56,
+              67,
+              85,
+              91,
+              104,
+              140,
+              171,
+              190,
+              230,
+              255
+            ],
+            "population-level": [
+              22
+            ],
+            "exposure,": [
+              23,
+              55
+            ],
+            "particularly": [
+              24
+            ],
+            "at": [
+              25,
+              79,
+              153
+            ],
+            "resolutions": [
+              26
+            ],
+            "relevant": [
+              27,
+              49
+            ],
+            "planning.": [
+              29
+            ],
+            "Here": [
+              30
+            ],
+            "we": [
+              31,
+              72
+            ],
+            "present": [
+              32
+            ],
+            "a": [
+              33
+            ],
+            "comprehensive": [
+              34
+            ],
+            "evaluation": [
+              35
+            ],
+            "of": [
+              36,
+              137,
+              149,
+              158,
+              200,
+              227,
+              243,
+              253,
+              258
+            ],
+            "future": [
+              37
+            ],
+            "stress": [
+              39,
+              75,
+              203,
+              245
+            ],
+            "in": [
+              40
+            ],
+            "the": [
+              41,
+              61,
+              116,
+              193,
+              210,
+              251,
+              256
+            ],
+            "region": [
+              42
+            ],
+            "by": [
+              43,
+              115,
+              135
+            ],
+            "integrating": [
+              44
+            ],
+            "three": [
+              45
+            ],
+            "methodological": [
+              46
+            ],
+            "innovations:": [
+              47
+            ],
+            "physiologically": [
+              48
+            ],
+            "bio-climatic": [
+              50
+            ],
+            "indices,": [
+              51
+            ],
+            "spatially": [
+              52
+            ],
+            "explicit": [
+              53
+            ],
+            "population": [
+              54,
+              99
+            ],
+            "sub-daily": [
+              57
+            ],
+            "temporal": [
+              58,
+              87
+            ],
+            "resolution.": [
+              59
+            ],
+            "Using": [
+              60
+            ],
+            "Universal": [
+              62
+            ],
+            "Thermal": [
+              63
+            ],
+            "Climate": [
+              64
+            ],
+            "Index": [
+              65
+            ],
+            "(UTCI)": [
+              66,
+              139
+            ],
+            "Wet-Bulb": [
+              68
+            ],
+            "Globe": [
+              69
+            ],
+            "Temperature": [
+              70
+            ],
+            "(WBGT),": [
+              71
+            ],
+            "assess": [
+              73
+            ],
+            "across": [
+              76
+            ],
+            "[Formula:": [
+              80,
+              125,
+              130
+            ],
+            "see": [
+              81,
+              126,
+              131
+            ],
+            "text]": [
+              82
+            ],
+            "km": [
+              83
+            ],
+            "spatial": [
+              84
+            ],
+            "3-hourly": [
+              86
+            ],
+            "resolution": [
+              88
+            ],
+            "low-": [
+              90
+            ],
+            "high-emissions": [
+              92
+            ],
+            "scenarios.": [
+              93
+            ],
+            "We": [
+              94
+            ],
+            "combine": [
+              95
+            ],
+            "these": [
+              96
+            ],
+            "projections": [
+              97
+            ],
+            "with": [
+              98,
+              197,
+              220
+            ],
+            "data": [
+              100
+            ],
+            "to": [
+              101,
+              120,
+              144,
+              152,
+              166,
+              181,
+              217,
+              222
+            ],
+            "identify": [
+              102
+            ],
+            "where": [
+              103
+            ],
+            "when": [
+              105
+            ],
+            "are": [
+              107
+            ],
+            "most": [
+              108,
+              194
+            ],
+            "acute.": [
+              109
+            ],
+            "Our": [
+              110,
+              237
+            ],
+            "results": [
+              111
+            ],
+            "show": [
+              112,
+              239
+            ],
+            "that": [
+              113,
+              240
+            ],
+            "even": [
+              114
+            ],
+            "near-future": [
+              117
+            ],
+            "(2030–2059),": [
+              118
+            ],
+            "exposure": [
+              119,
+              176,
+              215
+            ],
+            "life-threatening": [
+              121
+            ],
+            "extremes": [
+              122
+            ],
+            "(UTCI": [
+              123
+            ],
+            ">": [
+              124,
+              129
+            ],
+            "text]C,": [
+              127
+            ],
+            "WBGT": [
+              128,
+              175
+            ],
+            "text]C)": [
+              132
+            ],
+            "increases": [
+              133,
+              177
+            ],
+            "sharply,": [
+              134
+            ],
+            "factors": [
+              136
+            ],
+            "2.8–4.6": [
+              138
+            ],
+            "4.6–7.9": [
+              141
+            ],
+            "(WBGT)": [
+              142
+            ],
+            "relative": [
+              143
+            ],
+            "historical": [
+              145
+            ],
+            "levels.": [
+              146
+            ],
+            "The": [
+              147
+            ],
+            "number": [
+              148
+            ],
+            "people": [
+              150
+            ],
+            "exposed": [
+              151,
+              231
+            ],
+            "least": [
+              154
+            ],
+            "one": [
+              155
+            ],
+            "consecutive": [
+              156
+            ],
+            "week": [
+              157
+            ],
+            "UTCI": [
+              160
+            ],
+            "grows": [
+              161
+            ],
+            "9": [
+              163
+            ],
+            "million": [
+              164,
+              168,
+              180
+            ],
+            "historically": [
+              165
+            ],
+            "23–28": [
+              167
+            ],
+            "RCP2.6": [
+              170
+            ],
+            "RCP8.5,": [
+              172,
+              214
+            ],
+            "while": [
+              173
+            ],
+            "0.1": [
+              179
+            ],
+            "7–17": [
+              182
+            ],
+            "million.": [
+              183
+            ],
+            "Continental": [
+              184
+            ],
+            "Asia,": [
+              186
+            ],
+            "including": [
+              187
+            ],
+            "Myanmar,": [
+              188
+            ],
+            "Thailand,": [
+              189
+            ],
+            "Cambodia,": [
+              191
+            ],
+            "acute": [
+              195
+            ],
+            "risks,": [
+              196
+            ],
+            "6–9": [
+              198
+            ],
+            "hours": [
+              199
+            ],
+            "severe": [
+              201
+            ],
+            "per": [
+              204,
+              225
+            ],
+            "day": [
+              205
+            ],
+            "during": [
+              206
+            ],
+            "peak": [
+              207
+            ],
+            "months.": [
+              208
+            ],
+            "By": [
+              209
+            ],
+            "far-future": [
+              211
+            ],
+            "(2070–2099)": [
+              212
+            ],
+            "escalates": [
+              216
+            ],
+            "catastrophic": [
+              218
+            ],
+            "levels,": [
+              219
+            ],
+            "up": [
+              221
+            ],
+            "200": [
+              223
+            ],
+            "days": [
+              224
+            ],
+            "year": [
+              226
+            ],
+            "unsafe": [
+              228
+            ],
+            "conditions": [
+              229
+            ],
+            "populations": [
+              232
+            ],
+            "increasing": [
+              233
+            ],
+            "more": [
+              234
+            ],
+            "than": [
+              235
+            ],
+            "tenfold.": [
+              236
+            ],
+            "findings": [
+              238
+            ],
+            "dangerous": [
+              241
+            ],
+            "levels": [
+              242
+            ],
+            "will": [
+              246
+            ],
+            "emerge": [
+              247
+            ],
+            "within": [
+              248
+            ],
+            "decades,": [
+              249
+            ],
+            "underscoring": [
+              250
+            ],
+            "urgency": [
+              252
+            ],
+            "adaptation": [
+              254
+            ],
+            "benefits": [
+              257
+            ],
+            "strong": [
+              259
+            ],
+            "mitigation.": [
+              260
+            ]
+          },
+          "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7117447238",
+          "counts_by_year": [
+            {
+              "year": 2026,
+              "cited_by_count": 11
+            }
+          ],
+          "updated_date": "2026-12-11T08:11:17.765722",
+          "created_date": "2025-12-29T00:00:00"
+        }
+      ],
+      "group_by": []
+    }
+  }
+}

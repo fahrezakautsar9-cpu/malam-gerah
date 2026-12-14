@@ -1,0 +1,33 @@
+{
+  "climatology": {
+    "n": 653,
+    "prevalence": 0.1990811638591118,
+    "brier": 0.16859691302823956,
+    "average_precision": 0.18856045711593447,
+    "pr_auc_trapezoid": 0.20163823092988337,
+    "roc_auc": 0.49335931754669804
+  },
+  "persistence": "raw previous THI minus previous-month P90; ranking only",
+  "climatology_selection": {
+    "n": 653,
+    "events": 130,
+    "selections": 64,
+    "tp": 7,
+    "fp": 57,
+    "fn": 123,
+    "tn": 466,
+    "precision": 0.109375,
+    "recall": 0.05384615384615385
+  },
+  "persistence_selection": {
+    "n": 653,
+    "events": 130,
+    "selections": 64,
+    "tp": 24,
+    "fp": 40,
+    "fn": 106,
+    "tn": 483,
+    "precision": 0.375,
+    "recall": 0.18461538461538463
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "boundary_source": "shared complete-input validation dates only",
+    "closure": "(lower_bound, upper_bound]",
+    "null_lower_bound": "negative infinity",
+    "null_upper_bound": "positive infinity",
+    "requested_bins": 5
+  },
+  "A": [
+    {
+      "bin": 0,
+      "n": 170,
+      "predicted": 0.029512516609053692,
+      "observed": 0.03529411764705882,
+      "lower_bound": null,
+      "upper_bound": 0.051571215192799565
+    },
+    {
+      "bin": 1,
+      "n": 162,
+      "predicted": 0.07803250737955178,
+      "observed": 0.09876543209876543,
+      "lower_bound": 0.051571215192799565,
+      "upper_bound": 0.10590131643648477
+    },
+    {
+      "bin": 2,
+      "n": 126,
+      "predicted": 0.13465671518976305,
+      "observed": 0.2222222222222222,
+      "lower_bound": 0.10590131643648477,
+      "upper_bound": 0.1683058008814308
+    },
+    {
+      "bin": 3,
+      "n": 104,
+      "predicted": 0.21303263247231286,
+      "observed": 0.3076923076923077,
+      "lower_bound": 0.1683058008814308,
+      "upper_bound": 0.27318774609434904
+    },
+    {
+      "bin": 4,
+      "n": 91,
+      "predicted": 0.3558137031246467,
+      "observed": 0.5274725274725275,
+      "lower_bound": 0.27318774609434904,
+      "upper_bound": null
+    }
+  ],
+  "B": [
+    {
+      "bin": 0,
+      "n": 116,
+      "predicted": 0.019628375335337893,
+      "observed": 0.02586206896551724,
+      "lower_bound": null,
+      "upper_bound": 0.039547827425164814
+    },
+    {
+      "bin": 1,
+      "n": 131,
+      "predicted": 0.06083721602363324,
+      "observed": 0.08396946564885496,
+      "lower_bound": 0.039547827425164814,
+      "upper_bound": 0.08519210352419794
+    },
+    {
+      "bin": 2,
+      "n": 137,
+      "predicted": 0.11638486344940709,
+      "observed": 0.12408759124087591,
+      "lower_bound": 0.08519210352419794,
+      "upper_bound": 0.14859549163378363
+    },
+    {
+      "bin": 3,
+      "n": 159,
+      "predicted": 0.20941759893069173,
+      "observed": 0.27672955974842767,
+      "lower_bound": 0.14859549163378363,
+      "upper_bound": 0.2856999125444987
+    },
+    {
+      "bin": 4,
+      "n": 110,
+      "predicted": 0.4139865403053386,
+      "observed": 0.5,
+      "lower_bound": 0.2856999125444987,
+      "upper_bound": null
+    }
+  ]
+}
